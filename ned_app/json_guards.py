@@ -3,7 +3,9 @@ JSON-level guards on a data directory (resources/data/ by default).
 
 Derived ids are not stored in the JSON, and every child file stores its
 parent's derived id, so these checks catch an id that can't be built, a
-case-only duplicate and a dangling parent before ingest does.
+case-only duplicate and a dangling parent before ingest does. They also hold
+the one rule that spans rows: every test of a specimen with several tests
+has a test_order.
 """
 
 import json
@@ -121,6 +123,40 @@ def parent_problems(records, field, parent_ids, nullable=False):
     return problems
 
 
+def missing_order_problems(records):
+    """
+    Check that every test of a specimen with several tests has a test_order.
+
+    The order decides whether earlier damage was present. A specimen tested
+    once may leave it blank (the paper may not number its tests, and NED may
+    hold only some of them), but several tests of one specimen happened in
+    some order. Duplicate orders are left to the unique constraint.
+
+    Args:
+        records (list[dict]): Records from test.json.
+
+    Returns:
+        list[str]: One line per specimen with a missing order; empty when the
+            records are clean.
+    """
+    tests = {}
+    for record in records:
+        specimen = record.get('specimen')
+        # parent_problems reports a test without a specimen.
+        if specimen is not None:
+            tests.setdefault(specimen, []).append(record)
+    problems = []
+    for specimen, group in tests.items():
+        missing = [r.get('label') for r in group if r.get('test_order') is None]
+        if len(group) > 1 and missing:
+            labels = ', '.join(repr(label) for label in missing)
+            problems.append(
+                f'{specimen}: has {len(group)} tests, so each needs a '
+                f'test_order; missing on {labels}'
+            )
+    return problems
+
+
 def derivable_ids(records, derive):
     """
     Return the ids derivable from the records, skipping any that can't be.
@@ -157,10 +193,11 @@ def _load(path, name):
 
 def check_data_dir(path):
     """
-    Run the derived-id, label and parent checks on a data directory.
+    Run the derived-id, label, parent and test-order checks on a data directory.
 
     Covers the reference ids and the facility, program, specimen, test and
-    observation files, and the observation bridge's observation ids.
+    observation files, the observation bridge's observation ids, and the
+    test_order of every specimen with several tests.
 
     Args:
         path (str): The directory holding the JSON files.
@@ -195,6 +232,7 @@ def check_data_dir(path):
             f'{name}.json: {p}'
             for p in parent_problems(records[name], field, ids[parent], nullable)
         ]
+    problems += [f'test.json: {p}' for p in missing_order_problems(records['test'])]
     return problems
 
 

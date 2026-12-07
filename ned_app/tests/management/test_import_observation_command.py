@@ -361,14 +361,14 @@ class ImportObservationCommandTests(ImportObservationTestMixin, SimpleTestCase):
 
     def test_identical_tests_with_different_labels_are_two_tests(self):
         path = self._csv(
-            {'test': 'a', 'test_order': '', 'observation': 'obs01'},
-            {'test': 'b', 'test_order': '', 'observation': 'obs01'},
+            {'test': 'a', 'test_order': '1', 'observation': 'obs01'},
+            {'test': 'b', 'test_order': '2', 'observation': 'obs01'},
         )
         _, err, exc = self._import(path)
         self.assertIsNone(exc, err)
         tests = self._read('test.json')
         self.assertEqual([t['label'] for t in tests], ['a', 'b'])
-        self.assertEqual([t['test_order'] for t in tests], [None, None])
+        self.assertEqual([t['test_order'] for t in tests], [1, 2])
         self.assertEqual(
             [o['test'] for o in self._read('observation.json')],
             ['Smith-2020|W1|a', 'Smith-2020|W1|b'],
@@ -450,6 +450,48 @@ class ImportObservationCommandTests(ImportObservationTestMixin, SimpleTestCase):
             path,
             "Row 3, column 'test_order': 7 is already the order of test 'a' "
             "(row 2) in specimen 'Smith-2020|W1'",
+        )
+
+    def test_a_specimen_tested_once_may_leave_the_order_blank(self):
+        path = self._csv({'specimen': 'W9', 'test': 'a', 'test_order': ''})
+        _, err, exc = self._import(path)
+        self.assertIsNone(exc, err)
+        self.assertEqual(self._read('test.json')[-1]['test_order'], None)
+
+    def test_new_tests_of_a_specimen_with_several_tests_need_an_order(self):
+        path = self._csv(
+            {'test': 'a', 'test_order': '1'},
+            {'test': 'b', 'test_order': ''},
+        )
+        self._assert_fails(
+            path,
+            "Row 3, column 'test_order': required, because specimen "
+            "'Smith-2020|W1' would have 2 tests; give the order of test 'b'",
+        )
+
+    def test_a_test_added_to_an_ordered_specimen_needs_an_order(self):
+        self._import_example()
+        path = self._csv({'test': '3', 'test_order': '', 'observation': 'obs01'})
+        self._assert_fails(
+            path,
+            "Row 2, column 'test_order': required, because specimen "
+            "'Smith-2020|W1' would have 3 tests; give the order of test '3'",
+        )
+
+    def test_a_stored_test_without_an_order_blocks_a_second_test(self):
+        # The stored test can't be given an order here, so the message says
+        # to set it in test.json first.
+        first = self._csv({'specimen': 'W9', 'test': 'a', 'test_order': ''})
+        _, err, exc = self._import(first)
+        self.assertIsNone(exc, err)
+        second = self._csv(
+            {'specimen': 'W9', 'test': 'b', 'test_order': '2'},
+        )
+        self._assert_fails(
+            second,
+            "Row 2, column 'test_order': stored test 'a' of specimen "
+            "'Smith-2020|W9' has no test_order",
+            'set its order in test.json first',
         )
 
     # -- the CSV itself ---------------------------------------------------------

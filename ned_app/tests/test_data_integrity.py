@@ -14,6 +14,7 @@ from ned_app.json_guards import (
     check_data_dir,
     derived_id_problems,
     label_problems,
+    missing_order_problems,
     orphan_problems,
     parent_problems,
 )
@@ -364,8 +365,34 @@ class HierarchyGuardTests(SimpleTestCase):
             parent_problems(specimens, 'reference', set(), nullable=True), []
         )
 
-    def test_check_data_dir_names_the_file(self):
-        files = {
+    def test_test_order_may_be_blank_on_a_specimen_tested_once(self):
+        tests = [
+            {'specimen': 'P1|S1', 'label': 'a', 'test_order': None},
+            {'specimen': 'P1|S2', 'label': 'a', 'test_order': 4},
+        ]
+        self.assertEqual(missing_order_problems(tests), [])
+
+    def test_fully_ordered_specimen_passes(self):
+        tests = [
+            {'specimen': 'P1|S1', 'label': 'T7', 'test_order': 7},
+            {'specimen': 'P1|S1', 'label': 'T9', 'test_order': 9},
+        ]
+        self.assertEqual(missing_order_problems(tests), [])
+
+    def test_missing_order_on_a_specimen_with_several_tests_is_reported(self):
+        tests = [
+            {'specimen': 'P1|S1', 'label': 'T1', 'test_order': 1},
+            {'specimen': 'P1|S1', 'label': 'T2', 'test_order': None},
+            {'specimen': 'P1|S1', 'label': 'T3'},
+            {'specimen': 'P1|S2', 'label': 'a', 'test_order': None},
+        ]
+        expected = (
+            "P1|S1: has 3 tests, so each needs a test_order; missing on 'T2', 'T3'"
+        )
+        self.assertEqual(missing_order_problems(tests), [expected])
+
+    def _data_dir_files(self, tests):
+        return {
             'reference.json': [
                 {
                     'csl_data': {
@@ -386,18 +413,35 @@ class HierarchyGuardTests(SimpleTestCase):
                     'label': 'S1',
                 }
             ],
-            'test.json': [{'specimen': 'smith-2020|S1', 'label': 'T1'}],
+            'test.json': tests,
             'observation.json': [],
             'observation_fragility_model_bridge.json': [],
         }
+
+    def _check(self, files):
         with tempfile.TemporaryDirectory() as data_dir:
             for name, records in files.items():
                 with open(os.path.join(data_dir, name), 'w') as f:
                     json.dump(records, f)
-            self.assertEqual(
-                check_data_dir(data_dir),
-                ["test.json: record 0: specimen 'smith-2020|S1' does not resolve"],
-            )
+            return check_data_dir(data_dir)
+
+    def test_check_data_dir_reports_a_missing_test_order(self):
+        tests = [
+            {'specimen': 'Smith-2020|S1', 'label': 'T1', 'test_order': None},
+            {'specimen': 'Smith-2020|S1', 'label': 'T2', 'test_order': 2},
+        ]
+        expected = (
+            'test.json: Smith-2020|S1: has 2 tests, so each needs a '
+            "test_order; missing on 'T1'"
+        )
+        self.assertEqual(self._check(self._data_dir_files(tests)), [expected])
+
+    def test_check_data_dir_names_the_file(self):
+        files = self._data_dir_files([{'specimen': 'smith-2020|S1', 'label': 'T1'}])
+        self.assertEqual(
+            self._check(files),
+            ["test.json: record 0: specimen 'smith-2020|S1' does not resolve"],
+        )
 
     def test_check_data_dir_treats_a_missing_file_as_empty(self):
         with tempfile.TemporaryDirectory() as data_dir:

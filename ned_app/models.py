@@ -1102,7 +1102,8 @@ class Test(models.Model):
         test_id (str): Derived identity, '{specimen_id}|{label}'.
         specimen (Specimen): The specimen tested.
         label (str): Short identifier, unique within the specimen regardless of case.
-        test_order (int): The test's place in the specimen's test order; null if not recorded.
+        test_order (int): The test's place in the specimen's test order; null if not
+            recorded, which is allowed only when the specimen has one test.
         test_type (str): The type of test generally describing the loading condition.
         loading_protocol (str): The ground motion or loading protocol used.
         peak_test_amplitude (str): The maximum amplitude of the test.
@@ -1137,7 +1138,7 @@ class Test(models.Model):
         _('test order'),
         null=True,
         blank=True,
-        help_text="The test's place in the specimen's test order, as the reference numbers it; blank if not recorded.",
+        help_text="The test's place in the specimen's test order, as the reference numbers it. Required when the specimen has more than one test; otherwise blank if not recorded.",
     )
     test_type = models.CharField(
         _('test type'),

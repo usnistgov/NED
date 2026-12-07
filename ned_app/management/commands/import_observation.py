@@ -546,6 +546,8 @@ class Command(BaseCommand):
                 )
 
         test_of = {}
+        # New tests per lowercased specimen_id: (their rows, label, order).
+        new_tests = defaultdict(list)
         for key, group in groups.items():
             first_num, first = group[0]
             specimen_id = specimen_of[first_num]
@@ -581,9 +583,55 @@ class Command(BaseCommand):
                     'label': label,
                     **values,
                 })
+                new_tests[specimen_id.lower()].append((
+                    [num for num, _ in group],
+                    label,
+                    values['test_order'],
+                ))
             for num, _ in group:
                 test_of[num] = test_id
+        self._check_orders_required(tests, new_tests, specimen_of)
         return test_of
+
+    def _check_orders_required(self, tests, new_tests, specimen_of):
+        """
+        Report missing orders where a specimen ends up with several tests.
+
+        A specimen tested once may leave test_order blank, but several tests of
+        one specimen need an order each (json_guards.missing_order_problems). A
+        stored test is never changed here, so its missing order is reported on
+        the rows that add the new tests.
+        """
+        for key, added in new_tests.items():
+            stored = [
+                record
+                for _, record in tests.values()
+                if record['specimen'].lower() == key
+            ]
+            count = len(stored) + len(added)
+            if count < 2:
+                continue
+            specimen_id = specimen_of[added[0][0][0]]
+            for nums, label, order in added:
+                if order is None:
+                    self._error(
+                        nums,
+                        'test_order',
+                        f'required, because specimen {specimen_id!r} would have '
+                        f'{count} tests; give the order of test {label!r}',
+                    )
+            rows = [num for nums, _, _ in added for num in nums]
+            for record in stored:
+                if record.get('test_order') is None:
+                    self._error(
+                        rows,
+                        'test_order',
+                        f'stored test {record["label"]!r} of specimen '
+                        f'{specimen_id!r} has no test_order, and a specimen '
+                        'with several tests needs one on each. This command '
+                        'never changes a stored test, so set its order in '
+                        'test.json first',
+                    )
 
     def _build_observations(self, rows, test_of):
         """One new observation per row; warn on mixed-width labels per test."""

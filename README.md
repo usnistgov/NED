@@ -293,7 +293,7 @@ Start from `resources/import_templates/observation_template.csv`. Rows that desc
 | `contributor`, `component`, `comp_detail`, `material`, `size_class`, `design_objective`, `governing_design_standard`, `comp_description` | Specimen | `component`, `comp_description` | `component` is an existing `component_id`. [resources/import_templates/README.md](resources/import_templates/README.md) lists the values already used for each component; reuse one where it fits |
 | `specimen_notes` | Specimen | No | |
 | `test` | Test | Yes | The test's label, as the paper names the test; `a` for a specimen's only test. Labels carry no order |
-| `test_order` | Test | No | The paper's test number: see the `test_order` rule under [Label rules](#label-rules) |
+| `test_order` | Test | When the specimen has more than one test | The paper's test number: see the `test_order` rule under [Label rules](#label-rules) |
 | `test_type`, `loading_protocol`, `peak_test_amplitude` | Test | `test_type` | |
 | `prior_damage`, `prior_damage_repaired` | Test | No | About the test, not the previous observation: the specimen's condition entering this test, and whether that damage was repaired before it |
 | `test_notes` | Test | No | |
@@ -314,7 +314,8 @@ The `facility`, `program`, `specimen`, `test` and `observation` columns are **la
 - **The `reference_label` rule:** a reference's optional `reference_label` is a token in its derived `reference_id`, with stricter rules than the labels here: 1 to 100 letters, digits and underscores only (no hyphens, since the hyphen comes before the year, and no dots or spaces), no leading or trailing underscore, and not a bare number such as a year. The labels here may use `.` and `-`, and may be a bare number (test `1`).
 - **Test labels carry no order.** Name the test as the paper does (`Test_14`, `B-1`). The order goes in `test_order`.
 - **Observation labels sort as text**, and a test's observations are shown in label order, so `10` sorts before `2`. Zero-pad numbers (`01`, `02`), or better, use a prefix (`obs01`, `obs02`): Excel strips the leading zeros from a bare number such as `01`. The command warns when a test's observation labels have numbers of different widths.
-- **The `test_order` rule:** the paper's test number, copied exactly, gaps included (tests 7–13 stay 7–13), as a positive whole number unique within the specimen. If the paper's identifiers aren't whole numbers (`3a`, `3b`), put them in the `test` label, give whole numbers that keep their order here, and say so in `test_notes`. Leave it blank if the paper gives no basis for an order.
+- **The `test_order` rule:** the paper's test number, copied exactly, gaps included (tests 7–13 stay 7–13), as a positive whole number unique within the specimen. If the paper's identifiers aren't whole numbers (`3a`, `3b`), put them in the `test` label, give whole numbers that keep their order here, and say so in `test_notes`. Leave it blank if the paper gives no basis for an order, rather than writing `1`: NED may hold only some of a specimen's tests, so an invented order can be wrong.
+  - **Required when a specimen has more than one test**, on every one of its tests, because the order decides whether earlier damage was present. The command reports a missing order, including on a stored test: to add a second test to a specimen whose stored test has no order, set that order in `test.json` first (the command never changes a stored test). If a paper reports several tests of one specimen and gives no basis for their order, raise it before importing.
 
 To change a label once it is in the data, use `rename_identity`; see [Changing an identifier](#changing-an-identifier).
 
