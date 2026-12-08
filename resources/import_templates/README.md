@@ -25,7 +25,7 @@ field means.
 
 **`material`**
 
-- CFS with Stucco
+- CFS with stucco
 
 **`design_objective`**
 
@@ -39,16 +39,16 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Horizontal sliding or ductile connection - Flexing ductile plate - sealant between joints
-- Horizontal sliding or ductile connection - Flexing threaded tie-rod - sealant between joints
-- Horizontal sliding or ductile connection - Sliding connection - sealant between joints
-- Horizontal Sliding/Swaying - Horizontal slots in structure
-- Horizontal Sliding/Swaying - Threaded rod
-- Horizontal Sliding/Swaying - U-shaped flexural plate (UFP)
-- Rocking - Pin connections with Tee-shaped energy dissapaters
-- Rocking - Vertical slots in panels - no sealant
-- Rocking - Vertical slots in panels - sealant between joints
-- Rocking - Vertical slots in structure - no sealant
+- Horizontal sliding or ductile connection - Flexing ductile plate - Sealant between joints
+- Horizontal sliding or ductile connection - Flexing threaded tie-rod - Sealant between joints
+- Horizontal sliding or ductile connection - Sliding connection - Sealant between joints
+- Horizontal sliding/swaying - Horizontal slots in structure
+- Horizontal sliding/swaying - Threaded rod
+- Horizontal sliding/swaying - U-shaped flexural plate (UFP)
+- Rocking - Pin connections with tee-shaped energy dissapaters
+- Rocking - Vertical slots in panels - No sealant
+- Rocking - Vertical slots in panels - Sealant between joints
+- Rocking - Vertical slots in structure - No sealant
 
 **`design_objective`**
 
@@ -71,11 +71,11 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Insulated Glazing Units (IGUs) (Double-, triple-pane)
+- Insulated glazing units (IGUs) (double-, triple-pane)
 
 **`material`**
 
-- Annealed and Laminated
+- Annealed and laminated
 - Fully tempered
 - Heat-strengthened
 - Laminated
@@ -93,18 +93,18 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)
+- Dry-glazed stick built - Insulated glazing units (IGUs) (double-, triple-pane)
 - Dry-glazed stick built - Monolithic (single-pane)
-- Structural sealant glazing (SSG) - Insulated Glazing Units (IGUs) (Double-, triple-pane)
+- Structural sealant glazing (SSG) - Insulated glazing units (IGUs) (double-, triple-pane)
 - Structural sealant glazing (SSG) - Monolithic (single-pane)
 
 **`material`**
 
 - Annealed
-- Annealed and Laminated
+- Annealed and laminated
 - Fully tempered
 - Heat-strengthened
-- Heat-strengthened and Laminated
+- Heat-strengthened and laminated
 
 **`governing_design_standard`**
 
@@ -124,13 +124,12 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)
+- Dry-glazed stick built - Insulated glazing units (IGUs) (double-, triple-pane)
 - Dry-glazed stick built - Monolithic (single-pane)
 
 **`material`**
 
 - Annealed
-- Fully Tempered
 - Fully tempered
 
 **`governing_design_standard`**
@@ -155,8 +154,8 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Roll-up/Slide-up - Fire-rated
-- Roll-up/Slide-up - Not fire-rated
+- Roll-up/slide-up - Fire-rated
+- Roll-up/slide-up - Not fire-rated
 
 **`material`**
 
@@ -264,8 +263,8 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Regular (Scissors) - Drift compatible
-- Regular (Scissors) - Simply supported
+- Regular (scissors) - Drift compatible
+- Regular (scissors) - Simply supported
 
 **`material`**
 
@@ -280,11 +279,11 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Regular (Straight-run)
+- Regular (straight-run)
 
 **`material`**
 
-- Reinforced Concrete
+- Reinforced concrete
 
 **`design_objective`**
 
@@ -300,8 +299,8 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Regular (Scissors) - Simply supported
-- Regular (Straight-run)
+- Regular (scissors) - Simply supported
+- Regular (straight-run)
 
 **`material`**
 
@@ -341,14 +340,13 @@ No values recorded yet.
 
 - Floating
 - Floating - SDC C
-- Partially Fixed - 3/8" clearance - SDC D/E/F
-- Partially fixed - braced
+- Partially fixed - 3/8" clearance - SDC D/E/F
+- Partially fixed - Braced
 - Partially fixed - SDC D/E/F
-- Perimeter fixed
-- Perimeter fixed - hostpital detail
-- Perimeter fixed - laterally braced - hospital detail
 - Perimeter-fixed
-- Perimeter-fixed - not seismically detailed
+- Perimeter-fixed - Hostpital detail
+- Perimeter-fixed - Laterally braced - Hospital detail
+- Perimeter-fixed - Not seismically detailed
 
 **`material`**
 
@@ -367,7 +365,7 @@ No values recorded yet.
 **`design_objective`**
 
 - meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4
-- PIDR = 2.5% for building.
+- PIDR = 2.5% for building
 - PIDR = 2.5% for building. Ceiling design for seismic design category D-F
 - PIDR = 2.5% for building. Ceiling design with minimal or no seismic provisions, compression braces not used. Seismic design category A
 - PIDR = 2.5% for building. Ceiling design with minimal or no seismic provisions, compression braces not used. Seismic design category C
@@ -414,7 +412,7 @@ No values recorded yet.
 
 **`material`**
 
-- schedule 40 ASTM A53Grade B black steel pipe
+- Schedule 40 ASTM A53Grade B black steel pipe
 
 **`size_class`**
 
@@ -428,7 +426,7 @@ No values recorded yet.
 
 **`material`**
 
-- Flexible Corrugated stainless steel tubing piping
+- Flexible corrugated stainless steel tubing piping
 - Schdeule 40 steel black iron piping
 
 **`size_class`**
@@ -447,7 +445,7 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Mechanical Draft
+- Mechanical draft
 
 ## D.30.3.2.A: Cooling System Direct Expansion Compressor
 
@@ -498,8 +496,8 @@ No values recorded yet.
 **`comp_detail`**
 
 - Braced
-- Braced - grooved joints
-- Braced - pressure joints
+- Braced - Grooved joints
+- Braced - Pressure joints
 - Unbraced
 
 **`material`**
@@ -631,7 +629,7 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Floor mounted - Rigid or Spring Vibration Isolated
+- Floor mounted - Rigid or spring vibration isolated
 
 ## D.50.1.2.B: Low Voltage Switchgears
 
