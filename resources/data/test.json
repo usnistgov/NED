@@ -7707,7 +7707,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Ceiling_Level_2_lay-in",
-        "test_order": null,
+        "test_order": 9,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7773,7 +7773,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Ceiling_hospital-rated_corridor_lateral_support_bars",
-        "test_order": null,
+        "test_order": 12,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7784,7 +7784,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Ceiling_hospital-rated_drywall_diaphragm",
-        "test_order": null,
+        "test_order": 12,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7795,7 +7795,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Ceiling_hospital-rated_lay-in_3_8_in._clearance",
-        "test_order": null,
+        "test_order": 12,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7872,7 +7872,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Gas_piping_flexible_CSST_1_2_in._branch",
-        "test_order": null,
+        "test_order": 13,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7883,7 +7883,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Gas_piping_flexible_CSST_1_in._branch",
-        "test_order": null,
+        "test_order": 12,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7894,7 +7894,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Gas_piping_flexible_CSST_1_in._riser",
-        "test_order": null,
+        "test_order": 13,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7905,7 +7905,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Gas_piping_flexible_CSST_3_4_in._branch",
-        "test_order": null,
+        "test_order": 13,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7916,7 +7916,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Gas_piping_rigid_1_2_in._branch",
-        "test_order": null,
+        "test_order": 13,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7927,7 +7927,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Gas_piping_rigid_1_in._branch",
-        "test_order": null,
+        "test_order": 12,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7956,11 +7956,11 @@
         "label": "a",
         "loading_protocol": "DEN100",
         "notes": "",
-        "peak_test_amplitude": "Peak base input acceleration = 0.64g",
+        "peak_test_amplitude": "Peak base input acceleration = 0.80g",
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_NCS_DamageStates-2016|Gas_piping_rigid_3_4_in._branch",
-        "test_order": null,
+        "test_order": 13,
         "test_type": "Dynamic, uniaxial"
     },
     {

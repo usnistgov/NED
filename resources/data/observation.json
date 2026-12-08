@@ -540,7 +540,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-2 (fixed-base phase LAC100); test order is its run number (9 of 13 motions). The stored peak floor acceleration, 0.44 g, equals the building peak the paper's Table 1 gives for FB-1, not FB-2 (0.39 g).",
         "test": "Pantoli_NCS_DamageStates-2016|Ceiling_Level_2_lay-in|a"
     },
     {
@@ -642,7 +642,7 @@
         "legacy_ds_rank": null,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-5 (fixed-base phase DEN67); test order is its run number (12 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Ceiling_hospital-rated_lay-in_3_8_in._clearance|a"
     },
     {
@@ -659,7 +659,7 @@
         "legacy_ds_rank": null,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-5 (fixed-base phase DEN67); test order is its run number (12 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Ceiling_hospital-rated_drywall_diaphragm|a"
     },
     {
@@ -676,7 +676,7 @@
         "legacy_ds_rank": null,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-5 (fixed-base phase DEN67); test order is its run number (12 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Ceiling_hospital-rated_corridor_lateral_support_bars|a"
     },
     {
@@ -22351,7 +22351,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-5 (fixed-base phase DEN67); test order is its run number (12 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Gas_piping_rigid_1_in._branch|a"
     },
     {
@@ -22368,7 +22368,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-6 (fixed-base phase DEN100); test order is its run number (13 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Gas_piping_rigid_3_4_in._branch|a"
     },
     {
@@ -22385,7 +22385,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-6 (fixed-base phase DEN100); test order is its run number (13 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Gas_piping_rigid_1_2_in._branch|a"
     },
     {
@@ -22402,7 +22402,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-6 (fixed-base phase DEN100); test order is its run number (13 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Gas_piping_flexible_CSST_1_in._riser|a"
     },
     {
@@ -22419,7 +22419,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-5 (fixed-base phase DEN67); test order is its run number (12 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Gas_piping_flexible_CSST_1_in._branch|a"
     },
     {
@@ -22436,7 +22436,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-6 (fixed-base phase DEN100); test order is its run number (13 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Gas_piping_flexible_CSST_3_4_in._branch|a"
     },
     {
@@ -22453,7 +22453,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "",
+        "notes": "Paper motion FB-6 (fixed-base phase DEN100); test order is its run number (13 of 13 motions).",
         "test": "Pantoli_NCS_DamageStates-2016|Gas_piping_flexible_CSST_1_2_in._branch|a"
     },
     {
