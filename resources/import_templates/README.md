@@ -57,7 +57,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05
+- ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05
 
 ## B.20.1.2.A: Unreinforced Masonry Parapet
 
@@ -108,9 +108,9 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- International Building Code 2000
-- International Building Code 2003
-- New Zealand standard NZS4284
+- International Building Code (2000)
+- International Building Code (2003)
+- NZS 4284
 
 ## B.20.2.2.B: Semi-unitized curtain walls
 
@@ -135,7 +135,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- International Building Code 2006
+- International Building Code (2006)
 
 ## B.20.3.1.A: Exterior Glazed Doors & Entrances - Swinging
 
@@ -377,9 +377,9 @@ No values recorded yet.
 **`governing_design_standard`**
 
 - ASTM E580
-- ASTM E580, 2014
+- ASTM E580 (2014)
 - ASTM E580/E580M-11b
-- International Building Code 2000
+- International Building Code (2000)
 
 ## D.10.1.1.A: Traction Elevators
 
@@ -393,7 +393,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- ASME A17.1 provisions
+- ASME A17.1
 
 ## D.10.1.1.B: Hydraulic Elevators
 
@@ -510,8 +510,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- NFPA - 13 (2010)
-- NFPA-13 (2010)
+- NFPA 13 (2010)
 - NZS 4541 (2020)
 
 ## D.40.1.1.B: Fire Sprinkler Drop Standard Threaded Steel
@@ -642,7 +641,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- Chinese Q/GDW11132-2013
+- Q/GDW 11132-2013
 
 ## D.50.1.2.C: Distribution Panel
 

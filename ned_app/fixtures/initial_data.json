@@ -98075,7 +98075,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "New Zealand standard NZS4284",
+    "governing_design_standard": "NZS 4284",
     "design_objective": "",
     "comp_description": "Commercial, typical dry-glazed curtain wall. Installed panes into aluminum framing with PVC wedges for water sealing",
     "notes": ""
@@ -98096,7 +98096,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "New Zealand standard NZS4284",
+    "governing_design_standard": "NZS 4284",
     "design_objective": "",
     "comp_description": "Commercial, typical dry-glazed curtain wall. Installed panes into aluminum framing with PVC wedges for water sealing",
     "notes": ""
@@ -98117,7 +98117,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "New Zealand standard NZS4284",
+    "governing_design_standard": "NZS 4284",
     "design_objective": "",
     "comp_description": "Commercial, typical dry-glazed curtain wall. Installed panes into aluminum framing with PVC wedges for water sealing",
     "notes": ""
@@ -98138,7 +98138,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "New Zealand standard NZS4284",
+    "governing_design_standard": "NZS 4284",
     "design_objective": "",
     "comp_description": "Commercial, typical dry-glazed curtain wall, with additional seismic frame clearance Installed panes into aluminum framing with PVC wedges for water sealing",
     "notes": ""
@@ -98159,7 +98159,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "New Zealand standard NZS4284",
+    "governing_design_standard": "NZS 4284",
     "design_objective": "",
     "comp_description": "Commercial, typical dry-glazed curtain wall, with additional seismic frame clearance Installed panes into aluminum framing with PVC wedges for water sealing",
     "notes": ""
@@ -98180,7 +98180,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "New Zealand standard NZS4284",
+    "governing_design_standard": "NZS 4284",
     "design_objective": "",
     "comp_description": "Commercial, typical dry-glazed curtain wall, with additional seismic frame clearance Installed panes into aluminum framing with PVC wedges for water sealing",
     "notes": ""
@@ -98222,7 +98222,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with undersized tiles (23.5\" x 23.5\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98243,7 +98243,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with undersized tiles (23.5\" x 23.5\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98264,7 +98264,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with undersized tiles (23.5\" x 23.5\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98285,7 +98285,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with undersized tiles (23.5\" x 23.5\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98306,7 +98306,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with undersized tiles (23.5\" x 23.5\") and retainer clips installed on 1.22 m (4-ft) long cross tees to prevent panel dislodgement. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98327,7 +98327,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with undersized tiles (23.5\" x 23.5\") and retainer clips installed on 1.22 m (4-ft) long cross tees to prevent panel dislodgement. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98348,7 +98348,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with undersized tiles (23.5\" x 23.5\") and retainer clips installed on 1.22 m (4-ft) long cross tees to prevent panel dislodgement. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98369,7 +98369,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid made using recycled grid components (undamaged components from prior test configurations) and undersized tiles (23.5\" x 23.5\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98390,7 +98390,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid made using recycled grid components (undamaged components from prior test configurations) and undersized tiles (23.5\" x 23.5\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98411,7 +98411,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid made using recycled grid components (undamaged components from prior test configurations) and undersized tiles (23.5\" x 23.5\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98432,7 +98432,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and without compression post. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. 45deg spay cables as diagonal restrainsts were kept in place.",
     "notes": ""
@@ -98453,7 +98453,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98474,7 +98474,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98495,7 +98495,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98516,7 +98516,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98537,7 +98537,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98558,7 +98558,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and retainer clips installed on 1.22 m (4-ft) long cross tees to prevent panel dislodgement. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98579,7 +98579,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98600,7 +98600,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\"). Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98621,7 +98621,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and retainer clips installed on 1.22 m (4-ft) long cross tees to prevent panel dislodgement. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98642,7 +98642,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and retainer clips installed on 1.22 m (4-ft) long cross tees to prevent panel dislodgement. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98663,7 +98663,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and retainer clips installed on 1.22 m (4-ft) long cross tees to prevent panel dislodgement. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. One compression post, 5' away from South and East edges, fastened to main runner and extended up to structural frame using 45° diagonal splay cables",
     "notes": ""
@@ -98684,7 +98684,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and without compression post. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. 45deg spay cables as diagonal restrainsts were kept in place.",
     "notes": ""
@@ -98705,7 +98705,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and without compression post. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. 45deg spay cables as diagonal restrainsts were kept in place.",
     "notes": ""
@@ -98726,7 +98726,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and without compression post. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. 45deg spay cables as diagonal restrainsts were kept in place.",
     "notes": ""
@@ -98747,7 +98747,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and without compression post. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. 45deg spay cables as diagonal restrainsts were kept in place.",
     "notes": ""
@@ -98768,7 +98768,7 @@
     "comp_detail": "Floating",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4",
     "comp_description": "16' x 16' suspended ceiling grid with normal sized tiles (23.75\" x 23.75\") and without compression post. Fixed (attached to wall molding with rivets on South and West sides) - Floating (runners on North and East sides floated free) system. 4ft o.c. main beams, 4ft long cross-tees at 2' o.c. and 2ft long cross-tees at 4' o.c. 45deg spay cables as diagonal restrainsts were kept in place.",
     "notes": ""
@@ -101393,7 +101393,7 @@
     "comp_detail": "Mounted on a bus canister on a steel supporting frame",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "Chinese Q/GDW11132-2013",
+    "governing_design_standard": "Q/GDW 11132-2013",
     "design_objective": "",
     "comp_description": "The polymer composite bushing is shown in Figure 1b. The total length of the composite bushing is 12.27 m, and the length of the composite polymer composite insulator is\n11.25 m. Similar to the porcelain counterpart, the polymer composite insulator is installed in\nan aluminum flange, and a central conductor is installed in the insulator, with a 0.5-MPa air\npressure SF6. To increase the outer insulating distance, the sheds made by silicone rubber\nare set around the outer surface of the GFRP composite insulator. The inner and outer\ndiameters of the composite bushing are 1000 mm and 1048 mm, respectively. Moreover,\nthe total weight of the composite bushing is 4400 kg, and the centre of gravity is a 5.6 m\ndistance to the flange.",
     "notes": ""
@@ -101414,7 +101414,7 @@
     "comp_detail": "Mounted on a bus canister on a steel supporting frame",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "Chinese Q/GDW11132-2013",
+    "governing_design_standard": "Q/GDW 11132-2013",
     "design_objective": "",
     "comp_description": "The porcelain bushing was mounted\nin a copper flange, and the porcelain bushing and flange were connected by cement. To\ntransmit the electrical current, an aluminum central conductor was installed in the bushing.\nA terminal pad was installed at the top of the bushing to connect the conductor. Besides, a\ngrading ring was mounted on the bushing to maintain the electromagnetic field around\nthe terminal pad, and SF6 insulating gas were filled in the bushing for internal insulation,\nwith an air pressure of 0.45 MPa. The total length of the porcelain bushing is 12.475 m,\nwith a length of the porcelain part of 10.5 m. The total weight of the porcelain bushing\nis 6300 kg, and the location of the centre of gravity is distanced to the flange with 4.45 m.",
     "notes": ""
@@ -102065,7 +102065,7 @@
     "comp_detail": "Braced",
     "material": "Steel",
     "size_class": "",
-    "governing_design_standard": "NFPA-13 (2010)",
+    "governing_design_standard": "NFPA 13 (2010)",
     "design_objective": "",
     "comp_description": "Pressure = 50 psi\nRiser pipe = 4 in diameter\nBranch pipe= 2 in diameter (update if necessary)\narmovers=1 in diameter\nPlenum depth varied from 12 in to 22 in\nHangers = 10mm (3/8 in) dia threaded rods\nBraces = 1 in schedule 40 pipes oriented at 45 degrees\nWire restrainers(splay wires) = 12 g wires @ 45 degrees\nBraces and Wire restrainers connected to concrete deck through 10 mm (3/8 in) Hilti KB-TZ expansion anchors\nThe gap between the sprinkler hed and ceiling tile was either 2 in or no gap.\nThe ceiling system looks like braced.",
     "notes": ""
@@ -102800,7 +102800,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Planar Specimen, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102821,7 +102821,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Planar Specimen, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102842,7 +102842,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Planar Specimen, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102863,7 +102863,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Planar Specimen, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102884,7 +102884,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Planar Specimen, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102905,7 +102905,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Planar Specimen, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102926,7 +102926,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, L-shaped configuration, in-plane panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102947,7 +102947,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, L-shaped configuration, in-plane panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102968,7 +102968,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, L-shaped configuration, in-plane panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -102989,7 +102989,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, L-shaped configuration, in-plane panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103010,7 +103010,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, L-shaped configuration, in-plane panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103031,7 +103031,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, L-shaped configuration, in-plane panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103052,7 +103052,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103073,7 +103073,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103094,7 +103094,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103115,7 +103115,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103136,7 +103136,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103157,7 +103157,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103178,7 +103178,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103199,7 +103199,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103220,7 +103220,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103241,7 +103241,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103262,7 +103262,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Aluminum framing, square corners, Corner Cond. Specimen, combined in-plane panels from in-plane and L-shaped tests. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.89:1",
     "notes": ""
@@ -103283,7 +103283,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, Short side. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 2.83:1",
     "notes": ""
@@ -103304,7 +103304,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Planar Specimen. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103325,7 +103325,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Planar Specimen. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103346,7 +103346,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Planar Specimen. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103367,7 +103367,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Planar Specimen. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103388,7 +103388,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Planar Specimen. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103409,7 +103409,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Planar Specimen. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103430,7 +103430,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, in-plane. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103451,7 +103451,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, in-plane. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103472,7 +103472,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, in-plane. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103493,7 +103493,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, in-plane. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103514,7 +103514,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, in-plane. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103535,7 +103535,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, in-plane. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103556,7 +103556,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103577,7 +103577,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103598,7 +103598,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103619,7 +103619,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103640,7 +103640,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103661,7 +103661,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103682,7 +103682,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103703,7 +103703,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103724,7 +103724,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103745,7 +103745,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103766,7 +103766,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103787,7 +103787,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103808,7 +103808,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103829,7 +103829,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, combined. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 1.88:1",
     "notes": ""
@@ -103850,7 +103850,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2006",
+    "governing_design_standard": "International Building Code (2006)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes], Corner Cond. Specimen, Short side. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 2.82:1",
     "notes": ""
@@ -103871,7 +103871,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.030 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -103892,7 +103892,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.030 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -103913,7 +103913,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.030 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -103934,7 +103934,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.030 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -103955,7 +103955,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.030 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -103976,7 +103976,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.030 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -103997,7 +103997,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.060 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104018,7 +104018,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.060 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104039,7 +104039,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.060 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104060,7 +104060,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.060 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104081,7 +104081,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.060 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104102,7 +104102,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.060 PVB) IGU , Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104123,7 +104123,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer AN LAM (0.030 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104144,7 +104144,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer AN LAM (0.030 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104165,7 +104165,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer AN LAM (0.030 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104186,7 +104186,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer AN LAM (0.030 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104207,7 +104207,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer AN LAM (0.030 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104228,7 +104228,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer AN LAM (0.030 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104249,7 +104249,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/8 in. (3 mm) outer Heat strengthened (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104270,7 +104270,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/8 in. (3 mm) outer Heat strengthened (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104291,7 +104291,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/8 in. (3 mm) outer Heat strengthened (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104312,7 +104312,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/8 in. (3 mm) outer Heat strengthened (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104333,7 +104333,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/8 in. (3 mm) outer Heat strengthened (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104354,7 +104354,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/8 in. (3 mm) outer Heat strengthened (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104375,7 +104375,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer \"Heat strengthened\" (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104396,7 +104396,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer \"Heat strengthened\" (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104417,7 +104417,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer \"Heat strengthened\" (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104438,7 +104438,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer \"Heat strengthened\" (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104459,7 +104459,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer \"Heat strengthened\" (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104480,7 +104480,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer Fully Tempered (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104501,7 +104501,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer Fully Tempered (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104522,7 +104522,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer Fully Tempered (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104543,7 +104543,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer Fully Tempered (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104564,7 +104564,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer Fully Tempered (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104585,7 +104585,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) inner AN / 1/2 in. (13 mm) outer Fully Tempered (0.060 PVB) IGU, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104606,7 +104606,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN LAM (0.030 PVB), Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104627,7 +104627,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN LAM (0.030 PVB), Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104648,7 +104648,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN LAM (0.030 PVB), Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104669,7 +104669,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN LAM (0.030 PVB), Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104690,7 +104690,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN LAM (0.030 PVB), Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104711,7 +104711,7 @@
     "comp_detail": "Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2000",
+    "governing_design_standard": "International Building Code (2000)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN LAM (0.030 PVB), Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -104732,7 +104732,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Square corners, Cut edge finish, cut corner finish",
     "notes": ""
@@ -104753,7 +104753,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Heat-strengthened",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) HS monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 3/4in. (19mm), flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -104774,7 +104774,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Heat-strengthened",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) HS monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 3/4in. (19mm), flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -104942,7 +104942,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), Seamed edge finish, rough ground corner finish",
     "notes": ""
@@ -104963,7 +104963,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), Seamed edge finish, rough ground corner finish",
     "notes": ""
@@ -104984,7 +104984,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), Seamed edge finish, rough ground corner finish",
     "notes": ""
@@ -105005,7 +105005,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), Seamed edge finish, rough ground corner finish",
     "notes": ""
@@ -105026,7 +105026,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Square corners, flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105047,7 +105047,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Square corners, flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105068,7 +105068,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Square corners, flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105089,7 +105089,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105110,7 +105110,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105131,7 +105131,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105152,7 +105152,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105173,7 +105173,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105194,7 +105194,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25mm), flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105215,7 +105215,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1/2 in. (13 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105236,7 +105236,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1/2 in. (13 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105257,7 +105257,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1/2 in. (13 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105278,7 +105278,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1/2 in. (13 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105299,7 +105299,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 3/4 in. (19 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105320,7 +105320,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 3/4 in. (19 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105341,7 +105341,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 3/4 in. (19 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105362,7 +105362,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105383,7 +105383,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105404,7 +105404,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 3 in. (76 mm). Cut edge finish, ground corner finish",
     "notes": ""
@@ -105425,7 +105425,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25 mm). Seamed edge finish, ground corner finish",
     "notes": ""
@@ -105446,7 +105446,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25 mm). Seamed edge finish, ground corner finish",
     "notes": ""
@@ -105467,7 +105467,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25 mm). Seamed edge finish, ground corner finish",
     "notes": ""
@@ -105488,7 +105488,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 3/4 in. (19 mm). Flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105509,7 +105509,7 @@
     "comp_detail": "Dry-glazed stick built - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic glazing, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5. Corner radius = 1 in. (25 mm). Flat polish edge finish, flat polish corner finish",
     "notes": ""
@@ -105698,7 +105698,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic, 2-sided SSG, Center Panel, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105719,7 +105719,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic, 2-sided SSG, Center Panel, Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105740,7 +105740,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105761,7 +105761,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105782,7 +105782,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105803,7 +105803,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) AN monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105824,7 +105824,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG,Center Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105845,7 +105845,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG,Center Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105866,7 +105866,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105887,7 +105887,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105908,7 +105908,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105929,7 +105929,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Fully tempered",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105950,7 +105950,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed and Laminated",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG,Center Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105971,7 +105971,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed and Laminated",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG,Center Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -105992,7 +105992,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed and Laminated",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106013,7 +106013,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed and Laminated",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106034,7 +106034,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed and Laminated",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106055,7 +106055,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Monolithic (single-pane)",
     "material": "Annealed and Laminated",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106076,7 +106076,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes, 1/2 in. air space], 2-sided SSG, Center Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106097,7 +106097,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes, 1/2 in. air space], 2-sided SSG, Center Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106118,7 +106118,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes], 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106139,7 +106139,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes], 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106160,7 +106160,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes], 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -106181,7 +106181,7 @@
     "comp_detail": "Structural sealant glazing (SSG) - Insulated Glazing Units (IGUs) (Double-, triple-pane)",
     "material": "Annealed",
     "size_class": "",
-    "governing_design_standard": "International Building Code 2003",
+    "governing_design_standard": "International Building Code (2003)",
     "design_objective": "",
     "comp_description": "1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes], 2-sided SSG, Outside Panel. Glass-to-Frame Clearance = 0.43 in. (11 mm). Aspect Ratio = 6:5",
     "notes": ""
@@ -109478,7 +109478,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Sliding connection - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 13' 11\" tall, floor-to-floor. Panels are supported by two bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a sliding mechanism. The clear length between the panel and the sliding connection is 7\". All the joints are sealed with caulking.",
     "notes": ""
@@ -109499,7 +109499,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Sliding connection - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 13' 11\" tall, floor-to-floor. Panels are supported by two bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a sliding mechanism. The clear length between the panel and the sliding connection is effectively zero (snug). All the joints are sealed with caulking.",
     "notes": ""
@@ -109520,7 +109520,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Flexing threaded tie-rod - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 13' 11\" tall, floor-to-floor. Panels are supported by two bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a flexing of the tieback rod. The free length of the upper tieback rods are 14.9\". All the joints are sealed with caulking.",
     "notes": ""
@@ -109541,7 +109541,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Flexing threaded tie-rod - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 13' 11\" tall, floor-to-floor. Panels are supported by two bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a flexing of the tieback rod. The free length of the upper tieback rods are 18.9\". All the joints are sealed with caulking.",
     "notes": ""
@@ -109562,7 +109562,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Sliding connection - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 15' 5\" tall, floor-to-floor. Panels are supported by two bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a sliding mechanism. The clear length between the panel and the sliding connection is 3.5\". All the joints are sealed with caulking.",
     "notes": ""
@@ -109583,7 +109583,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Sliding connection - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 15' 5\" tall, floor-to-floor. Panels are supported by two bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a sliding mechanism. The clear length between the panel and the sliding connection is effectively zero (snug). All the joints are sealed with caulking.",
     "notes": ""
@@ -109604,7 +109604,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Flexing threaded tie-rod - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 15' 5\" tall, floor-to-floor. Panels are supported by two bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a flexing of the tieback rod. The free length of the upper tieback rods is 14.9\". All the joints are sealed with caulking.",
     "notes": ""
@@ -109625,7 +109625,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Flexing threaded tie-rod - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 15' 5\" tall, floor-to-floor. Panels are supported by two bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a flexing of the tieback rod. The free length of the upper tieback rods is 10.9\". All the joints are sealed with caulking.",
     "notes": ""
@@ -109646,7 +109646,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Flexing ductile plate - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 13' 11\" tall, floor-to-floor. Panels are supported by bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a flexing of the tieback rod with a ductile plate attachement to asbsorb plastic out of plane deformations. The joint size was 1’’ for the butt-return joint and ¾’’ for the miter joint, which allowed a movement of 1.06’’ due to the inclination. All the joints were filled with caulking.",
     "notes": ""
@@ -109667,7 +109667,7 @@
     "comp_detail": "Horizontal sliding or ductile connection - Flexing ductile plate - sealant between joints",
     "material": "",
     "size_class": "",
-    "governing_design_standard": "ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05",
+    "governing_design_standard": "ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05",
     "design_objective": "\"Structural design criteria and detailing conformed to requirements of ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05 for regions of high seismicity. Nonlinear time history analyses of the building were conducted and used to predict interstory drift ratios (IDRs) anticipated during design and maximum credible earthquake events and were used to size the joints and design the slotted and flexing rod connections. The expected peak drifts were 2% and 1.1% at the fourth and fifth level, respectively. In terms of forces, the preliminary analysis predicted a short period spectral acceleration SDS of 2.33 g, 1.60 g and 2.84 at the fourth floor, fifth floor, and roof respectively.\"",
     "comp_description": "5\" thick Architectural Precast Concrete (APC) Cladding APC cladding with punched window openings. Panels are 15' 5\" tall, floor-to-floor. Panels are supported by bearing connections at the bottom and 0.75\" diameter tieback connections at the top. Upper tieback connections are designed to accomodate seismic drifts through a flexing of the tieback rod with a ductile plate attachement to asbsorb plastic out of plane deformations. The joint size was 1’’ for the butt-return joint and ¾’’ for the miter joint, which allowed a movement of 1.06’’ due to the inclination. All the joints were filled with caulking.",
     "notes": ""
@@ -110087,7 +110087,7 @@
     "comp_detail": "Braced",
     "material": "Steel",
     "size_class": "",
-    "governing_design_standard": "NFPA - 13 (2010)",
+    "governing_design_standard": "NFPA 13 (2010)",
     "design_objective": "",
     "comp_description": "Full-scale fire sprinkler piping system, Concrete floor, beams and columns, steel pipes, pressurized, Riser and the main pipe: groove fit,\nother joints: threaded, No ceiling interaction, Braced according to NFPA-13 (2010)",
     "notes": ""
@@ -110906,7 +110906,7 @@
     "comp_detail": "Braced",
     "material": "Steel",
     "size_class": "",
-    "governing_design_standard": "NFPA - 13 (2010)",
+    "governing_design_standard": "NFPA 13 (2010)",
     "design_objective": "",
     "comp_description": "Plenum depth: 18 in. (457 mm), Schedule 40 steel pipes, 50 psi\n(0.35 MPa), joints: Riser and the main pipe: groove fit, other joints: threaded, Sprinkler heads embedded braced ceiling tiles",
     "notes": ""
@@ -111431,7 +111431,7 @@
     "comp_detail": "Braced",
     "material": "Steel",
     "size_class": "",
-    "governing_design_standard": "NFPA - 13 (2010)",
+    "governing_design_standard": "NFPA 13 (2010)",
     "design_objective": "",
     "comp_description": "Plenum depth: 18 in. (457 mm), Schedule 40 steel pipes, 50 psi\n(0.35 MPa), joints: Riser and the main pipe: groove fit, other joints: threaded, Sprinkler heads embedded braced ceiling tiles",
     "notes": ""
@@ -113699,7 +113699,7 @@
     "comp_detail": "Perimeter-fixed",
     "material": "Ceiling tile - Light-weight (<= 2 psf)",
     "size_class": "> 144 ft² and <= 1000 ft²",
-    "governing_design_standard": "ASTM E580, 2014",
+    "governing_design_standard": "ASTM E580 (2014)",
     "design_objective": "",
     "comp_description": "exposed cross tees with main runners",
     "notes": ""
@@ -116030,7 +116030,7 @@
     "comp_detail": "Traction",
     "material": "Heavy-weight (metal)",
     "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
+    "governing_design_standard": "ASME A17.1",
     "design_objective": "",
     "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
     "notes": ""
