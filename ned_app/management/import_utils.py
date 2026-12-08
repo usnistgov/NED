@@ -191,15 +191,17 @@ def coerce_value(field, val):
     """
     Coerce a CSV string value to the appropriate Python type for JSON.
 
-    Unparsable numeric/boolean values are returned unchanged; producing valid
-    JSON is the goal here, and any type errors surface when the data is ingested.
+    Integer and float fields become numbers, and blank becomes None; every
+    other field stays a string. An unparsable number is returned unchanged;
+    producing valid JSON is the goal here, and any type errors surface when the
+    data is ingested.
 
     Args:
         field (str): The field name.
         val (str): The raw string value from the CSV.
 
     Returns:
-        int | float | bool | str | None: The coerced value.
+        int | float | str | None: The coerced value.
     """
     if val == '' or val is None:
         if field in _INT_FIELDS or field in _FLOAT_FIELDS:

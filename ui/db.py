@@ -18,7 +18,7 @@ _FLAT_VIEW_SQL = os.path.join(
 def _connect() -> sqlite3.Connection:
     """Open the database with the flat observation view created on it.
 
-    Reads _DB_PATH at call time, since tests and the AC19 capture patch it.
+    Reads _DB_PATH at call time, since tests patch it.
     The view is TEMP, so it lives only on this connection and the database
     file never stores it. Not cached: st.cache_data caches the DataFrames.
     """

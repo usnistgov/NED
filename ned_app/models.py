@@ -1191,7 +1191,7 @@ class Test(models.Model):
 
     @property
     def damaged_by_earlier_test(self):
-        """Whether an earlier test holds observations; None if the order can't tell (design 2.2)."""
+        """Whether an earlier test holds observations; None if the orders can't tell."""
         others = self.specimen.test_set.exclude(pk=self.pk)
         if (
             self.test_order is not None

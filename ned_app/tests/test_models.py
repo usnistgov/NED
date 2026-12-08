@@ -719,7 +719,7 @@ class SpecimenAndTestModelTest(TestCase):
 
 
 class DamagedByEarlierTestTest(TestCase):
-    """Test cases for Test.damaged_by_earlier_test, in every case of design 2.2."""
+    """Test cases for Test.damaged_by_earlier_test: true, false and unknown."""
 
     def setUp(self):
         self.reference = Reference.objects.create(
@@ -798,9 +798,9 @@ class DamagedByEarlierTestTest(TestCase):
 
 
 class SchemaTest(TestCase):
-    """The schema matches design 2.1 and 2.2, and the migrations match the models."""
+    """The fields and hierarchy links are the declared ones, and the migrations match."""
 
-    # Design 2.2's Observation table. None of the columns that moved to the
+    # Observation's declared fields. None of the columns that moved to the
     # hierarchy, nor reference, may come back.
     OBSERVATION_FIELDS = (
         'id',
@@ -822,7 +822,7 @@ class SchemaTest(TestCase):
         'legacy_ds_rank',
     )
 
-    # Design 2.1's FK table: (model, field, parent model, the parent field it
+    # Every hierarchy foreign key: (model, field, parent model, the parent field it
     # points at).
     HIERARCHY_FKS = (
         (Program, 'reference', Reference, 'reference_id'),

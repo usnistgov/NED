@@ -6,7 +6,8 @@ def populate_observation_id(apps, schema_editor):
     Derive Observation.observation_id as '{test_id}|{label}'.
 
     Historical models don't run the custom save(), so the id is computed here.
-    Every observation must already have a test and a label (Stage 8).
+    Every observation must already have a test and a label, set when the data
+    was converted to the hierarchy.
     """
     Observation = apps.get_model('ned_app', 'Observation')
 

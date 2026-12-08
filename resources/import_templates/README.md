@@ -650,7 +650,7 @@ No values recorded yet.
 
 **`size_class`**
 
-- 1-1/3 inch outer-dia 1/8 inch thickness
+- 1-1/3 inch outer-dia, 1/8 inch thickness
 - 1-3/5 x1-3/5x0.06 inch
 - 6/7x1-5/8x0.06 inch
 
