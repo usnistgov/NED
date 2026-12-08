@@ -113743,7 +113743,7 @@
     "size_class": "",
     "governing_design_standard": "ANSI/SDI A250.8-23; NAAMM HMMA 810-09",
     "design_objective": "standard practice",
-    "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame. Door size 1.02 m by 2.18 m.",
+    "comp_description": "Hollow-metal swing door with cylindrical door latch, on line C at level 2, open during testing. 90 min fire rating for door, 20 min fire rating for door frame. Door size 1.02 m by 2.18 m.",
     "notes": ""
   }
 },
@@ -113764,7 +113764,7 @@
     "size_class": "",
     "governing_design_standard": "ANSI/SDI A250.8-23; NAAMM HMMA 810-09",
     "design_objective": "standard practice",
-    "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame. Door size 1.02 m by 2.18 m.",
+    "comp_description": "Hollow-metal swing door with cylindrical door latch, on line D at level 2, closed during testing. 90 min fire rating for door, 20 min fire rating for door frame. Door size 1.02 m by 2.18 m.",
     "notes": ""
   }
 },
@@ -113785,7 +113785,7 @@
     "size_class": "",
     "governing_design_standard": "ANSI/SDI A250.8-23; NAAMM HMMA 810-09",
     "design_objective": "standard practice",
-    "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame. Door size 1.02 m by 2.18 m.",
+    "comp_description": "Two hollow-metal swing doors with cylindrical door latches, on lines D and E at level 3, closed during testing. 90 min fire rating for each door, 20 min fire rating for each door frame. Each door is 1.02 m by 2.18 m.",
     "notes": ""
   }
 },
@@ -113806,7 +113806,7 @@
     "size_class": "",
     "governing_design_standard": "ANSI/SDI A250.8-23; NAAMM HMMA 810-09",
     "design_objective": "standard practice",
-    "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame. Door size 1.02 m by 2.18 m.",
+    "comp_description": "Two hollow-metal swing doors with cylindrical door latches, on lines D and E at level 6, closed during testing. 90 min fire rating for each door, 20 min fire rating for each door frame. Each door is 1.02 m by 2.18 m.",
     "notes": ""
   }
 },
@@ -113827,7 +113827,7 @@
     "size_class": "",
     "governing_design_standard": "ANSI/SDI A250.8-23; NAAMM HMMA 810-09",
     "design_objective": "standard practice",
-    "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame. Door size 1.02 m by 2.18 m.",
+    "comp_description": "Hollow-metal swing door with cylindrical door latch, on line D at level 9, closed during testing. 90 min fire rating for door, 20 min fire rating for door frame. Door size 1.02 m by 2.18 m.",
     "notes": ""
   }
 },
