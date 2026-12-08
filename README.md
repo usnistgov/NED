@@ -80,6 +80,14 @@ The purpose of the DS Class attribute is to provide a first-pass structured grou
 
 All observations of damage in the database are assigned into one of the three aforementioned DS classes; if for some reason a damage state class cannot be identified by the contributor, it should be flagged as “unknown”. When in doubt, we err towards assigning observed damage as consequential, to allow the later fragility developers the option to decide whether or not to include the observation in their fragility development.
 
+#### New Specimen or New Test
+A specimen is one physical installation of one component, and a test is one loading run of it. When a reference loads the same installation again, decide whether the result is a new specimen or another test of the same specimen. This is a judgment call, guided by these cases:
+-	**A physical change that alters the specimen's target performance or installation makes a new specimen**, for example adding bracing to an unbraced component, or removing it. Give the new specimen its own label, and say in its `notes` which specimen it was changed from.
+-	**A repair that restores the specimen to its state before it was first damaged, without changing its target performance or installation, makes a new test of the same specimen.** Record the damage carried into the test in `prior_damage` and the repair in `prior_damage_repaired`.
+-	**A change to the test setup is a variation of the test, not a new specimen**, for example the loading condition, an axial load, the position of a movable object in the building, or the location of an elevator cab and counterweight. Record the variation in the test's label, `loading_protocol` or `notes`.
+
+Several tests of one specimen each need a `test_order` (see the `test_order` rule under [Label rules](#label-rules)). Where a case fits none of these, choose the closest reading and explain the choice in the notes.
+
 ## Setting up the environment
 NED manages its Python environment with [uv](https://docs.astral.sh/uv/). Install it once, with no admin rights required:
 ```bash
@@ -301,6 +309,8 @@ Start from `resources/import_templates/observation_template.csv`. Rows that desc
 | `damage_location`, `ds_description`, `ds_class`, `edp_metric`, `edp_unit`, `edp_value`, `alt_edp_metric`, `alt_edp_unit`, `alt_edp_value`, `notes` | Observation | `ds_description`, `ds_class`, `edp_metric`, `edp_unit`, `edp_value` | `edp_value` may be blank only when it is genuinely unavailable |
 
 The **identity columns**, `reference`, `facility`, `specimen`, `test` and `observation`, must be in the header and filled in on every row. Rows are grouped by them: the rows with the same `reference` and `program` belong to one program, the rows with the same `specimen` label in that program to one specimen, the rows with the same `test` label in that specimen to one test, and every row is one observation.
+
+Whether a reloading of the same installation is a new specimen or another test of it is explained under [New Specimen or New Test](#new-specimen-or-new-test).
 
 A few fields are not in the template. A new facility or program is created with a blank `name` and `notes` (the command reminds you to name a new facility), and a new specimen with no reference override (`Specimen.reference` is null). Set them afterwards by editing the JSON.
 

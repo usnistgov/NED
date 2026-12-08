@@ -967,6 +967,11 @@ class Specimen(models.Model):
     """
     A physical specimen tested in a program, at one facility.
 
+    A physical change that alters its target performance or installation, such
+    as adding bracing, makes a new specimen. A repair, or a change to the test
+    setup, is another Test of the same specimen (README, "New Specimen or New
+    Test").
+
     Attributes:
         specimen_id (str): Derived identity, '{program_id}|{label}'.
         program (Program): The program the specimen belongs to.
@@ -1097,6 +1102,10 @@ class Specimen(models.Model):
 class Test(models.Model):
     """
     One test of a specimen: a loading run whose damage is recorded as observations.
+
+    A retest after a repair, or with a different test setup, is a new Test of the
+    same specimen; prior_damage and prior_damage_repaired record what it carried
+    in.
 
     Attributes:
         test_id (str): Derived identity, '{specimen_id}|{label}'.
