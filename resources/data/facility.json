@@ -100,5 +100,11 @@
         "location": "Uji, Japan",
         "name": "Kyoto University Disaster Prevention Research Institute (DPRI)",
         "notes": ""
+    },
+    {
+        "label": "SESTEC",
+        "location": "Republic of Korea",
+        "name": "Seismic Research and Test Center (SESTEC)",
+        "notes": ""
     }
 ]

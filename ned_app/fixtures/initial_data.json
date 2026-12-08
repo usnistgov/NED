@@ -29891,7 +29891,7 @@
     "alt_edp_value": null,
     "legacy_ds_rank": 2,
     "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.61",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|2",
     "label": "01",
     "damage_location": ""
@@ -29913,7 +29913,7 @@
     "alt_edp_value": null,
     "legacy_ds_rank": 3,
     "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.62",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|3",
     "label": "01",
     "damage_location": ""
@@ -29935,7 +29935,7 @@
     "alt_edp_value": null,
     "legacy_ds_rank": 4,
     "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.63",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|4",
     "label": "01",
     "damage_location": ""
@@ -29957,7 +29957,7 @@
     "alt_edp_value": null,
     "legacy_ds_rank": 5,
     "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.64",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|5",
     "label": "01",
     "damage_location": ""
@@ -29979,7 +29979,7 @@
     "alt_edp_value": null,
     "legacy_ds_rank": 6,
     "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.65",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|6",
     "label": "01",
     "damage_location": ""
@@ -29990,7 +29990,7 @@
   "pk": 1232,
   "fields": {
     "observation_id": "Chang-2021|MCC|7|01",
-    "ds_description": "No damage",
+    "ds_description": "Structural damage: sliding of the bolts and panels at the bolted joints inside the cabinet; the natural frequency in X fell by 13.8%.",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
     "edp_metric": "Peak Floor Acceleration, horizontal",
@@ -30000,8 +30000,8 @@
     "alt_edp_unit": "",
     "alt_edp_value": null,
     "legacy_ds_rank": 7,
-    "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.66",
+    "ds_class": "Consequential",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|7",
     "label": "01",
     "damage_location": ""
@@ -30012,7 +30012,7 @@
   "pk": 1233,
   "fields": {
     "observation_id": "Chang-2021|MCC|8|01",
-    "ds_description": "chattering occurred in the relay",
+    "ds_description": "Trip and relay chattering at C1, with further structural damage to the cabinet; the natural frequency in X fell by 10.7%.",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
     "edp_metric": "Peak Floor Acceleration, horizontal",
@@ -30022,8 +30022,8 @@
     "alt_edp_unit": "",
     "alt_edp_value": null,
     "legacy_ds_rank": 8,
-    "ds_class": "Inconsequential",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.67",
+    "ds_class": "Consequential",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|8",
     "label": "01",
     "damage_location": ""
@@ -30045,7 +30045,7 @@
     "alt_edp_value": null,
     "legacy_ds_rank": 9,
     "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.68",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|9",
     "label": "01",
     "damage_location": ""
@@ -30067,7 +30067,7 @@
     "alt_edp_value": null,
     "legacy_ds_rank": 10,
     "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.69",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|10",
     "label": "01",
     "damage_location": ""
@@ -30078,7 +30078,7 @@
   "pk": 1236,
   "fields": {
     "observation_id": "Chang-2021|MCC|11|01",
-    "ds_description": "No damage",
+    "ds_description": "Structural damage: sliding of the bolts and panels at the bolted joints inside the cabinet; the natural frequency in X fell by 13.6%.",
     "legacy_prior_damage": "chattering occurred in the relay",
     "legacy_prior_damage_repaired": "No",
     "edp_metric": "Peak Floor Acceleration, horizontal",
@@ -30088,8 +30088,8 @@
     "alt_edp_unit": "",
     "alt_edp_value": null,
     "legacy_ds_rank": 11,
-    "ds_class": "No damage",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.70",
+    "ds_class": "Consequential",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|11",
     "label": "01",
     "damage_location": ""
@@ -30100,7 +30100,7 @@
   "pk": 1237,
   "fields": {
     "observation_id": "Chang-2021|MCC|12|01",
-    "ds_description": "additional chattering occurred in the relays",
+    "ds_description": "Trips at C1 and D4 and relay chattering at C1, with further structural damage to the cabinet; the natural frequency in X fell by 20%.",
     "legacy_prior_damage": "chattering occurred in the relay",
     "legacy_prior_damage_repaired": "No",
     "edp_metric": "Peak Floor Acceleration, horizontal",
@@ -30110,8 +30110,8 @@
     "alt_edp_unit": "",
     "alt_edp_value": null,
     "legacy_ds_rank": 12,
-    "ds_class": "Inconsequential",
-    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.71",
+    "ds_class": "Consequential",
+    "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
     "test": "Chang-2021|MCC|12",
     "label": "01",
     "damage_location": ""
@@ -96912,6 +96912,16 @@
   }
 },
 {
+  "model": "ned_app.facility",
+  "pk": 18,
+  "fields": {
+    "label": "SESTEC",
+    "name": "Seismic Research and Test Center (SESTEC)",
+    "location": "Republic of Korea",
+    "notes": ""
+  }
+},
+{
   "model": "ned_app.program",
   "pk": 1,
   "fields": {
@@ -100550,7 +100560,7 @@
   "fields": {
     "specimen_id": "Chang-2021|MCC",
     "program": "Chang-2021",
-    "facility": "Republic_of_Korea",
+    "facility": "SESTEC",
     "reference": null,
     "label": "MCC",
     "name": "Motor control center",

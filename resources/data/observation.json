@@ -20855,7 +20855,7 @@
         "legacy_ds_rank": 2,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.61",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|2"
     },
     {
@@ -20872,7 +20872,7 @@
         "legacy_ds_rank": 3,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.62",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|3"
     },
     {
@@ -20889,7 +20889,7 @@
         "legacy_ds_rank": 4,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.63",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|4"
     },
     {
@@ -20906,7 +20906,7 @@
         "legacy_ds_rank": 5,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.64",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|5"
     },
     {
@@ -20923,7 +20923,7 @@
         "legacy_ds_rank": 6,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.65",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|6"
     },
     {
@@ -20931,8 +20931,8 @@
         "alt_edp_unit": "",
         "alt_edp_value": null,
         "damage_location": "",
-        "ds_class": "No damage",
-        "ds_description": "No damage",
+        "ds_class": "Consequential",
+        "ds_description": "Structural damage: sliding of the bolts and panels at the bolted joints inside the cabinet; the natural frequency in X fell by 13.8%.",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
         "edp_value": 1.1,
@@ -20940,7 +20940,7 @@
         "legacy_ds_rank": 7,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.66",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|7"
     },
     {
@@ -20948,8 +20948,8 @@
         "alt_edp_unit": "",
         "alt_edp_value": null,
         "damage_location": "",
-        "ds_class": "Inconsequential",
-        "ds_description": "chattering occurred in the relay",
+        "ds_class": "Consequential",
+        "ds_description": "Trip and relay chattering at C1, with further structural damage to the cabinet; the natural frequency in X fell by 10.7%.",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
         "edp_value": 1.32,
@@ -20957,7 +20957,7 @@
         "legacy_ds_rank": 8,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.67",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|8"
     },
     {
@@ -20974,7 +20974,7 @@
         "legacy_ds_rank": 9,
         "legacy_prior_damage": "chattering occurred in the relay",
         "legacy_prior_damage_repaired": "No",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.68",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|9"
     },
     {
@@ -20991,7 +20991,7 @@
         "legacy_ds_rank": 10,
         "legacy_prior_damage": "chattering occurred in the relay",
         "legacy_prior_damage_repaired": "No",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.69",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|10"
     },
     {
@@ -20999,8 +20999,8 @@
         "alt_edp_unit": "",
         "alt_edp_value": null,
         "damage_location": "",
-        "ds_class": "No damage",
-        "ds_description": "No damage",
+        "ds_class": "Consequential",
+        "ds_description": "Structural damage: sliding of the bolts and panels at the bolted joints inside the cabinet; the natural frequency in X fell by 13.6%.",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
         "edp_value": 1.1,
@@ -21008,7 +21008,7 @@
         "legacy_ds_rank": 11,
         "legacy_prior_damage": "chattering occurred in the relay",
         "legacy_prior_damage_repaired": "No",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.70",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|11"
     },
     {
@@ -21016,8 +21016,8 @@
         "alt_edp_unit": "",
         "alt_edp_value": null,
         "damage_location": "",
-        "ds_class": "Inconsequential",
-        "ds_description": "additional chattering occurred in the relays",
+        "ds_class": "Consequential",
+        "ds_description": "Trips at C1 and D4 and relay chattering at C1, with further structural damage to the cabinet; the natural frequency in X fell by 20%.",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
         "edp_value": 1.32,
@@ -21025,7 +21025,7 @@
         "legacy_ds_rank": 12,
         "legacy_prior_damage": "chattering occurred in the relay",
         "legacy_prior_damage_repaired": "No",
-        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.71",
+        "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
         "test": "Chang-2021|MCC|12"
     },
     {
