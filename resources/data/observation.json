@@ -21043,7 +21043,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "He_GISBushings-2022|SYN1_3_porcelain|a"
+        "test": "He_GISBushings-2022|porcelain|SYN1-3"
     },
     {
         "alt_edp_metric": "",
@@ -21060,7 +21060,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "He_GISBushings-2022|SYN4_porcelain|a"
+        "test": "He_GISBushings-2022|porcelain|SYN4"
     },
     {
         "alt_edp_metric": "",
@@ -21077,7 +21077,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "He_GISBushings-2022|SYN1_3_GFRP|a"
+        "test": "He_GISBushings-2022|GFRP|SYN1-3"
     },
     {
         "alt_edp_metric": "",
@@ -21094,7 +21094,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "He_GISBushings-2022|SYN4_GFRP|a"
+        "test": "He_GISBushings-2022|GFRP|SYN4"
     },
     {
         "alt_edp_metric": "",
