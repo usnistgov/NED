@@ -3920,22 +3920,6 @@
         "size_class": ""
     },
     {
-        "comp_description": "1. The walls were all 8 ft. by 16 ft. (2440 mm by 4880 mm) size and framed with 2 in. by 4 in. (50 mm by 100 mm) nominal dimension lumber. All framing lumber was Grade #2 or better, Hem-Fir.\n2. The frames have double top plates, single bottom plates, 4 in. by 4 in. (100 mm by 100mm) endposts and intermediate single studs at 16 in. (406 mm) on center.\n3. All frames are sheathed on both sides with Standard grade, 1/2-inch (13 mm) gypsum sheathing wallboard.\n4. The 4x8 foot (1220 mm by 2440 mm) sheathing panels are applied to the wall horizontally.\n5. Fastener : Screws @ 16 in\n6. Constraint at top of wall: Fixed\n7. Wall opening: Door\n8. Method of construction: Floating Edge",
-        "comp_detail": "Full height - Fixed",
-        "component": "C.10.1.1.B",
-        "contributor": "NIST",
-        "design_objective": "",
-        "facility": "US",
-        "governing_design_standard": "",
-        "label": "Test_14R",
-        "material": "Wood stud with gypsum sheathing",
-        "name": "Test 14R",
-        "notes": "",
-        "program": "McMullin_GypsumWallsCUREE-2002",
-        "reference": null,
-        "size_class": ""
-    },
-    {
         "comp_description": "1. The walls were all 8 ft. by 16 ft. (2440 mm by 4880 mm) size and framed with 2 in. by 4 in. (50 mm by 100 mm) nominal dimension lumber. All framing lumber was Grade #2 or better, Hem-Fir.\n2. The frames have double top plates, single bottom plates, 4 in. by 4 in. (100 mm by 100mm) endposts and intermediate single studs at 16 in. (406 mm) on center.\n3. All frames are sheathed on both sides with Standard grade, 1/2-inch (13 mm) gypsum sheathing wallboard.\n4. The 4x8 foot (1220 mm by 2440 mm) sheathing panels are applied to the wall horizontally.\n5. Fastener : Screws @ 16 in\n6. Constraint at top of wall: Free\n7. Wall opening: Door\n8. Method of construction: Floating Edge",
         "comp_detail": "Full height - Fixed",
         "component": "C.10.1.1.B",
@@ -3952,22 +3936,6 @@
         "size_class": ""
     },
     {
-        "comp_description": "1. The walls were all 8 ft. by 16 ft. (2440 mm by 4880 mm) size and framed with 2 in. by 4 in. (50 mm by 100 mm) nominal dimension lumber. All framing lumber was Grade #2 or better, Hem-Fir.\n2. The frames have double top plates, single bottom plates, 4 in. by 4 in. (100 mm by 100mm) endposts and intermediate single studs at 16 in. (406 mm) on center.\n3. All frames are sheathed on both sides with Standard grade, 1/2-inch (13 mm) gypsum sheathing wallboard.\n4. The 4x8 foot (1220 mm by 2440 mm) sheathing panels are applied to the wall horizontally.\n5. Fastener : Screws @ 16 in\n6. Constraint at top of wall: Free\n7. Wall opening: Door\n8. Method of construction: Floating Edge",
-        "comp_detail": "Full height - Fixed",
-        "component": "C.10.1.1.B",
-        "contributor": "NIST",
-        "design_objective": "",
-        "facility": "US",
-        "governing_design_standard": "",
-        "label": "Test_15R",
-        "material": "Wood stud with gypsum sheathing",
-        "name": "Test 15R",
-        "notes": "",
-        "program": "McMullin_GypsumWallsCUREE-2002",
-        "reference": null,
-        "size_class": ""
-    },
-    {
         "comp_description": "1. The walls were all 8 ft. by 16 ft. (2440 mm by 4880 mm) size and framed with 2 in. by 4 in. (50 mm by 100 mm) nominal dimension lumber. All framing lumber was Grade #2 or better, Hem-Fir.\n2. The frames have double top plates, single bottom plates, 4 in. by 4 in. (100 mm by 100mm) endposts and intermediate single studs at 16 in. (406 mm) on center.\n3. All frames are sheathed on both sides with Standard grade, 1/2-inch (13 mm) gypsum sheathing wallboard.\n4. The 4x8 foot (1220 mm by 2440 mm) sheathing panels are applied to the wall horizontally.\n5. Fastener : Nails @ 8 in\n6. Constraint at top of wall: Fixed\n7. Wall opening: Door\n8. Method of construction: Floating Edge",
         "comp_detail": "Full height - Fixed",
         "component": "C.10.1.1.B",
@@ -3978,22 +3946,6 @@
         "label": "Test_16",
         "material": "Wood stud with gypsum sheathing",
         "name": "Test 16",
-        "notes": "",
-        "program": "McMullin_GypsumWallsCUREE-2002",
-        "reference": null,
-        "size_class": ""
-    },
-    {
-        "comp_description": "1. The walls were all 8 ft. by 16 ft. (2440 mm by 4880 mm) size and framed with 2 in. by 4 in. (50 mm by 100 mm) nominal dimension lumber. All framing lumber was Grade #2 or better, Hem-Fir.\n2. The frames have double top plates, single bottom plates, 4 in. by 4 in. (100 mm by 100mm) endposts and intermediate single studs at 16 in. (406 mm) on center.\n3. All frames are sheathed on both sides with Standard grade, 1/2-inch (13 mm) gypsum sheathing wallboard.\n4. The 4x8 foot (1220 mm by 2440 mm) sheathing panels are applied to the wall horizontally.\n5. Fastener : Nails @ 8 in\n6. Constraint at top of wall: Fixed\n7. Wall opening: Door\n8. Method of construction: Floating Edge",
-        "comp_detail": "Full height - Fixed",
-        "component": "C.10.1.1.B",
-        "contributor": "NIST",
-        "design_objective": "",
-        "facility": "US",
-        "governing_design_standard": "",
-        "label": "Test_16R",
-        "material": "Wood stud with gypsum sheathing",
-        "name": "Test 16R",
         "notes": "",
         "program": "McMullin_GypsumWallsCUREE-2002",
         "reference": null,

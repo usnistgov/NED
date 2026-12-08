@@ -15994,7 +15994,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14"
     },
     {
         "alt_edp_metric": "",
@@ -16011,7 +16011,7 @@
         "legacy_prior_damage": "Cracking of Wallboard at Wall Penetration",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14"
     },
     {
         "alt_edp_metric": "",
@@ -16028,7 +16028,7 @@
         "legacy_prior_damage": "Cracking of Vertical Out-of-Plane Joint",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14"
     },
     {
         "alt_edp_metric": "",
@@ -16045,7 +16045,7 @@
         "legacy_prior_damage": "Local Buckling of Panel at Wall Penetration",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14"
     },
     {
         "alt_edp_metric": "",
@@ -16062,7 +16062,7 @@
         "legacy_prior_damage": "Cracking of Paint over Fastener Head",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14"
     },
     {
         "alt_edp_metric": "",
@@ -16079,7 +16079,7 @@
         "legacy_prior_damage": "Cracking of Vertical Butt Joint",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14"
     },
     {
         "alt_edp_metric": "",
@@ -16096,7 +16096,7 @@
         "legacy_prior_damage": "Crushing of Wallboard at Perimeter",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16113,7 +16113,7 @@
         "legacy_prior_damage": "Cracking of Wallboard at Wall Penetration",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16130,7 +16130,7 @@
         "legacy_prior_damage": "Cracking of Vertical Butt Joint",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16147,7 +16147,7 @@
         "legacy_prior_damage": "Cracking of Vertical Out-of-Plane Joint",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16164,7 +16164,7 @@
         "legacy_prior_damage": "Cracking of Paint over Fastener Head",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16181,7 +16181,7 @@
         "legacy_prior_damage": "Cracking of Horizontal Wall Joint",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16198,7 +16198,7 @@
         "legacy_prior_damage": "Local Buckling of Panel at Wall Penetration",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16215,7 +16215,7 @@
         "legacy_prior_damage": "Small replacement panel joints cracked",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16232,7 +16232,7 @@
         "legacy_prior_damage": "Crushing of Wallboard at Perimeter",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16249,7 +16249,7 @@
         "legacy_prior_damage": "Wallboard Extremely Loose from Framing",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_14R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_14|14R"
     },
     {
         "alt_edp_metric": "",
@@ -16266,7 +16266,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15"
     },
     {
         "alt_edp_metric": "",
@@ -16283,7 +16283,7 @@
         "legacy_prior_damage": "Cracking of Wallboard at Wall Penetration",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15"
     },
     {
         "alt_edp_metric": "",
@@ -16300,7 +16300,7 @@
         "legacy_prior_damage": "Local Buckling of Panel at Wall Penetration",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15"
     },
     {
         "alt_edp_metric": "",
@@ -16317,7 +16317,7 @@
         "legacy_prior_damage": "Cracking of Vertical Out-of-Plane Joint",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15"
     },
     {
         "alt_edp_metric": "",
@@ -16334,7 +16334,7 @@
         "legacy_prior_damage": "Cracking of Paint over Fastener Head",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15R"
     },
     {
         "alt_edp_metric": "",
@@ -16351,7 +16351,7 @@
         "legacy_prior_damage": "Cracking of Wallboard at Wall Penetration",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15R"
     },
     {
         "alt_edp_metric": "",
@@ -16368,7 +16368,7 @@
         "legacy_prior_damage": "Local Buckling of Panel at Wall Penetration",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15R"
     },
     {
         "alt_edp_metric": "",
@@ -16385,7 +16385,7 @@
         "legacy_prior_damage": "Cracking of Vertical Out-of-Plane Joint",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15R"
     },
     {
         "alt_edp_metric": "",
@@ -16402,7 +16402,7 @@
         "legacy_prior_damage": "Cracking of Paint over Fastener Head",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15R"
     },
     {
         "alt_edp_metric": "",
@@ -16419,7 +16419,7 @@
         "legacy_prior_damage": "Crushing of Wallboard at Perimeter",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15R"
     },
     {
         "alt_edp_metric": "",
@@ -16436,7 +16436,7 @@
         "legacy_prior_damage": "Wallboard Extremely Loose from Framing",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_15R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_15|15R"
     },
     {
         "alt_edp_metric": "",
@@ -16453,7 +16453,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16"
     },
     {
         "alt_edp_metric": "",
@@ -16470,7 +16470,7 @@
         "legacy_prior_damage": "Cracking of Paint over Fastener Head",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16"
     },
     {
         "alt_edp_metric": "",
@@ -16487,7 +16487,7 @@
         "legacy_prior_damage": "Cracking of Wallboard at Wall Penetration",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16"
     },
     {
         "alt_edp_metric": "",
@@ -16504,7 +16504,7 @@
         "legacy_prior_damage": "Cracking of Vertical Out-of-Plane Joint",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16"
     },
     {
         "alt_edp_metric": "",
@@ -16521,7 +16521,7 @@
         "legacy_prior_damage": "Local Buckling of Panel at Wall Penetration",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16"
     },
     {
         "alt_edp_metric": "",
@@ -16538,7 +16538,7 @@
         "legacy_prior_damage": "Crushing of Wallboard at Perimeter",
         "legacy_prior_damage_repaired": "No",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16"
     },
     {
         "alt_edp_metric": "",
@@ -16555,7 +16555,7 @@
         "legacy_prior_damage": "Cracking of Vertical Butt Joint",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
@@ -16572,7 +16572,7 @@
         "legacy_prior_damage": "Cracking of Wallboard at Wall Penetration",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
@@ -16589,7 +16589,7 @@
         "legacy_prior_damage": "Local Buckling of Panel at Wall Penetration",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
@@ -16606,7 +16606,7 @@
         "legacy_prior_damage": "Cracking of Vertical Butt Joint",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
@@ -16623,7 +16623,7 @@
         "legacy_prior_damage": "Cracking of Paint over Fastener Head",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
@@ -16640,7 +16640,7 @@
         "legacy_prior_damage": "Cracking of Vertical Out-of-Plane Joint",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
@@ -16657,7 +16657,7 @@
         "legacy_prior_damage": "Crushing of Wallboard at Perimeter",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
@@ -16674,7 +16674,7 @@
         "legacy_prior_damage": "Wallboard Extremely Loose from Framing",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
@@ -16691,7 +16691,7 @@
         "legacy_prior_damage": "Global Buckling of Panel",
         "legacy_prior_damage_repaired": "Yes",
         "notes": "",
-        "test": "McMullin_GypsumWallsCUREE-2002|Test_16R|a"
+        "test": "McMullin_GypsumWallsCUREE-2002|Test_16|16R"
     },
     {
         "alt_edp_metric": "",
