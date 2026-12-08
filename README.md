@@ -66,7 +66,25 @@ To categorize building components, we rely on the UNIFORMAT II element classific
 -	**Child Attribute 2: Material** – Describes a general grouping of components based on material, e.g., light weight vs heavy weight ceiling tiles or CPVC vs iron sprinkler pipes.
 -	**Child Attribute 3: Size Class** - Describes a general grouping of components based on size, e.g., large gridded area of ceiling tiles or specific equipment size.
 
-The purpose of the component subcategorization is to provide further structured detail to end users who use the collected data for fragility development. Each child attribute is only nested under the parent component category attribute; no explicit hierarchy exists between child attributes and not all subcategorization layers need to be assigned if they are not applicable. Consistent naming, case, and spelling schemes should be used when populating subcategorization attributes. Reviewers should review the Sweets MasterFormat construction products database to familiarize themselves with general component taxonomy and terminology prior to developing subcategorization hierarchies for particular component types.
+The purpose of the component subcategorization is to provide further structured detail to end users who use the collected data for fragility development. Each child attribute is only nested under the parent component category attribute; no explicit hierarchy exists between child attributes and not all subcategorization layers need to be assigned if they are not applicable. Consistent naming, case, and spelling schemes should be used when populating subcategorization attributes; see [Tag Conventions](#tag-conventions) below. Reviewers should review the Sweets MasterFormat construction products database to familiarize themselves with general component taxonomy and terminology prior to developing subcategorization hierarchies for particular component types.
+
+#### Tag Conventions
+The subcategorization tags (`comp_detail`, `material`, `size_class`) and `governing_design_standard` are free text, so their usefulness for searching, filtering and grouping depends on every contributor writing the same fact the same way. Nothing in the database enforces these conventions; contributors and reviewers apply them.
+
+**Reuse an existing tag before creating a new one.** When adding new data, carefully review the tags already in use before writing any. [resources/import_templates/README.md](resources/import_templates/README.md) lists them per component. Also look at related components, since one family often shares tags: windows, curtain walls and storefronts share glazing tags, and interior and exterior doors share door tags. Use an existing tag whenever it describes the specimen, even if you would have worded it differently. Create a new tag only when no existing tag fits, because the fact is new or genuinely different, and then write it in the form below. A detail that does not change the classification (a dimension, a fastener spacing, a feature the source singles out) belongs in `comp_description` or `notes`, not in a new tag.
+
+**Subcategorization tags** (`comp_detail`, `material`, `size_class`):
+- A tag with several levels lists them from general to specific, separated by a space, a hyphen and a space: `Full height - Fixed`, `Swinging - Fire-rated`, `Dry-glazed stick built - Monolithic (single-pane)`.
+- The first word of every level starts with a capital letter. Every other word is lowercase, except proper nouns, acronyms, designations and unit abbreviations: `Fully tempered`, `Annealed and laminated`, `SDC D/E/F hospital - Braced - Hard ceiling`, `Schedule 40 ASTM A53Grade B black steel pipe`, `100 to 350 kVA`.
+- Alternatives within one level are joined by a slash with no spaces: `Roll-up/slide-up`, `SDC A/B`.
+- A tag is a label, not a sentence: no final period.
+- Write the same fact with the same words as the existing tags. A door is `Fire-rated` or `Not fire-rated`; a pair of facts keeps one order (`Annealed and laminated`, not `Laminated and annealed`).
+- `size_class` is a size class relative to other components of the same type. The measured dimensions of one specimen, such as a door's width and height, go in `comp_description`.
+
+**Governing design standard** (`governing_design_standard`):
+- Write the designation as its publisher writes it, with no other words: `NZS 4284`, not `New Zealand standard NZS4284`; `ASME A17.1`, not `ASME A17.1 provisions`.
+- If the designation carries its own edition suffix, that is the edition: `ASTM C754-11`, `ASTM E580/E580M-11b`. Otherwise add the edition year in parentheses: `International Building Code (2006)`, `NFPA 13 (2010)`. Leave the year off if the source does not give it.
+- Separate several standards with a semicolon and a space: `ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05`. A slash belongs to a joint designation (`AAMA/WDMA/CSA 101/I.S.2/A440-22`), never between two standards.
 
 #### DS Class
 To provide a structured detail of observed damage attributes, we propose a DS Class attribute consisting of the possible mutually exclusive classifications: 
@@ -298,7 +316,7 @@ Start from `resources/import_templates/observation_template.csv`. Rows that desc
 | `facility_location` | Facility | No | Where the facility is. Sets the location of a new facility; for an existing one, leave it blank or match the stored value |
 | `specimen` | Specimen | Yes | The specimen's label |
 | `specimen_name` | Specimen | No | The specimen's name or ID as the paper writes it, verbatim. The app shows the label when it's blank |
-| `contributor`, `component`, `comp_detail`, `material`, `size_class`, `design_objective`, `governing_design_standard`, `comp_description` | Specimen | `component`, `comp_description` | `component` is an existing `component_id`. [resources/import_templates/README.md](resources/import_templates/README.md) lists the values already used for each component; reuse one where it fits |
+| `contributor`, `component`, `comp_detail`, `material`, `size_class`, `design_objective`, `governing_design_standard`, `comp_description` | Specimen | `component`, `comp_description` | `component` is an existing `component_id`. [resources/import_templates/README.md](resources/import_templates/README.md) lists the values already used for each component; reuse one where it fits, and write a new one in the [Tag Conventions](#tag-conventions) form |
 | `specimen_notes` | Specimen | No | |
 | `test` | Test | Yes | The test's label, as the paper names the test; `a` for a specimen's only test. Labels carry no order |
 | `test_order` | Test | When the specimen has more than one test | The paper's test number: see the `test_order` rule under [Label rules](#label-rules) |
@@ -539,7 +557,7 @@ If modifying existing data:
     *   Adding or refining component details
     *   Correcting references or citations (a change to a citation, a `reference_label` or any `label` goes through `rename_identity`: see [Changing an identifier](#changing-an-identifier))
 
-> **For large or systematic edits, use a script — don't hand-edit or use the Django admin.** When a change touches many records (e.g. renaming a stored *value* across the dataset, or recomputing a derived field), write a small script that performs the edit and commit it together with the resulting JSON change, so a reviewer can see the logic behind the diff. Remove the script in a follow-up commit once the change is merged. Large opaque hand-edits — and the Django admin, whose changes leave no reviewable logic and bypass the ingest validation and id-derivation rules — make the diff challenging to audit. This applies to values only: a **field name** is part of the schema, so renaming one is a migration, not a scripted edit of the JSON.
+> **For large or systematic edits, use a script — don't hand-edit or use the Django admin.** When a change touches many records (e.g. renaming a stored *value* across the dataset, or recomputing a derived field), write a small script that performs the edit and commit it together with the resulting JSON change, so a reviewer can see the logic behind the diff. Remove the script in the very next commit, so it does not linger after the change; reviewers still see it in the commit that made the change. Large opaque hand-edits — and the Django admin, whose changes leave no reviewable logic and bypass the ingest validation and id-derivation rules — make the diff challenging to audit. This applies to values only: a **field name** is part of the schema, so renaming one is a migration, not a scripted edit of the JSON.
 
 #### 3. Validate Locally (Recommended)
 Before submitting, we strongly recommend building the database locally to catch any errors. This ensures your data fits the schema and doesn't break any links.

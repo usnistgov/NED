@@ -6,8 +6,11 @@
 > it.
 
 When you fill in the observation template, check here for the spellings
-already used for your component, and reuse one where it fits rather than
-recording the same detail a new way. A new value is fine when none fits.
+already used for your component and for related components (windows, curtain
+walls and storefronts share glazing tags, for example), and reuse one where it
+fits rather than recording the same detail a new way. Create a new value only
+when none fits, and write it in the form the
+[Tag Conventions](../../README.md#tag-conventions) describe.
 Values are listed as stored, sorted without regard to case, except that `<`
 and `>` are escaped for Markdown (`&lt;` and `&gt;` in this file's source) and
 a line break inside a value becomes a space.

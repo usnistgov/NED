@@ -517,19 +517,35 @@ class FragilityModel(models.Model):
         _('component detail tag'),
         max_length=100,
         blank=True,
-        help_text='Classification or short description of the component attachment detailing.',
+        help_text=(
+            'Classification or short description of the component attachment detailing.'
+            ' Reuse an existing tag where one fits. Levels run from general to specific,'
+            " separated by ' - ', and each starts with a capital letter"
+            ' (README, "Tag Conventions").'
+        ),
     )
     material = models.CharField(
         _('material classification tag'),
         max_length=100,
         blank=True,
-        help_text='Classification or short description of the component material (if applicable).',
+        help_text=(
+            'Classification or short description of the component material (if applicable).'
+            ' Reuse an existing tag where one fits. Levels run from general to specific,'
+            " separated by ' - ', and each starts with a capital letter"
+            ' (README, "Tag Conventions").'
+        ),
     )
     size_class = models.CharField(
         _('size classification tag'),
         max_length=100,
         blank=True,
-        help_text='Classification or short description of the general size of this particular component compared to others of the same type (if applicable).',
+        help_text=(
+            'Classification or short description of the general size of this particular component compared to others of the same type (if applicable).'
+            ' The measured dimensions of one specimen go in the component description.'
+            ' Reuse an existing tag where one fits. Levels run from general to specific,'
+            " separated by ' - ', and each starts with a capital letter"
+            ' (README, "Tag Conventions").'
+        ),
     )
     comp_description = models.TextField(
         _('component description'),
@@ -1041,25 +1057,45 @@ class Specimen(models.Model):
         _('component detail tag'),
         max_length=100,
         blank=True,
-        help_text='Classification or short description of the component attachment detailing.',
+        help_text=(
+            'Classification or short description of the component attachment detailing.'
+            ' Reuse an existing tag where one fits. Levels run from general to specific,'
+            " separated by ' - ', and each starts with a capital letter"
+            ' (README, "Tag Conventions").'
+        ),
     )
     material = models.CharField(
         _('material classification tag'),
         max_length=100,
         blank=True,
-        help_text='Classification or short description of the component material (if applicable).',
+        help_text=(
+            'Classification or short description of the component material (if applicable).'
+            ' Reuse an existing tag where one fits. Levels run from general to specific,'
+            " separated by ' - ', and each starts with a capital letter"
+            ' (README, "Tag Conventions").'
+        ),
     )
     size_class = models.CharField(
         _('size classification tag'),
         max_length=100,
         blank=True,
-        help_text='Classification or short description of the general size of this particular component compared to others of the same type (if applicable).',
+        help_text=(
+            'Classification or short description of the general size of this particular component compared to others of the same type (if applicable).'
+            ' The measured dimensions of one specimen go in the component description.'
+            ' Reuse an existing tag where one fits. Levels run from general to specific,'
+            " separated by ' - ', and each starts with a capital letter"
+            ' (README, "Tag Conventions").'
+        ),
     )
     governing_design_standard = models.CharField(
         _('governing design standard'),
         max_length=255,
         blank=True,
-        help_text='Name of the standard governing the design of the specimen, if applicable.',
+        help_text=(
+            'Standard(s) governing the design of the specimen, if applicable: the designation as published,'
+            ' with the edition year in parentheses when the designation has no edition suffix of its own,'
+            ' and several standards separated by \'; \' (README, "Tag Conventions").'
+        ),
     )
     design_objective = models.TextField(
         _('design objective'),
