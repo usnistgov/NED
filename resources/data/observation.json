@@ -3261,7 +3261,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "Base isolated",
-        "test": "Astroza-2015|BI1-CNP100|a"
+        "test": "Astroza-2015|cooling-tower|BI1-CNP100"
     },
     {
         "alt_edp_metric": "",
@@ -3278,7 +3278,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "Base isolated",
-        "test": "Astroza-2015|BI2-LAC100|a"
+        "test": "Astroza-2015|cooling-tower|BI2-LAC100"
     },
     {
         "alt_edp_metric": "",
@@ -3295,7 +3295,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "Base isolated",
-        "test": "Astroza-2015|BI3-LAC100|a"
+        "test": "Astroza-2015|cooling-tower|BI3-LAC100"
     },
     {
         "alt_edp_metric": "",
@@ -3312,7 +3312,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "Base isolated",
-        "test": "Astroza-2015|BI4-SP100|a"
+        "test": "Astroza-2015|cooling-tower|BI4-SP100"
     },
     {
         "alt_edp_metric": "",
@@ -3329,7 +3329,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "Base isolated",
-        "test": "Astroza-2015|BI5-ICA50|a"
+        "test": "Astroza-2015|cooling-tower|BI5-ICA50"
     },
     {
         "alt_edp_metric": "",
@@ -3346,7 +3346,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "Base isolated",
-        "test": "Astroza-2015|BI6-ICA100|a"
+        "test": "Astroza-2015|cooling-tower|BI6-ICA100"
     },
     {
         "alt_edp_metric": "",
@@ -3363,7 +3363,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "Base isolated",
-        "test": "Astroza-2015|BI7-ICA140|a"
+        "test": "Astroza-2015|cooling-tower|BI7-ICA140"
     },
     {
         "alt_edp_metric": "",
@@ -3380,7 +3380,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "fixed base",
-        "test": "Astroza-2015|FB1-CNP100|a"
+        "test": "Astroza-2015|cooling-tower|FB1-CNP100"
     },
     {
         "alt_edp_metric": "",
@@ -3397,7 +3397,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "fixed base",
-        "test": "Astroza-2015|FB2-LAC100|a"
+        "test": "Astroza-2015|cooling-tower|FB2-LAC100"
     },
     {
         "alt_edp_metric": "",
@@ -3414,7 +3414,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "fixed base",
-        "test": "Astroza-2015|FB3-ICA50|a"
+        "test": "Astroza-2015|cooling-tower|FB3-ICA50"
     },
     {
         "alt_edp_metric": "",
@@ -3431,7 +3431,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "fixed base",
-        "test": "Astroza-2015|FB4-ICA100|a"
+        "test": "Astroza-2015|cooling-tower|FB4-ICA100"
     },
     {
         "alt_edp_metric": "",
@@ -3448,7 +3448,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "fixed base",
-        "test": "Astroza-2015|FB5-DEN67|a"
+        "test": "Astroza-2015|cooling-tower|FB5-DEN67"
     },
     {
         "alt_edp_metric": "",
@@ -3465,7 +3465,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
         "notes": "fixed base",
-        "test": "Astroza-2015|FB6-DEN100|a"
+        "test": "Astroza-2015|cooling-tower|FB6-DEN100"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
