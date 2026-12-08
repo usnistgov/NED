@@ -10800,7 +10800,7 @@
         "size_class": ""
     },
     {
-        "comp_description": "Plenum depth: Main pipe: 39 in. (1000 mm), Branch pipe: 16 \u2013 18 in. (400-450 mm)\nsteel pipes, Steel columns and beam, concrete sections for brace and hanger connections,\nPressure: 175 psi (1.2 MPa),No riser, main and branch pipe connected using a 600mm long riser nipple with Victaulic Mechanical-T outlet (threaded)\nother joints: threaded, Braces to main pipes include 25 mm (1.0 in) schedule 40 steel pipes.\nNo ceiling interaction, irrespective of pipe diameters",
+        "comp_description": "Plenum depth: Main pipe: 39 in. (1000 mm), Branch pipe: 16 \u2013 18 in. (400-450 mm)\nsteel pipes, Steel columns and beam, concrete sections for brace and hanger connections,\nPressure: 175 psi (1.2 MPa),No riser, main and branch pipe connected using a 600mm long riser nipple with Victaulic Mechanical-T outlet (threaded)\nother joints: threaded, Braces to main pipes include 25 mm (1.0 in) schedule 40 steel pipes.\nNo ceiling interaction, irrespective of pipe diameters\nBracing: the main (distribution) pipe is braced, and arm-overs 1 and 2 are braced laterally near their ends with 10 mm threaded rods. The branch pipe has hanger rods only; other details as in the basic configuration.",
         "comp_detail": "Braced",
         "component": "D.40.1.1.A",
         "contributor": "NIST",
@@ -10810,13 +10810,13 @@
         "label": "40-25E-arm-overs-braced",
         "material": "Steel",
         "name": "40-25E-arm-overs-braced",
-        "notes": "",
+        "notes": "The same installed piping as 40-25E-basic with arm-overs 1 and 2 braced by 10 mm threaded rods, the second of three bracing variations (thesis Sec. 6.2): tested after 40-25E-basic and before 40-25E-long-braced.",
         "program": "Rashid-2022",
         "reference": null,
         "size_class": ""
     },
     {
-        "comp_description": "Plenum depth: Main pipe: 39 in. (1000 mm), Branch pipe: 16 \u2013 18 in. (400-450 mm)\nsteel pipes, Steel columns and beam, concrete sections for brace and hanger connections,\nPressure: 175 psi (1.2 MPa),No riser, main and branch pipe connected using a 600mm long riser nipple with Victaulic Mechanical-T outlet (threaded)\nother joints: threaded, Braces to main pipes include 25 mm (1.0 in) schedule 40 steel pipes.\nNo ceiling interaction, irrespective of pipe diameters",
+        "comp_description": "Plenum depth: Main pipe: 39 in. (1000 mm), Branch pipe: 16 \u2013 18 in. (400-450 mm)\nsteel pipes, Steel columns and beam, concrete sections for brace and hanger connections,\nPressure: 175 psi (1.2 MPa),No riser, main and branch pipe connected using a 600mm long riser nipple with Victaulic Mechanical-T outlet (threaded)\nother joints: threaded, Braces to main pipes include 25 mm (1.0 in) schedule 40 steel pipes.\nNo ceiling interaction, irrespective of pipe diameters\nBracing (basic configuration): only the main (distribution) pipe is braced. The branch pipe and arm-overs 1 and 2 have hanger rods for gravity support only, and arm-over 3 has no hanger rod.",
         "comp_detail": "Braced",
         "component": "D.40.1.1.A",
         "contributor": "NIST",
@@ -10826,13 +10826,13 @@
         "label": "40-25E-basic",
         "material": "Steel",
         "name": "40-25E-basic",
-        "notes": "",
+        "notes": "Specimen 40-25E in its basic configuration (only the distribution pipe braced; branch pipe and arm-overs unbraced), the first of three bracing variations of the same installed piping (thesis Sec. 6.2). It was then tested as 40-25E-arm-overs-braced, and last as 40-25E-long-braced.",
         "program": "Rashid-2022",
         "reference": null,
         "size_class": ""
     },
     {
-        "comp_description": "Plenum depth: Main pipe: 39 in. (1000 mm), Branch pipe: 16 \u2013 18 in. (400-450 mm)\nsteel pipes, Steel columns and beam, concrete sections for brace and hanger connections,\nPressure: 175 psi (1.2 MPa),No riser, main and branch pipe connected using a 600mm long riser nipple with Victaulic Mechanical-T outlet (threaded)\nother joints: threaded, Braces to main pipes include 25 mm (1.0 in) schedule 40 steel pipes.\nNo ceiling interaction, irrespective of pipe diameters",
+        "comp_description": "Plenum depth: Main pipe: 39 in. (1000 mm), Branch pipe: 16 \u2013 18 in. (400-450 mm)\nsteel pipes, Steel columns and beam, concrete sections for brace and hanger connections,\nPressure: 175 psi (1.2 MPa),No riser, main and branch pipe connected using a 600mm long riser nipple with Victaulic Mechanical-T outlet (threaded)\nother joints: threaded, Braces to main pipes include 25 mm (1.0 in) schedule 40 steel pipes.\nNo ceiling interaction, irrespective of pipe diameters\nBracing: the main (distribution) pipe is braced, and the branch pipe is braced longitudinally with a brace like the main pipe's. The arm-overs are unbraced; other details as in the basic configuration.",
         "comp_detail": "Braced",
         "component": "D.40.1.1.A",
         "contributor": "NIST",
@@ -10842,7 +10842,7 @@
         "label": "40-25E-long-braced",
         "material": "Steel",
         "name": "40-25E-long-braced",
-        "notes": "",
+        "notes": "The same installed piping as 40-25E-basic with a longitudinal brace on the branch pipe and the arm-overs unbraced, the last of three bracing variations (thesis Sec. 6.2): tested after 40-25E-basic and 40-25E-arm-overs-braced.",
         "program": "Rashid-2022",
         "reference": null,
         "size_class": ""
@@ -14474,7 +14474,7 @@
         "label": "Threaded_Unbraced",
         "material": "schedule 40 ASTM A53Grade B black steel pipe",
         "name": "Threaded Unbraced",
-        "notes": "",
+        "notes": "The same installed threaded piping as Threaded_Braced, with the cable restrainers, the struts bracing the hanger rods and the clevis cross bolts removed, tested after the braced runs (runs 181-230 of test report MCEER-07-0013, after runs 122-180). The pipe run at the heat exchanger, whose cast iron flange fractured in the braced runs, was taken down for replacement after those runs.",
         "program": "Zaghi-2012",
         "reference": null,
         "size_class": "3-4 in diameter"
@@ -14506,7 +14506,7 @@
         "label": "Welded_Unbraced",
         "material": "schedule 40 ASTM A53Grade B black steel pipe",
         "name": "Welded Unbraced",
-        "notes": "",
+        "notes": "The same installed welded piping as Welded_Braced, with the cable restrainers, the struts bracing the hanger rods and the clevis cross bolts removed, tested after the braced runs (runs 69-121 of test report MCEER-07-0013, after runs 1-68). The report does not say whether the damage from the braced runs was repaired.",
         "program": "Zaghi-2012",
         "reference": null,
         "size_class": "3-4 in diameter"
