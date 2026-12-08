@@ -1028,13 +1028,13 @@
         "ds_description": "Moderate damage to balloon framing - no damage to door itself",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "edp_value": 0.0116,
+        "edp_value": 0.0114,
         "label": "01",
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NE_sectional_open|a"
+        "test": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NE_sectional_open|11"
     },
     {
         "alt_edp_metric": "",
@@ -1045,13 +1045,13 @@
         "ds_description": "Moderate damage to balloon framing - no damage to door itself",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "edp_value": 0.0116,
+        "edp_value": 0.0114,
         "label": "01",
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NW_rolling_open|a"
+        "test": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NW_rolling_open|11"
     },
     {
         "alt_edp_metric": "",
@@ -1062,30 +1062,30 @@
         "ds_description": "Moderate damage to balloon framing - no damage to door itself",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "edp_value": 0.0116,
+        "edp_value": 0.0114,
         "label": "01",
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SE_rolling_closed|a"
+        "test": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SE_rolling_closed|11"
     },
     {
         "alt_edp_metric": "",
         "alt_edp_unit": "",
         "alt_edp_value": null,
         "damage_location": "",
-        "ds_class": "Inconsequential",
-        "ds_description": "Moderate damage to balloon framing - no damage to door itself",
+        "ds_class": "No damage",
+        "ds_description": "No damage",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "edp_value": 0.0116,
+        "edp_value": 0.0114,
         "label": "01",
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "",
-        "test": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SW_sectional_closed|a"
+        "test": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SW_sectional_closed|11"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, horizontal",

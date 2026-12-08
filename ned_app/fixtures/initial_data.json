@@ -4227,20 +4227,20 @@
   "model": "ned_app.observation",
   "pk": 61,
   "fields": {
-    "observation_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NE_sectional_open|a|01",
+    "observation_id": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NE_sectional_open|11|01",
     "ds_description": "Moderate damage to balloon framing - no damage to door itself",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
     "edp_metric": "Story Drift Ratio",
     "edp_unit": "Ratio",
-    "edp_value": "0.011600",
+    "edp_value": "0.011400",
     "alt_edp_metric": "",
     "alt_edp_unit": "",
     "alt_edp_value": null,
     "legacy_ds_rank": 1,
     "ds_class": "Inconsequential",
     "notes": "",
-    "test": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NE_sectional_open|a",
+    "test": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NE_sectional_open|11",
     "label": "01",
     "damage_location": ""
   }
@@ -4249,20 +4249,20 @@
   "model": "ned_app.observation",
   "pk": 62,
   "fields": {
-    "observation_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NW_rolling_open|a|01",
+    "observation_id": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NW_rolling_open|11|01",
     "ds_description": "Moderate damage to balloon framing - no damage to door itself",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
     "edp_metric": "Story Drift Ratio",
     "edp_unit": "Ratio",
-    "edp_value": "0.011600",
+    "edp_value": "0.011400",
     "alt_edp_metric": "",
     "alt_edp_unit": "",
     "alt_edp_value": null,
     "legacy_ds_rank": 1,
     "ds_class": "Inconsequential",
     "notes": "",
-    "test": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NW_rolling_open|a",
+    "test": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NW_rolling_open|11",
     "label": "01",
     "damage_location": ""
   }
@@ -4271,20 +4271,20 @@
   "model": "ned_app.observation",
   "pk": 63,
   "fields": {
-    "observation_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SE_rolling_closed|a|01",
+    "observation_id": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SE_rolling_closed|11|01",
     "ds_description": "Moderate damage to balloon framing - no damage to door itself",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
     "edp_metric": "Story Drift Ratio",
     "edp_unit": "Ratio",
-    "edp_value": "0.011600",
+    "edp_value": "0.011400",
     "alt_edp_metric": "",
     "alt_edp_unit": "",
     "alt_edp_value": null,
     "legacy_ds_rank": 1,
     "ds_class": "Inconsequential",
     "notes": "",
-    "test": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SE_rolling_closed|a",
+    "test": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SE_rolling_closed|11",
     "label": "01",
     "damage_location": ""
   }
@@ -4293,20 +4293,20 @@
   "model": "ned_app.observation",
   "pk": 64,
   "fields": {
-    "observation_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SW_sectional_closed|a|01",
-    "ds_description": "Moderate damage to balloon framing - no damage to door itself",
+    "observation_id": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SW_sectional_closed|11|01",
+    "ds_description": "No damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
     "edp_metric": "Story Drift Ratio",
     "edp_unit": "Ratio",
-    "edp_value": "0.011600",
+    "edp_value": "0.011400",
     "alt_edp_metric": "",
     "alt_edp_unit": "",
     "alt_edp_value": null,
     "legacy_ds_rank": 1,
-    "ds_class": "Inconsequential",
+    "ds_class": "No damage",
     "notes": "",
-    "test": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SW_sectional_closed|a",
+    "test": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SW_sectional_closed|11",
     "label": "01",
     "damage_location": ""
   }
@@ -109689,9 +109689,9 @@
     "material": "Steel",
     "size_class": "",
     "governing_design_standard": "",
-    "design_objective": "",
+    "design_objective": "PIDR = 2.5% for building",
     "comp_description": "Sectional garage doors, ride-along ceiling plane (2.1m x 2.9m, non-fire rated), open during testing",
-    "notes": ""
+    "notes": "Pantoli et al. (2016), reference Pantoli_NCS_DamageStates-2016, also reports these doors for FB-4, FB-5 and FB-6; the report gives every motion. The design objective is from that paper."
   }
 },
 {
@@ -109710,9 +109710,9 @@
     "material": "Steel",
     "size_class": "",
     "governing_design_standard": "",
-    "design_objective": "",
+    "design_objective": "PIDR = 2.5% for building",
     "comp_description": "Steel roll-up doors (2.1m x 2.9m, non-fire rated), open during testing",
-    "notes": ""
+    "notes": "Pantoli et al. (2016), reference Pantoli_NCS_DamageStates-2016, also reports these doors for FB-4, FB-5 and FB-6; the report gives every motion. The design objective is from that paper."
   }
 },
 {
@@ -109731,9 +109731,9 @@
     "material": "Steel",
     "size_class": "",
     "governing_design_standard": "",
-    "design_objective": "",
+    "design_objective": "PIDR = 2.5% for building",
     "comp_description": "Steel roll-up doors (2.1m x 2.9m, non-fire rated), closed during testing",
-    "notes": ""
+    "notes": "Pantoli et al. (2016), reference Pantoli_NCS_DamageStates-2016, also reports these doors for FB-4, FB-5 and FB-6; the report gives every motion. The design objective is from that paper."
   }
 },
 {
@@ -109752,9 +109752,9 @@
     "material": "Steel",
     "size_class": "",
     "governing_design_standard": "",
-    "design_objective": "",
+    "design_objective": "PIDR = 2.5% for building",
     "comp_description": "Sectional garage doors, ride-along ceiling plane (2.1m x 2.9m, non-fire rated), closed during testing",
-    "notes": ""
+    "notes": "Pantoli et al. (2016), reference Pantoli_NCS_DamageStates-2016, also reports these doors for FB-4, FB-5 and FB-6; the report gives every motion. The design objective is from that paper."
   }
 },
 {
@@ -110265,90 +110265,6 @@
   "model": "ned_app.specimen",
   "pk": 609,
   "fields": {
-    "specimen_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NE_sectional_open",
-    "program": "Pantoli_NCS_DamageStates-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "Level_1_access_door_NE_sectional_open",
-    "name": "Level 1 access door: NE sectional (open)",
-    "contributor": "NIST",
-    "component": "B.20.3.4.A",
-    "comp_detail": "Roll-up/Slide-up - Not fire-rated",
-    "material": "Steel",
-    "size_class": "",
-    "governing_design_standard": "",
-    "design_objective": "PIDR = 2.5% for building",
-    "comp_description": "Sectional garage doors, ride-along ceiling plane (2.1m x 2.9m, non-fire rated), open during testing",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 610,
-  "fields": {
-    "specimen_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NW_rolling_open",
-    "program": "Pantoli_NCS_DamageStates-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "Level_1_access_door_NW_rolling_open",
-    "name": "Level 1 access door: NW rolling (open)",
-    "contributor": "NIST",
-    "component": "B.20.3.4.A",
-    "comp_detail": "Roll-up/Slide-up - Not fire-rated",
-    "material": "Steel",
-    "size_class": "",
-    "governing_design_standard": "",
-    "design_objective": "PIDR = 2.5% for building",
-    "comp_description": "Steel roll-up doors (2.1m x 2.9m, non-fire rated), open during testing",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 611,
-  "fields": {
-    "specimen_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SE_rolling_closed",
-    "program": "Pantoli_NCS_DamageStates-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "Level_1_access_door_SE_rolling_closed",
-    "name": "Level 1 access door: SE rolling (closed)",
-    "contributor": "NIST",
-    "component": "B.20.3.4.A",
-    "comp_detail": "Roll-up/Slide-up - Not fire-rated",
-    "material": "Steel",
-    "size_class": "",
-    "governing_design_standard": "",
-    "design_objective": "PIDR = 2.5% for building",
-    "comp_description": "Steel roll-up doors (2.1m x 2.9m, non-fire rated), closed during testing",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 612,
-  "fields": {
-    "specimen_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SW_sectional_closed",
-    "program": "Pantoli_NCS_DamageStates-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "Level_1_access_door_SW_sectional_closed",
-    "name": "Level 1 access door: SW sectional (closed)",
-    "contributor": "NIST",
-    "component": "B.20.3.4.A",
-    "comp_detail": "Roll-up/Slide-up - Not fire-rated",
-    "material": "Steel",
-    "size_class": "",
-    "governing_design_standard": "",
-    "design_objective": "PIDR = 2.5% for building",
-    "comp_description": "Sectional garage doors, ride-along ceiling plane (2.1m x 2.9m, non-fire rated), closed during testing",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 613,
-  "fields": {
     "specimen_id": "Pantoli_NCS_DamageStates-2016|Partition_walls_Level_1",
     "program": "Pantoli_NCS_DamageStates-2016",
     "facility": "UCSD",
@@ -110368,7 +110284,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 614,
+  "pk": 610,
   "fields": {
     "specimen_id": "Pantoli_NCS_DamageStates-2016|Partition_walls_Level_2",
     "program": "Pantoli_NCS_DamageStates-2016",
@@ -110389,7 +110305,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 615,
+  "pk": 611,
   "fields": {
     "specimen_id": "Pantoli_NCS_DamageStates-2016|Partition_walls_Level_3",
     "program": "Pantoli_NCS_DamageStates-2016",
@@ -110410,7 +110326,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 616,
+  "pk": 612,
   "fields": {
     "specimen_id": "Pantoli_NCS_DamageStates-2016|Partition_walls_Level_4",
     "program": "Pantoli_NCS_DamageStates-2016",
@@ -110431,7 +110347,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 617,
+  "pk": 613,
   "fields": {
     "specimen_id": "Pantoli_NCS_DamageStates-2016|Partition_walls_Level_5",
     "program": "Pantoli_NCS_DamageStates-2016",
@@ -110452,7 +110368,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 618,
+  "pk": 614,
   "fields": {
     "specimen_id": "Pantoli_NCS_DamageStates-2016|Stairs_steel_scissor_stair",
     "program": "Pantoli_NCS_DamageStates-2016",
@@ -110473,7 +110389,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 619,
+  "pk": 615,
   "fields": {
     "specimen_id": "Petrone-2016|Specimen_no._1",
     "program": "Petrone-2016",
@@ -110494,7 +110410,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 620,
+  "pk": 616,
   "fields": {
     "specimen_id": "Petrone-2016|Specimen_no._2",
     "program": "Petrone-2016",
@@ -110515,7 +110431,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 621,
+  "pk": 617,
   "fields": {
     "specimen_id": "Petrone-2016|Specimen_no._3",
     "program": "Petrone-2016",
@@ -110536,7 +110452,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 622,
+  "pk": 618,
   "fields": {
     "specimen_id": "Petrone-2016|Specimen_no._4",
     "program": "Petrone-2016",
@@ -110557,7 +110473,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 623,
+  "pk": 619,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-2_3-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110578,7 +110494,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 624,
+  "pk": 620,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-2_4-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110599,7 +110515,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 625,
+  "pk": 621,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-3_5-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110620,7 +110536,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 626,
+  "pk": 622,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-3_6-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110641,7 +110557,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 627,
+  "pk": 623,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-5_10-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110662,7 +110578,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 628,
+  "pk": 624,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-5_7-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110683,7 +110599,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 629,
+  "pk": 625,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-5_8-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110704,7 +110620,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 630,
+  "pk": 626,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-5_9-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110725,7 +110641,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 631,
+  "pk": 627,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-6_11-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110746,7 +110662,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 632,
+  "pk": 628,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-6_12-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110767,7 +110683,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 633,
+  "pk": 629,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-6_13-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110788,7 +110704,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 634,
+  "pk": 630,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|L-6_14-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110809,7 +110725,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 635,
+  "pk": 631,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|NL-1_15-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110830,7 +110746,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 636,
+  "pk": 632,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|NL-1_16-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110851,7 +110767,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 637,
+  "pk": 633,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|NL-1_17-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110872,7 +110788,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 638,
+  "pk": 634,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|NL-1_18-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110893,7 +110809,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 639,
+  "pk": 635,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|NL-2_19-1",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110914,7 +110830,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 640,
+  "pk": 636,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_DamageStates-2014|NL-2_20-2",
     "program": "Rahmanishamsi_CPP_DamageStates-2014",
@@ -110935,7 +110851,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 641,
+  "pk": 637,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|L-1_1-1",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -110956,7 +110872,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 642,
+  "pk": 638,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|L-1_2-2",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -110977,7 +110893,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 643,
+  "pk": 639,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|long-piping-system",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -110998,7 +110914,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 644,
+  "pk": 640,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|NL-3_21-1",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111019,7 +110935,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 645,
+  "pk": 641,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|NL-3_22-2",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111040,7 +110956,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 646,
+  "pk": 642,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P1-F",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111061,7 +110977,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 647,
+  "pk": 643,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P1-S",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111082,7 +110998,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 648,
+  "pk": 644,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P10-F-braced",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111103,7 +111019,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 649,
+  "pk": 645,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P10-F-unbraced",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111124,7 +111040,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 650,
+  "pk": 646,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P10-S-unbraced",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111145,7 +111061,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 651,
+  "pk": 647,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P11-F-braced",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111166,7 +111082,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 652,
+  "pk": 648,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P11-F-unbraced",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111187,7 +111103,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 653,
+  "pk": 649,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P11-S-braced",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111208,7 +111124,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 654,
+  "pk": 650,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P11-S-unbraced",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111229,7 +111145,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 655,
+  "pk": 651,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P2-F",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111250,7 +111166,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 656,
+  "pk": 652,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P2-S",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111271,7 +111187,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 657,
+  "pk": 653,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P3-F",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111292,7 +111208,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 658,
+  "pk": 654,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P3-S",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111313,7 +111229,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 659,
+  "pk": 655,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P4-F",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111334,7 +111250,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 660,
+  "pk": 656,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P4-S",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111355,7 +111271,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 661,
+  "pk": 657,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P5-F",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111376,7 +111292,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 662,
+  "pk": 658,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P5-S",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111397,7 +111313,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 663,
+  "pk": 659,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P6-F",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111418,7 +111334,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 664,
+  "pk": 660,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P6-S",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111439,7 +111355,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 665,
+  "pk": 661,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P7-F",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111460,7 +111376,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 666,
+  "pk": 662,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P7-S",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111481,7 +111397,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 667,
+  "pk": 663,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|P8-S",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111502,7 +111418,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 668,
+  "pk": 664,
   "fields": {
     "specimen_id": "Rahmanishamsi_CPP_TestBed-2014|short-piping-system",
     "program": "Rahmanishamsi_CPP_TestBed-2014",
@@ -111523,7 +111439,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 669,
+  "pk": 665,
   "fields": {
     "specimen_id": "Rashid-2022|100-40E",
     "program": "Rashid-2022",
@@ -111544,7 +111460,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 670,
+  "pk": 666,
   "fields": {
     "specimen_id": "Rashid-2022|100-40L",
     "program": "Rashid-2022",
@@ -111565,7 +111481,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 671,
+  "pk": 667,
   "fields": {
     "specimen_id": "Rashid-2022|100-40S",
     "program": "Rashid-2022",
@@ -111586,7 +111502,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 672,
+  "pk": 668,
   "fields": {
     "specimen_id": "Rashid-2022|40-25E-arm-overs-braced",
     "program": "Rashid-2022",
@@ -111607,7 +111523,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 673,
+  "pk": 669,
   "fields": {
     "specimen_id": "Rashid-2022|40-25E-basic",
     "program": "Rashid-2022",
@@ -111628,7 +111544,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 674,
+  "pk": 670,
   "fields": {
     "specimen_id": "Rashid-2022|40-25E-long-braced",
     "program": "Rashid-2022",
@@ -111649,7 +111565,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 675,
+  "pk": 671,
   "fields": {
     "specimen_id": "Rashid-2022|40-25L",
     "program": "Rashid-2022",
@@ -111670,7 +111586,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 676,
+  "pk": 672,
   "fields": {
     "specimen_id": "Rashid-2022|50-25S",
     "program": "Rashid-2022",
@@ -111691,7 +111607,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 677,
+  "pk": 673,
   "fields": {
     "specimen_id": "Rashid-2022|65-32E",
     "program": "Rashid-2022",
@@ -111712,7 +111628,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 678,
+  "pk": 674,
   "fields": {
     "specimen_id": "Rashid-2022|65-32L",
     "program": "Rashid-2022",
@@ -111733,7 +111649,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 679,
+  "pk": 675,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_BAC_-_C1",
     "program": "Rashid-2022",
@@ -111754,7 +111670,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 680,
+  "pk": 676,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_BAC_-_C2",
     "program": "Rashid-2022",
@@ -111775,7 +111691,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 681,
+  "pk": 677,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_BAC_-_C3",
     "program": "Rashid-2022",
@@ -111796,7 +111712,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 682,
+  "pk": 678,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_BAC_-_T1",
     "program": "Rashid-2022",
@@ -111817,7 +111733,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 683,
+  "pk": 679,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_BAC_-_T2",
     "program": "Rashid-2022",
@@ -111838,7 +111754,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 684,
+  "pk": 680,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_BAC_-_T3",
     "program": "Rashid-2022",
@@ -111859,7 +111775,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 685,
+  "pk": 681,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_HC_-_C1",
     "program": "Rashid-2022",
@@ -111880,7 +111796,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 686,
+  "pk": 682,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_HC_-_C2",
     "program": "Rashid-2022",
@@ -111901,7 +111817,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 687,
+  "pk": 683,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_HC_-_C3",
     "program": "Rashid-2022",
@@ -111922,7 +111838,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 688,
+  "pk": 684,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_HC_-_T1",
     "program": "Rashid-2022",
@@ -111943,7 +111859,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 689,
+  "pk": 685,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_HC_-_T2",
     "program": "Rashid-2022",
@@ -111964,7 +111880,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 690,
+  "pk": 686,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_HC_-_T3",
     "program": "Rashid-2022",
@@ -111985,7 +111901,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 691,
+  "pk": 687,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_PAC_-_C1",
     "program": "Rashid-2022",
@@ -112006,7 +111922,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 692,
+  "pk": 688,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_PAC_-_C2",
     "program": "Rashid-2022",
@@ -112027,7 +111943,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 693,
+  "pk": 689,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_PAC_-_C3",
     "program": "Rashid-2022",
@@ -112048,7 +111964,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 694,
+  "pk": 690,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_PAC_-_T1",
     "program": "Rashid-2022",
@@ -112069,7 +111985,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 695,
+  "pk": 691,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_PAC_-_T2",
     "program": "Rashid-2022",
@@ -112090,7 +112006,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 696,
+  "pk": 692,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_1_-_PAC_-_T3",
     "program": "Rashid-2022",
@@ -112111,7 +112027,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 697,
+  "pk": 693,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_BAC_-_C1",
     "program": "Rashid-2022",
@@ -112132,7 +112048,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 698,
+  "pk": 694,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_BAC_-_C2",
     "program": "Rashid-2022",
@@ -112153,7 +112069,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 699,
+  "pk": 695,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_BAC_-_C3",
     "program": "Rashid-2022",
@@ -112174,7 +112090,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 700,
+  "pk": 696,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_BAC_-_T1",
     "program": "Rashid-2022",
@@ -112195,7 +112111,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 701,
+  "pk": 697,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_BAC_-_T2",
     "program": "Rashid-2022",
@@ -112216,7 +112132,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 702,
+  "pk": 698,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_BAC_-_T3",
     "program": "Rashid-2022",
@@ -112237,7 +112153,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 703,
+  "pk": 699,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_HC_-_C1",
     "program": "Rashid-2022",
@@ -112258,7 +112174,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 704,
+  "pk": 700,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_HC_-_C2",
     "program": "Rashid-2022",
@@ -112279,7 +112195,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 705,
+  "pk": 701,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_HC_-_C3",
     "program": "Rashid-2022",
@@ -112300,7 +112216,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 706,
+  "pk": 702,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_HC_-_T1",
     "program": "Rashid-2022",
@@ -112321,7 +112237,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 707,
+  "pk": 703,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_HC_-_T2",
     "program": "Rashid-2022",
@@ -112342,7 +112258,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 708,
+  "pk": 704,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_HC_-_T3",
     "program": "Rashid-2022",
@@ -112363,7 +112279,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 709,
+  "pk": 705,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_PAC_-_C1",
     "program": "Rashid-2022",
@@ -112384,7 +112300,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 710,
+  "pk": 706,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_PAC_-_C2",
     "program": "Rashid-2022",
@@ -112405,7 +112321,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 711,
+  "pk": 707,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_PAC_-_C3",
     "program": "Rashid-2022",
@@ -112426,7 +112342,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 712,
+  "pk": 708,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_PAC_-_T1",
     "program": "Rashid-2022",
@@ -112447,7 +112363,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 713,
+  "pk": 709,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_PAC_-_T2",
     "program": "Rashid-2022",
@@ -112468,7 +112384,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 714,
+  "pk": 710,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_2_-_PAC_-_T3",
     "program": "Rashid-2022",
@@ -112489,7 +112405,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 715,
+  "pk": 711,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_BAC_-_T1",
     "program": "Rashid-2022",
@@ -112510,7 +112426,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 716,
+  "pk": 712,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_BAC_-_T2",
     "program": "Rashid-2022",
@@ -112531,7 +112447,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 717,
+  "pk": 713,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_BAC_-_T3",
     "program": "Rashid-2022",
@@ -112552,7 +112468,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 718,
+  "pk": 714,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_HC_-_C1",
     "program": "Rashid-2022",
@@ -112573,7 +112489,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 719,
+  "pk": 715,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_HC_-_C2",
     "program": "Rashid-2022",
@@ -112594,7 +112510,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 720,
+  "pk": 716,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_HC_-_C3",
     "program": "Rashid-2022",
@@ -112615,7 +112531,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 721,
+  "pk": 717,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_HC_-_T1",
     "program": "Rashid-2022",
@@ -112636,7 +112552,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 722,
+  "pk": 718,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_HC_-_T2",
     "program": "Rashid-2022",
@@ -112657,7 +112573,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 723,
+  "pk": 719,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_PAC_-_C1",
     "program": "Rashid-2022",
@@ -112678,7 +112594,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 724,
+  "pk": 720,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_PAC_-_C2",
     "program": "Rashid-2022",
@@ -112699,7 +112615,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 725,
+  "pk": 721,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_PAC_-_C3",
     "program": "Rashid-2022",
@@ -112720,7 +112636,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 726,
+  "pk": 722,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_PAC_-_T1",
     "program": "Rashid-2022",
@@ -112741,7 +112657,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 727,
+  "pk": 723,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_PAC_-_T2",
     "program": "Rashid-2022",
@@ -112762,7 +112678,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 728,
+  "pk": 724,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_3_-_PAC_-_T3",
     "program": "Rashid-2022",
@@ -112783,7 +112699,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 729,
+  "pk": 725,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_2mm_-_T1",
     "program": "Rashid-2022",
@@ -112804,7 +112720,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 730,
+  "pk": 726,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_2mm_-_T2",
     "program": "Rashid-2022",
@@ -112825,7 +112741,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 731,
+  "pk": 727,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_2mm_-_T3",
     "program": "Rashid-2022",
@@ -112846,7 +112762,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 732,
+  "pk": 728,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_3mm_-_T1",
     "program": "Rashid-2022",
@@ -112867,7 +112783,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 733,
+  "pk": 729,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_3mm_-_T2",
     "program": "Rashid-2022",
@@ -112888,7 +112804,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 734,
+  "pk": 730,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_3mm_-_T3",
     "program": "Rashid-2022",
@@ -112909,7 +112825,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 735,
+  "pk": 731,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_4.75mm_-_T1",
     "program": "Rashid-2022",
@@ -112930,7 +112846,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 736,
+  "pk": 732,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_4.75mm_-_T2",
     "program": "Rashid-2022",
@@ -112951,7 +112867,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 737,
+  "pk": 733,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_4.75mm_-_T3",
     "program": "Rashid-2022",
@@ -112972,7 +112888,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 738,
+  "pk": 734,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_6mm_-_T1",
     "program": "Rashid-2022",
@@ -112993,7 +112909,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 739,
+  "pk": 735,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_6mm_-_T2",
     "program": "Rashid-2022",
@@ -113014,7 +112930,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 740,
+  "pk": 736,
   "fields": {
     "specimen_id": "Rashid-2022|Variant_4_-_Cable_6mm_-_T3",
     "program": "Rashid-2022",
@@ -113035,7 +112951,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 741,
+  "pk": 737,
   "fields": {
     "specimen_id": "Restrepo-2011|Configuration_I",
     "program": "Restrepo-2011",
@@ -113056,7 +112972,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 742,
+  "pk": 738,
   "fields": {
     "specimen_id": "Restrepo-2011|Configuration_Ia",
     "program": "Restrepo-2011",
@@ -113077,7 +112993,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 743,
+  "pk": 739,
   "fields": {
     "specimen_id": "Restrepo-2011|Configuration_Ib",
     "program": "Restrepo-2011",
@@ -113098,7 +113014,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 744,
+  "pk": 740,
   "fields": {
     "specimen_id": "Restrepo-2011|Configuration_Ic",
     "program": "Restrepo-2011",
@@ -113119,7 +113035,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 745,
+  "pk": 741,
   "fields": {
     "specimen_id": "Restrepo-2011|Configuration_Id",
     "program": "Restrepo-2011",
@@ -113140,7 +113056,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 746,
+  "pk": 742,
   "fields": {
     "specimen_id": "Restrepo-2011|Configuration_II",
     "program": "Restrepo-2011",
@@ -113161,7 +113077,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 747,
+  "pk": 743,
   "fields": {
     "specimen_id": "Restrepo-2011|Configuration_III",
     "program": "Restrepo-2011",
@@ -113182,7 +113098,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 748,
+  "pk": 744,
   "fields": {
     "specimen_id": "Ryan-2016|Fifth_floor_piping",
     "program": "Ryan-2016",
@@ -113203,7 +113119,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 749,
+  "pk": 745,
   "fields": {
     "specimen_id": "Ryan-2016|Sixth_floor_piping",
     "program": "Ryan-2016",
@@ -113224,7 +113140,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 750,
+  "pk": 746,
   "fields": {
     "specimen_id": "Ryu-2012|10",
     "program": "Ryu-2012",
@@ -113245,7 +113161,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 751,
+  "pk": 747,
   "fields": {
     "specimen_id": "Ryu-2012|11",
     "program": "Ryu-2012",
@@ -113266,7 +113182,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 752,
+  "pk": 748,
   "fields": {
     "specimen_id": "Ryu-2012|12",
     "program": "Ryu-2012",
@@ -113287,7 +113203,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 753,
+  "pk": 749,
   "fields": {
     "specimen_id": "Ryu-2012|13",
     "program": "Ryu-2012",
@@ -113308,7 +113224,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 754,
+  "pk": 750,
   "fields": {
     "specimen_id": "Ryu-2012|14",
     "program": "Ryu-2012",
@@ -113329,7 +113245,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 755,
+  "pk": 751,
   "fields": {
     "specimen_id": "Ryu-2012|15",
     "program": "Ryu-2012",
@@ -113350,7 +113266,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 756,
+  "pk": 752,
   "fields": {
     "specimen_id": "Ryu-2012|2",
     "program": "Ryu-2012",
@@ -113371,7 +113287,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 757,
+  "pk": 753,
   "fields": {
     "specimen_id": "Ryu-2012|3",
     "program": "Ryu-2012",
@@ -113392,7 +113308,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 758,
+  "pk": 754,
   "fields": {
     "specimen_id": "Ryu-2012|4",
     "program": "Ryu-2012",
@@ -113413,7 +113329,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 759,
+  "pk": 755,
   "fields": {
     "specimen_id": "Ryu-2012|5",
     "program": "Ryu-2012",
@@ -113434,7 +113350,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 760,
+  "pk": 756,
   "fields": {
     "specimen_id": "Ryu-2012|6",
     "program": "Ryu-2012",
@@ -113455,7 +113371,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 761,
+  "pk": 757,
   "fields": {
     "specimen_id": "Ryu-2012|7",
     "program": "Ryu-2012",
@@ -113476,7 +113392,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 762,
+  "pk": 758,
   "fields": {
     "specimen_id": "Ryu-2012|8",
     "program": "Ryu-2012",
@@ -113497,7 +113413,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 763,
+  "pk": 759,
   "fields": {
     "specimen_id": "Ryu-2012|9",
     "program": "Ryu-2012",
@@ -113518,7 +113434,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 764,
+  "pk": 760,
   "fields": {
     "specimen_id": "Ryu-2019|10",
     "program": "Ryu-2019",
@@ -113539,7 +113455,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 765,
+  "pk": 761,
   "fields": {
     "specimen_id": "Ryu-2019|11",
     "program": "Ryu-2019",
@@ -113560,7 +113476,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 766,
+  "pk": 762,
   "fields": {
     "specimen_id": "Ryu-2019|12",
     "program": "Ryu-2019",
@@ -113581,7 +113497,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 767,
+  "pk": 763,
   "fields": {
     "specimen_id": "Ryu-2019|13",
     "program": "Ryu-2019",
@@ -113602,7 +113518,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 768,
+  "pk": 764,
   "fields": {
     "specimen_id": "Ryu-2019|14",
     "program": "Ryu-2019",
@@ -113623,7 +113539,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 769,
+  "pk": 765,
   "fields": {
     "specimen_id": "Ryu-2019|15",
     "program": "Ryu-2019",
@@ -113644,7 +113560,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 770,
+  "pk": 766,
   "fields": {
     "specimen_id": "Ryu-2019|2",
     "program": "Ryu-2019",
@@ -113665,7 +113581,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 771,
+  "pk": 767,
   "fields": {
     "specimen_id": "Ryu-2019|3",
     "program": "Ryu-2019",
@@ -113686,7 +113602,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 772,
+  "pk": 768,
   "fields": {
     "specimen_id": "Ryu-2019|4",
     "program": "Ryu-2019",
@@ -113707,7 +113623,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 773,
+  "pk": 769,
   "fields": {
     "specimen_id": "Ryu-2019|5",
     "program": "Ryu-2019",
@@ -113728,7 +113644,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 774,
+  "pk": 770,
   "fields": {
     "specimen_id": "Ryu-2019|6",
     "program": "Ryu-2019",
@@ -113749,7 +113665,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 775,
+  "pk": 771,
   "fields": {
     "specimen_id": "Ryu-2019|7",
     "program": "Ryu-2019",
@@ -113770,7 +113686,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 776,
+  "pk": 772,
   "fields": {
     "specimen_id": "Ryu-2019|8",
     "program": "Ryu-2019",
@@ -113791,7 +113707,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 777,
+  "pk": 773,
   "fields": {
     "specimen_id": "Ryu-2019|9",
     "program": "Ryu-2019",
@@ -113812,7 +113728,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 778,
+  "pk": 774,
   "fields": {
     "specimen_id": "Singh-2026|X1-L2-line-C",
     "program": "Singh-2026",
@@ -113833,7 +113749,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 779,
+  "pk": 775,
   "fields": {
     "specimen_id": "Singh-2026|X1-L2-line-D",
     "program": "Singh-2026",
@@ -113854,7 +113770,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 780,
+  "pk": 776,
   "fields": {
     "specimen_id": "Singh-2026|X1-L3-lines-D-E",
     "program": "Singh-2026",
@@ -113875,7 +113791,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 781,
+  "pk": 777,
   "fields": {
     "specimen_id": "Singh-2026|X1-L6-lines-D-E",
     "program": "Singh-2026",
@@ -113896,7 +113812,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 782,
+  "pk": 778,
   "fields": {
     "specimen_id": "Singh-2026|X1-L9-line-D",
     "program": "Singh-2026",
@@ -113917,7 +113833,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 783,
+  "pk": 779,
   "fields": {
     "specimen_id": "Singh-2026|X2",
     "program": "Singh-2026",
@@ -113938,7 +113854,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 784,
+  "pk": 780,
   "fields": {
     "specimen_id": "Singh-2026|X3",
     "program": "Singh-2026",
@@ -113959,7 +113875,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 785,
+  "pk": 781,
   "fields": {
     "specimen_id": "Singh-2026|X4",
     "program": "Singh-2026",
@@ -113980,7 +113896,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 786,
+  "pk": 782,
   "fields": {
     "specimen_id": "Singh-2026|X5",
     "program": "Singh-2026",
@@ -114001,7 +113917,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 787,
+  "pk": 783,
   "fields": {
     "specimen_id": "Singh-2026|X6",
     "program": "Singh-2026",
@@ -114022,7 +113938,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 788,
+  "pk": 784,
   "fields": {
     "specimen_id": "Singh-2026|X7",
     "program": "Singh-2026",
@@ -114043,7 +113959,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 789,
+  "pk": 785,
   "fields": {
     "specimen_id": "Singh-2026|X8",
     "program": "Singh-2026",
@@ -114064,7 +113980,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 790,
+  "pk": 786,
   "fields": {
     "specimen_id": "Sorosh-2024|1",
     "program": "Sorosh-2024",
@@ -114085,7 +114001,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 791,
+  "pk": 787,
   "fields": {
     "specimen_id": "Soroushian_FireSprinklerPipingFragility-2013|Wire_1",
     "program": "Soroushian_FireSprinklerPipingFragility-2013",
@@ -114106,7 +114022,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 792,
+  "pk": 788,
   "fields": {
     "specimen_id": "Soroushian_FireSprinklerPipingFragility-2013|Wire_2",
     "program": "Soroushian_FireSprinklerPipingFragility-2013",
@@ -114127,7 +114043,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 793,
+  "pk": 789,
   "fields": {
     "specimen_id": "Soroushian_FireSprinklerPipingFragility-2013|Wire_3",
     "program": "Soroushian_FireSprinklerPipingFragility-2013",
@@ -114148,7 +114064,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 794,
+  "pk": 790,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|1",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114169,7 +114085,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 795,
+  "pk": 791,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|10",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114190,7 +114106,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 796,
+  "pk": 792,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|11",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114211,7 +114127,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 797,
+  "pk": 793,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|12",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114232,7 +114148,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 798,
+  "pk": 794,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|13",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114253,7 +114169,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 799,
+  "pk": 795,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|14",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114274,7 +114190,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 800,
+  "pk": 796,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|15",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114295,7 +114211,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 801,
+  "pk": 797,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|16",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114316,7 +114232,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 802,
+  "pk": 798,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|17",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114337,7 +114253,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 803,
+  "pk": 799,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|18",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114358,7 +114274,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 804,
+  "pk": 800,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|19",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114379,7 +114295,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 805,
+  "pk": 801,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|2",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114400,7 +114316,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 806,
+  "pk": 802,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|20",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114421,7 +114337,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 807,
+  "pk": 803,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|21",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114442,7 +114358,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 808,
+  "pk": 804,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|22",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114463,7 +114379,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 809,
+  "pk": 805,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|3",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114484,7 +114400,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 810,
+  "pk": 806,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|4",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114505,7 +114421,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 811,
+  "pk": 807,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|5",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114526,7 +114442,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 812,
+  "pk": 808,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|6",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114547,7 +114463,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 813,
+  "pk": 809,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|7",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114568,7 +114484,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 814,
+  "pk": 810,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|8",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114589,7 +114505,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 815,
+  "pk": 811,
   "fields": {
     "specimen_id": "Soroushian_SuspendedCeilingFragility-2019|9",
     "program": "Soroushian_SuspendedCeilingFragility-2019",
@@ -114610,7 +114526,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 816,
+  "pk": 812,
   "fields": {
     "specimen_id": "Tasligedik-2014|FIF1-STFD",
     "program": "Tasligedik-2014",
@@ -114631,7 +114547,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 817,
+  "pk": 813,
   "fields": {
     "specimen_id": "Tasligedik-2014|FIF2-TBFD",
     "program": "Tasligedik-2014",
@@ -114652,7 +114568,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 818,
+  "pk": 814,
   "fields": {
     "specimen_id": "Tasligedik-2014|FIF3-UCBI",
     "program": "Tasligedik-2014",
@@ -114673,7 +114589,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 819,
+  "pk": 815,
   "fields": {
     "specimen_id": "Tasligedik-2014|MIF1-STFD",
     "program": "Tasligedik-2014",
@@ -114694,7 +114610,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 820,
+  "pk": 816,
   "fields": {
     "specimen_id": "Tasligedik-2014|MIF2-TBFD",
     "program": "Tasligedik-2014",
@@ -114715,7 +114631,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 821,
+  "pk": 817,
   "fields": {
     "specimen_id": "Tasligedik-2014|MIF5-UCBI",
     "program": "Tasligedik-2014",
@@ -114736,7 +114652,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 822,
+  "pk": 818,
   "fields": {
     "specimen_id": "Tian_SprinklerPipingUB_NCS-2015|Specimen-1-braced",
     "program": "Tian_SprinklerPipingUB_NCS-2015",
@@ -114757,7 +114673,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 823,
+  "pk": 819,
   "fields": {
     "specimen_id": "Tian_SprinklerPipingUB_NCS-2015|Specimen-1-unbraced",
     "program": "Tian_SprinklerPipingUB_NCS-2015",
@@ -114778,7 +114694,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 824,
+  "pk": 820,
   "fields": {
     "specimen_id": "Tian_SprinklerPipingUB_NCS-2015|Specimen-2-braced",
     "program": "Tian_SprinklerPipingUB_NCS-2015",
@@ -114799,7 +114715,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 825,
+  "pk": 821,
   "fields": {
     "specimen_id": "Tian_SprinklerPipingUB_NCS-2015|Specimen-2-unbraced",
     "program": "Tian_SprinklerPipingUB_NCS-2015",
@@ -114820,7 +114736,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 826,
+  "pk": 822,
   "fields": {
     "specimen_id": "Tian_SprinklerPipingUB_NCS-2015|Specimen-3-braced",
     "program": "Tian_SprinklerPipingUB_NCS-2015",
@@ -114841,7 +114757,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 827,
+  "pk": 823,
   "fields": {
     "specimen_id": "Tian_SprinklerPipingUB_NCS-2015|Specimen-3-unbraced",
     "program": "Tian_SprinklerPipingUB_NCS-2015",
@@ -114862,7 +114778,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 828,
+  "pk": 824,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-0.75in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -114883,7 +114799,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 829,
+  "pk": 825,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-0.75in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -114904,7 +114820,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 830,
+  "pk": 826,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-0.75in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -114925,7 +114841,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 831,
+  "pk": 827,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-0.75in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -114946,7 +114862,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 832,
+  "pk": 828,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-1in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -114967,7 +114883,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 833,
+  "pk": 829,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-1in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -114988,7 +114904,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 834,
+  "pk": 830,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-1in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115009,7 +114925,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 835,
+  "pk": 831,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-1in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115030,7 +114946,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 836,
+  "pk": 832,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-2in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115051,7 +114967,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 837,
+  "pk": 833,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-2in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115072,7 +114988,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 838,
+  "pk": 834,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-2in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115093,7 +115009,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 839,
+  "pk": 835,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-2in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115114,7 +115030,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 840,
+  "pk": 836,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-4in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115135,7 +115051,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 841,
+  "pk": 837,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-4in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115156,7 +115072,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 842,
+  "pk": 838,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-4in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115177,7 +115093,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 843,
+  "pk": 839,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-4in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115198,7 +115114,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 844,
+  "pk": 840,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-6in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115219,7 +115135,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 845,
+  "pk": 841,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-6in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115240,7 +115156,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 846,
+  "pk": 842,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-6in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115261,7 +115177,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 847,
+  "pk": 843,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|black-iron-threaded-6in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115282,7 +115198,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 848,
+  "pk": 844,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-0.75in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115303,7 +115219,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 849,
+  "pk": 845,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-0.75in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115324,7 +115240,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 850,
+  "pk": 846,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-0.75in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115345,7 +115261,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 851,
+  "pk": 847,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-0.75in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115366,7 +115282,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 852,
+  "pk": 848,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-1in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115387,7 +115303,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 853,
+  "pk": 849,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-1in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115408,7 +115324,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 854,
+  "pk": 850,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-1in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115429,7 +115345,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 855,
+  "pk": 851,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-1in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115450,7 +115366,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 856,
+  "pk": 852,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-2in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115471,7 +115387,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 857,
+  "pk": 853,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-2in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115492,7 +115408,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 858,
+  "pk": 854,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-2in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115513,7 +115429,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 859,
+  "pk": 855,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|cpvc-cement-2in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115534,7 +115450,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 860,
+  "pk": 856,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch10-groove-fit-2in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115555,7 +115471,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 861,
+  "pk": 857,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch10-groove-fit-2in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115576,7 +115492,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 862,
+  "pk": 858,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch10-groove-fit-2in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115597,7 +115513,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 863,
+  "pk": 859,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch10-groove-fit-2in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115618,7 +115534,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 864,
+  "pk": 860,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch10-groove-fit-4in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115639,7 +115555,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 865,
+  "pk": 861,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch10-groove-fit-4in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115660,7 +115576,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 866,
+  "pk": 862,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch10-groove-fit-4in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115681,7 +115597,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 867,
+  "pk": 863,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch40-groove-fit-2in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115702,7 +115618,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 868,
+  "pk": 864,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch40-groove-fit-2in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115723,7 +115639,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 869,
+  "pk": 865,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch40-groove-fit-2in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115744,7 +115660,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 870,
+  "pk": 866,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch40-groove-fit-2in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115765,7 +115681,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 871,
+  "pk": 867,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch40-groove-fit-4in-cyclic-1",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115786,7 +115702,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 872,
+  "pk": 868,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch40-groove-fit-4in-cyclic-2",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115807,7 +115723,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 873,
+  "pk": 869,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch40-groove-fit-4in-cyclic-3",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115828,7 +115744,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 874,
+  "pk": 870,
   "fields": {
     "specimen_id": "Tian_SprinklerTeeJoints-2012|steel-sch40-groove-fit-4in-monotonic",
     "program": "Tian_SprinklerTeeJoints-2012",
@@ -115849,7 +115765,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 875,
+  "pk": 871,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|1-NC",
     "program": "Wang_CFS_Report-2018",
@@ -115870,7 +115786,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 876,
+  "pk": 872,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|1-SC",
     "program": "Wang_CFS_Report-2018",
@@ -115891,7 +115807,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 877,
+  "pk": 873,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|2-NC",
     "program": "Wang_CFS_Report-2018",
@@ -115912,7 +115828,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 878,
+  "pk": 874,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|2-SC",
     "program": "Wang_CFS_Report-2018",
@@ -115933,7 +115849,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 879,
+  "pk": 875,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|3-NC",
     "program": "Wang_CFS_Report-2018",
@@ -115954,7 +115870,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 880,
+  "pk": 876,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|3-SC",
     "program": "Wang_CFS_Report-2018",
@@ -115975,7 +115891,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 881,
+  "pk": 877,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|4-NC",
     "program": "Wang_CFS_Report-2018",
@@ -115996,7 +115912,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 882,
+  "pk": 878,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|4-SC",
     "program": "Wang_CFS_Report-2018",
@@ -116017,7 +115933,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 883,
+  "pk": 879,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|5-NC",
     "program": "Wang_CFS_Report-2018",
@@ -116038,7 +115954,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 884,
+  "pk": 880,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|5-SC",
     "program": "Wang_CFS_Report-2018",
@@ -116059,7 +115975,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 885,
+  "pk": 881,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|6-NC",
     "program": "Wang_CFS_Report-2018",
@@ -116080,7 +115996,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 886,
+  "pk": 882,
   "fields": {
     "specimen_id": "Wang_CFS_Report-2018|6-SC",
     "program": "Wang_CFS_Report-2018",
@@ -116101,7 +116017,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 887,
+  "pk": 883,
   "fields": {
     "specimen_id": "Wang_ElevatorSystem-2016|elevator",
     "program": "Wang_ElevatorSystem-2016",
@@ -116122,7 +116038,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 888,
+  "pk": 884,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Elbow_joint_-_Cyclic_1",
     "program": "Wang_GroovedPiping-2019",
@@ -116143,7 +116059,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 889,
+  "pk": 885,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Elbow_joint_-_Cyclic_2",
     "program": "Wang_GroovedPiping-2019",
@@ -116164,7 +116080,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 890,
+  "pk": 886,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Elbow_joint_-_Cyclic_3",
     "program": "Wang_GroovedPiping-2019",
@@ -116185,7 +116101,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 891,
+  "pk": 887,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Elbow_joint_-_Monotonic",
     "program": "Wang_GroovedPiping-2019",
@@ -116206,7 +116122,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 892,
+  "pk": 888,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN150_-_Cyclic_1",
     "program": "Wang_GroovedPiping-2019",
@@ -116227,7 +116143,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 893,
+  "pk": 889,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN150_-_Cyclic_2",
     "program": "Wang_GroovedPiping-2019",
@@ -116248,7 +116164,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 894,
+  "pk": 890,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN150_-_Cyclic_3",
     "program": "Wang_GroovedPiping-2019",
@@ -116269,7 +116185,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 895,
+  "pk": 891,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN150_-_Monotonic",
     "program": "Wang_GroovedPiping-2019",
@@ -116290,7 +116206,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 896,
+  "pk": 892,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN80_-_Cyclic_1",
     "program": "Wang_GroovedPiping-2019",
@@ -116311,7 +116227,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 897,
+  "pk": 893,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN80_-_Cyclic_2",
     "program": "Wang_GroovedPiping-2019",
@@ -116332,7 +116248,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 898,
+  "pk": 894,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN80_-_Cyclic_3",
     "program": "Wang_GroovedPiping-2019",
@@ -116353,7 +116269,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 899,
+  "pk": 895,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN80_-_Monotonic",
     "program": "Wang_GroovedPiping-2019",
@@ -116374,7 +116290,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 900,
+  "pk": 896,
   "fields": {
     "specimen_id": "Zaghi-2012|Threaded_Braced",
     "program": "Zaghi-2012",
@@ -116395,7 +116311,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 901,
+  "pk": 897,
   "fields": {
     "specimen_id": "Zaghi-2012|Threaded_Unbraced",
     "program": "Zaghi-2012",
@@ -116416,7 +116332,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 902,
+  "pk": 898,
   "fields": {
     "specimen_id": "Zaghi-2012|Welded_Braced",
     "program": "Zaghi-2012",
@@ -116437,7 +116353,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 903,
+  "pk": 899,
   "fields": {
     "specimen_id": "Zaghi-2012|Welded_Unbraced",
     "program": "Zaghi-2012",
@@ -116458,7 +116374,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 904,
+  "pk": 900,
   "fields": {
     "specimen_id": "Zhang_StairHDRBearings-2023|CS",
     "program": "Zhang_StairHDRBearings-2023",
@@ -116479,7 +116395,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 905,
+  "pk": 901,
   "fields": {
     "specimen_id": "Zhang_StairHDRBearings-2023|DS",
     "program": "Zhang_StairHDRBearings-2023",
@@ -116500,7 +116416,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 906,
+  "pk": 902,
   "fields": {
     "specimen_id": "Zhang_StairSlidingJoint-2024|SS",
     "program": "Zhang_StairSlidingJoint-2024",
@@ -116521,7 +116437,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 907,
+  "pk": 903,
   "fields": {
     "specimen_id": "Zhang_StairSlidingJoint-2024|TS",
     "program": "Zhang_StairSlidingJoint-2024",
@@ -127495,8 +127411,8 @@
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "DEN100",
     "peak_test_amplitude": "Peak base input acceleration = 0.80g",
-    "prior_damage": "",
-    "prior_damage_repaired": "",
+    "prior_damage": "From FB-5: the east track twisted, the bottom roller popped out and the bottom wall bolts began to pull out, leaving the door not functional.",
+    "prior_damage_repaired": "Partly. The roller was replaced and the door was functional before FB-6; the report mentions no other repair.",
     "notes": ""
   }
 },
@@ -128128,10 +128044,10 @@
   "model": "ned_app.test",
   "pk": 725,
   "fields": {
-    "test_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NE_sectional_open|a",
-    "specimen": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NE_sectional_open",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NE_sectional_open|11",
+    "specimen": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NE_sectional_open",
+    "label": "11",
+    "test_order": 11,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA100",
     "peak_test_amplitude": "Peak base input acceleration = 0.26g",
@@ -128144,10 +128060,10 @@
   "model": "ned_app.test",
   "pk": 726,
   "fields": {
-    "test_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NW_rolling_open|a",
-    "specimen": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_NW_rolling_open",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NW_rolling_open|11",
+    "specimen": "Pantoli_BNCS_Report2-2013|Level_1_access_door_NW_rolling_open",
+    "label": "11",
+    "test_order": 11,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA100",
     "peak_test_amplitude": "Peak base input acceleration = 0.26g",
@@ -128160,10 +128076,10 @@
   "model": "ned_app.test",
   "pk": 727,
   "fields": {
-    "test_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SE_rolling_closed|a",
-    "specimen": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SE_rolling_closed",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SE_rolling_closed|11",
+    "specimen": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SE_rolling_closed",
+    "label": "11",
+    "test_order": 11,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA100",
     "peak_test_amplitude": "Peak base input acceleration = 0.26g",
@@ -128176,10 +128092,10 @@
   "model": "ned_app.test",
   "pk": 728,
   "fields": {
-    "test_id": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SW_sectional_closed|a",
-    "specimen": "Pantoli_NCS_DamageStates-2016|Level_1_access_door_SW_sectional_closed",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SW_sectional_closed|11",
+    "specimen": "Pantoli_BNCS_Report2-2013|Level_1_access_door_SW_sectional_closed",
+    "label": "11",
+    "test_order": 11,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA100",
     "peak_test_amplitude": "Peak base input acceleration = 0.26g",
