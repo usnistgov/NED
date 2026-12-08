@@ -21054,7 +21054,7 @@
         "ds_description": "No damage",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "edp_value": 0.5,
+        "edp_value": 0.4,
         "label": "01",
         "legacy_ds_rank": 2,
         "legacy_prior_damage": "",

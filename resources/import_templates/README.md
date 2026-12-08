@@ -672,7 +672,7 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Wall mounted
+- Mounted on a bus canister on a steel supporting frame
 
 **`governing_design_standard`**
 

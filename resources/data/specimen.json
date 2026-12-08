@@ -3025,7 +3025,7 @@
     },
     {
         "comp_description": "The polymer composite bushing is shown in Figure 1b. The total length of the composite bushing is 12.27 m, and the length of the composite polymer composite insulator is\n11.25 m. Similar to the porcelain counterpart, the polymer composite insulator is installed in\nan aluminum flange, and a central conductor is installed in the insulator, with a 0.5-MPa air\npressure SF6. To increase the outer insulating distance, the sheds made by silicone rubber\nare set around the outer surface of the GFRP composite insulator. The inner and outer\ndiameters of the composite bushing are 1000 mm and 1048 mm, respectively. Moreover,\nthe total weight of the composite bushing is 4400 kg, and the centre of gravity is a 5.6 m\ndistance to the flange.",
-        "comp_detail": "Wall mounted",
+        "comp_detail": "Mounted on a bus canister on a steel supporting frame",
         "component": "D.50.1.2.B",
         "contributor": "NIST",
         "design_objective": "",
@@ -3041,7 +3041,7 @@
     },
     {
         "comp_description": "The porcelain bushing was mounted\nin a copper flange, and the porcelain bushing and flange were connected by cement. To\ntransmit the electrical current, an aluminum central conductor was installed in the bushing.\nA terminal pad was installed at the top of the bushing to connect the conductor. Besides, a\ngrading ring was mounted on the bushing to maintain the electromagnetic field around\nthe terminal pad, and SF6 insulating gas were filled in the bushing for internal insulation,\nwith an air pressure of 0.45 MPa. The total length of the porcelain bushing is 12.475 m,\nwith a length of the porcelain part of 10.5 m. The total weight of the porcelain bushing\nis 6300 kg, and the location of the centre of gravity is distanced to the flange with 4.45 m.",
-        "comp_detail": "Wall mounted",
+        "comp_detail": "Mounted on a bus canister on a steel supporting frame",
         "component": "D.50.1.2.B",
         "contributor": "NIST",
         "design_objective": "",

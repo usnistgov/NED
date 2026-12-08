@@ -30149,7 +30149,7 @@
     "legacy_prior_damage_repaired": "",
     "edp_metric": "Peak Floor Acceleration, horizontal",
     "edp_unit": "g",
-    "edp_value": "0.500000",
+    "edp_value": "0.400000",
     "alt_edp_metric": "",
     "alt_edp_unit": "",
     "alt_edp_value": null,
@@ -101595,7 +101595,7 @@
     "name": "GFRP composite bushing",
     "contributor": "NIST",
     "component": "D.50.1.2.B",
-    "comp_detail": "Wall mounted",
+    "comp_detail": "Mounted on a bus canister on a steel supporting frame",
     "material": "",
     "size_class": "",
     "governing_design_standard": "Chinese Q/GDW11132-2013",
@@ -101616,7 +101616,7 @@
     "name": "Porcelain bushing",
     "contributor": "NIST",
     "component": "D.50.1.2.B",
-    "comp_detail": "Wall mounted",
+    "comp_detail": "Mounted on a bus canister on a steel supporting frame",
     "material": "",
     "size_class": "",
     "governing_design_standard": "Chinese Q/GDW11132-2013",
@@ -120229,7 +120229,7 @@
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Three runs of the synthetic motion at 0.15 g, used to tune the shake table control."
   }
 },
 {
@@ -120245,7 +120245,7 @@
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Three runs of the synthetic motion at 0.15 g, used to tune the shake table control."
   }
 },
 {

@@ -2345,7 +2345,7 @@
     {
         "label": "SYN1-3",
         "loading_protocol": "a synthetic earthquake ground motion was used. The synthetic earthquake ground motion was modulated from the record of Landers earthquake in 1992.",
-        "notes": "",
+        "notes": "Three runs of the synthetic motion at 0.15 g, used to tune the shake table control.",
         "peak_test_amplitude": "",
         "prior_damage": "",
         "prior_damage_repaired": "",
@@ -2356,7 +2356,7 @@
     {
         "label": "SYN1-3",
         "loading_protocol": "a synthetic earthquake ground motion was used. The synthetic earthquake ground motion was modulated from the record of Landers earthquake in 1992.",
-        "notes": "",
+        "notes": "Three runs of the synthetic motion at 0.15 g, used to tune the shake table control.",
         "peak_test_amplitude": "",
         "prior_damage": "",
         "prior_damage_repaired": "",
