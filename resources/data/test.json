@@ -7542,7 +7542,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_BNCS_Report2-2013|Level_3_swinging_door_honeycomb_metal_closed",
-        "test_order": null,
+        "test_order": 13,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7553,7 +7553,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_BNCS_Report2-2013|Level_3_swinging_door_honeycomb_metal_open",
-        "test_order": null,
+        "test_order": 12,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7564,7 +7564,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_BNCS_Report2-2013|Level_3_swinging_door_particleboard_core_closed",
-        "test_order": null,
+        "test_order": 13,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7575,7 +7575,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_BNCS_Report2-2013|Level_3_swinging_door_particleboard_core_open",
-        "test_order": null,
+        "test_order": 12,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -7608,7 +7608,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Pantoli_BNCS_Report2-2013|Level_4_ICU_breakout_door_NS",
-        "test_order": null,
+        "test_order": 13,
         "test_type": "Dynamic, uniaxial"
     },
     {
