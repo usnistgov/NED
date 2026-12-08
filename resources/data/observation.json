@@ -20702,7 +20702,7 @@
         "legacy_ds_rank": 1,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "Cable Tray System\nin Nuclear Power Plants",
+        "notes": "",
         "test": "Huang-2017|cable-tray-system|1"
     },
     {
@@ -20719,7 +20719,7 @@
         "legacy_ds_rank": 2,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "Cable Tray System\nin Nuclear Power Plants",
+        "notes": "",
         "test": "Huang-2017|cable-tray-system|2"
     },
     {
@@ -20736,7 +20736,7 @@
         "legacy_ds_rank": 3,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "Cable Tray System\nin Nuclear Power Plants",
+        "notes": "",
         "test": "Huang-2017|cable-tray-system|3"
     },
     {
@@ -20753,7 +20753,7 @@
         "legacy_ds_rank": 4,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "Cable Tray System\nin Nuclear Power Plants",
+        "notes": "",
         "test": "Huang-2017|cable-tray-system|4"
     },
     {
@@ -20770,7 +20770,7 @@
         "legacy_ds_rank": 5,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "Cable Tray System\nin Nuclear Power Plants",
+        "notes": "",
         "test": "Huang-2017|cable-tray-system|5"
     },
     {
@@ -20787,7 +20787,7 @@
         "legacy_ds_rank": 6,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "Cable Tray System\nin Nuclear Power Plants",
+        "notes": "",
         "test": "Huang-2017|cable-tray-system|6"
     },
     {
@@ -20804,14 +20804,14 @@
         "legacy_ds_rank": 7,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "Cable Tray System\nin Nuclear Power Plants",
+        "notes": "The test results report no visible damage after this run, but the paper's damage-state definitions describe slight distortion of the pallets and visible displacement of the cables at 1.5SSE.",
         "test": "Huang-2017|cable-tray-system|7"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
         "alt_edp_unit": "g",
         "alt_edp_value": 1.6,
-        "damage_location": "",
+        "damage_location": "Pallet-to-frame connections; bottom of the column",
         "ds_class": "Consequential",
         "ds_description": "All the pallets in the left side of the cable tray fell down, which indicated the failure of the connections between the pallet and the horizontal frame. There were no visible cracks in the welded joint; however, the steel near the joint buckled",
         "edp_metric": "Peak Floor Acceleration, horizontal",
@@ -20821,7 +20821,7 @@
         "legacy_ds_rank": 8,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
-        "notes": "Cable Tray System\nin Nuclear Power Plants",
+        "notes": "",
         "test": "Huang-2017|cable-tray-system|8"
     },
     {

@@ -29693,7 +29693,7 @@
     "alt_edp_value": "0.400000",
     "legacy_ds_rank": 1,
     "ds_class": "No damage",
-    "notes": "Cable Tray System\nin Nuclear Power Plants",
+    "notes": "",
     "test": "Huang-2017|cable-tray-system|1",
     "label": "01",
     "damage_location": ""
@@ -29715,7 +29715,7 @@
     "alt_edp_value": "0.400000",
     "legacy_ds_rank": 2,
     "ds_class": "No damage",
-    "notes": "Cable Tray System\nin Nuclear Power Plants",
+    "notes": "",
     "test": "Huang-2017|cable-tray-system|2",
     "label": "01",
     "damage_location": ""
@@ -29737,7 +29737,7 @@
     "alt_edp_value": "0.400000",
     "legacy_ds_rank": 3,
     "ds_class": "No damage",
-    "notes": "Cable Tray System\nin Nuclear Power Plants",
+    "notes": "",
     "test": "Huang-2017|cable-tray-system|3",
     "label": "01",
     "damage_location": ""
@@ -29759,7 +29759,7 @@
     "alt_edp_value": "0.400000",
     "legacy_ds_rank": 4,
     "ds_class": "No damage",
-    "notes": "Cable Tray System\nin Nuclear Power Plants",
+    "notes": "",
     "test": "Huang-2017|cable-tray-system|4",
     "label": "01",
     "damage_location": ""
@@ -29781,7 +29781,7 @@
     "alt_edp_value": "0.400000",
     "legacy_ds_rank": 5,
     "ds_class": "No damage",
-    "notes": "Cable Tray System\nin Nuclear Power Plants",
+    "notes": "",
     "test": "Huang-2017|cable-tray-system|5",
     "label": "01",
     "damage_location": ""
@@ -29803,7 +29803,7 @@
     "alt_edp_value": "0.800000",
     "legacy_ds_rank": 6,
     "ds_class": "No damage",
-    "notes": "Cable Tray System\nin Nuclear Power Plants",
+    "notes": "",
     "test": "Huang-2017|cable-tray-system|6",
     "label": "01",
     "damage_location": ""
@@ -29825,7 +29825,7 @@
     "alt_edp_value": "1.200000",
     "legacy_ds_rank": 7,
     "ds_class": "No damage",
-    "notes": "Cable Tray System\nin Nuclear Power Plants",
+    "notes": "The test results report no visible damage after this run, but the paper's damage-state definitions describe slight distortion of the pallets and visible displacement of the cables at 1.5SSE.",
     "test": "Huang-2017|cable-tray-system|7",
     "label": "01",
     "damage_location": ""
@@ -29847,10 +29847,10 @@
     "alt_edp_value": "1.600000",
     "legacy_ds_rank": 8,
     "ds_class": "Consequential",
-    "notes": "Cable Tray System\nin Nuclear Power Plants",
+    "notes": "",
     "test": "Huang-2017|cable-tray-system|8",
     "label": "01",
-    "damage_location": ""
+    "damage_location": "Pallet-to-frame connections; bottom of the column"
   }
 },
 {
