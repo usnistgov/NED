@@ -75,14 +75,10 @@ No values recorded yet.
 
 **`material`**
 
+- Annealed and Laminated
+- Fully tempered
 - Heat-strengthened
 - Laminated
-- Laminated-annealed
-- Tempered
-
-**`size_class`**
-
-- Insulated glazing units (IGUs). 1.42 m by 1.22 m
 
 **`design_objective`**
 
@@ -91,7 +87,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- AAMA/ WDMA/ CSA 101/ I.S.2/ A440-22
+- AAMA/WDMA/CSA 101/I.S.2/A440-22
 
 ## B.20.2.2.A: Dry-glazed stick built curtain walls
 
@@ -164,12 +160,7 @@ No values recorded yet.
 
 **`material`**
 
-- Metal
 - Steel
-
-**`size_class`**
-
-- 2.15 m by 2.79 m
 
 **`design_objective`**
 
@@ -248,13 +239,8 @@ No values recorded yet.
 
 **`material`**
 
-- Metal
 - Steel
 - Wood
-
-**`size_class`**
-
-- 1.02 m by 2.18 m
 
 **`design_objective`**
 
@@ -262,7 +248,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- ANSI/SDI A250.8-23/ NAAMM HMMA 810-09
+- ANSI/SDI A250.8-23; NAAMM HMMA 810-09
 
 ## C.10.2.1.B: Interior doors - Sliding/folding
 
