@@ -371,7 +371,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 1,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "BI2-LAC100",
@@ -382,7 +382,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 2,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "BI3-LAC100",
@@ -393,18 +393,18 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 3,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "BI4-SP100",
         "loading_protocol": "BI4-SP100",
-        "notes": "Building base isolated.",
+        "notes": "Building base isolated. The basin was not refilled to its operating level before this run.",
         "peak_test_amplitude": "",
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 4,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "BI5-ICA50",
@@ -415,7 +415,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 5,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "BI6-ICA100",
@@ -426,7 +426,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 6,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "BI7-ICA140",
@@ -437,7 +437,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 7,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "FB1-CNP100",
@@ -448,7 +448,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 8,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "FB2-LAC100",
@@ -459,7 +459,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 9,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "FB3-ICA50",
@@ -470,7 +470,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 10,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "FB4-ICA100",
@@ -481,7 +481,7 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 11,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "FB5-DEN67",
@@ -492,18 +492,18 @@
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 12,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "FB6-DEN100",
         "loading_protocol": "FB6-DEN100",
-        "notes": "Building fixed at its base.",
+        "notes": "Building fixed at its base. The basin was not refilled to its operating level before this run.",
         "peak_test_amplitude": "100% of ground motion",
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Astroza-2015|cooling-tower",
         "test_order": 13,
-        "test_type": "Dynamic, bi-directional"
+        "test_type": "Dynamic, uniaxial"
     },
     {
         "label": "a",

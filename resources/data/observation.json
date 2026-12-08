@@ -3294,7 +3294,7 @@
         "legacy_ds_rank": 3,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
-        "notes": "Base isolated",
+        "notes": "Base isolated. The paper leaves this run out of its results because they were within 7% of BI2-LAC100; the value is the same as BI2-LAC100.",
         "test": "Astroza-2015|cooling-tower|BI3-LAC100"
     },
     {
@@ -3447,7 +3447,7 @@
         "legacy_ds_rank": 12,
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "No",
-        "notes": "fixed base",
+        "notes": "fixed base; no visible damage was found, but the paper attributes a drop in the tower's transverse frequency after this run to water loss and damage to the isolation/restraint supports.",
         "test": "Astroza-2015|cooling-tower|FB5-DEN67"
     },
     {
