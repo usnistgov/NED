@@ -2299,50 +2299,6 @@
         "test_type": "Monotonic, bending"
     },
     {
-        "label": "a",
-        "loading_protocol": "synthetic input motion conforming to required response spectrum",
-        "notes": "",
-        "peak_test_amplitude": "peak acceleration = 1.31g, and peak displacement = 8.65 in. equivalent maximum interstory drift of 4.3%",
-        "prior_damage": "",
-        "prior_damage_repaired": "",
-        "specimen": "Goodwin_PipingWeldedThreaded-2007|Specimen_I",
-        "test_order": null,
-        "test_type": "Dynamic, bi-directional"
-    },
-    {
-        "label": "a",
-        "loading_protocol": "synthetic input motion conforming to required response spectrum",
-        "notes": "",
-        "peak_test_amplitude": "peak acceleration = 1.31g, and peak displacement = 8.65 in. equivalent maximum interstory drift of 4.3%",
-        "prior_damage": "",
-        "prior_damage_repaired": "",
-        "specimen": "Goodwin_PipingWeldedThreaded-2007|Specimen_II",
-        "test_order": null,
-        "test_type": "Dynamic, bi-directional"
-    },
-    {
-        "label": "a",
-        "loading_protocol": "synthetic input motion conforming to required response spectrum",
-        "notes": "",
-        "peak_test_amplitude": "peak acceleration = 1.31g, and peak displacement = 8.65 in. equivalent maximum interstory drift of 4.3%",
-        "prior_damage": "",
-        "prior_damage_repaired": "",
-        "specimen": "Goodwin_PipingWeldedThreaded-2007|Specimen_III",
-        "test_order": null,
-        "test_type": "Dynamic, bi-directional"
-    },
-    {
-        "label": "a",
-        "loading_protocol": "synthetic input motion conforming to required response spectrum",
-        "notes": "",
-        "peak_test_amplitude": "peak acceleration = 1.31g, and peak displacement = 8.65 in. equivalent maximum interstory drift of 4.3%",
-        "prior_damage": "",
-        "prior_damage_repaired": "",
-        "specimen": "Goodwin_PipingWeldedThreaded-2007|Specimen_IV",
-        "test_order": null,
-        "test_type": "Dynamic, bi-directional"
-    },
-    {
         "label": "SYN1-3",
         "loading_protocol": "a synthetic earthquake ground motion was used. The synthetic earthquake ground motion was modulated from the record of Landers earthquake in 1992.",
         "notes": "Three runs of the synthetic motion at 0.15 g, used to tune the shake table control.",
@@ -11635,7 +11591,7 @@
         "prior_damage_repaired": "",
         "specimen": "Zaghi-2012|Threaded_Braced",
         "test_order": null,
-        "test_type": "Dynamic, uniaxial"
+        "test_type": "Dynamic, bi-directional"
     },
     {
         "label": "a",
@@ -11646,7 +11602,7 @@
         "prior_damage_repaired": "",
         "specimen": "Zaghi-2012|Threaded_Unbraced",
         "test_order": null,
-        "test_type": "Dynamic, uniaxial"
+        "test_type": "Dynamic, bi-directional"
     },
     {
         "label": "a",
@@ -11657,7 +11613,7 @@
         "prior_damage_repaired": "",
         "specimen": "Zaghi-2012|Welded_Braced",
         "test_order": null,
-        "test_type": "Dynamic, uniaxial"
+        "test_type": "Dynamic, bi-directional"
     },
     {
         "label": "a",

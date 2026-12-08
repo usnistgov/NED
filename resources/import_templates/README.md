@@ -416,26 +416,7 @@ No values recorded yet.
 
 ## D.20.2.1.A: Domestic Water Piping - Horizontal Mains and Branches
 
-**`comp_detail`**
-
-- Braced
-- Unbraced
-
-**`material`**
-
-- schedule 40 ASTM A53Grade B black steel pipe
-
-**`size_class`**
-
-- 3-4 in diameter
-
-**`design_objective`**
-
-- ICC-ES AC156 testing protocol requiring nonstructural component subjected to synthetic input motion meeting a response spectrum with maximum spectral acceleration determined in accordance with Section 5.5.1.2.1 of the International Building Code (ICC 2006)
-
-**`governing_design_standard`**
-
-- ICC-ES AC156
+No values recorded yet.
 
 ## D.20.2.2.A: Domestic Water Piping - Horizontal Mains and Branches
 
