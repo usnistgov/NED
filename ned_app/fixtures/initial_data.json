@@ -27965,7 +27965,7 @@
   "model": "ned_app.observation",
   "pk": 1140,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|BI-1|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|BI-1|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -27978,7 +27978,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building isolated at its base (BI)",
-    "test": "Wang_ElevatorSystem-2016|BI-1|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|BI-1",
     "label": "01",
     "damage_location": ""
   }
@@ -27987,7 +27987,7 @@
   "model": "ned_app.observation",
   "pk": 1141,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|BI-2|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|BI-2|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28000,7 +28000,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building isolated at its base (BI)",
-    "test": "Wang_ElevatorSystem-2016|BI-2|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|BI-2",
     "label": "01",
     "damage_location": ""
   }
@@ -28009,7 +28009,7 @@
   "model": "ned_app.observation",
   "pk": 1142,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|BI-3|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|BI-3|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28022,7 +28022,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building isolated at its base (BI)",
-    "test": "Wang_ElevatorSystem-2016|BI-3|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|BI-3",
     "label": "01",
     "damage_location": ""
   }
@@ -28031,7 +28031,7 @@
   "model": "ned_app.observation",
   "pk": 1143,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|BI-4|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|BI-4|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28044,7 +28044,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building isolated at its base (BI)",
-    "test": "Wang_ElevatorSystem-2016|BI-4|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|BI-4",
     "label": "01",
     "damage_location": ""
   }
@@ -28053,7 +28053,7 @@
   "model": "ned_app.observation",
   "pk": 1144,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|BI-5|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|BI-5|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28066,7 +28066,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building isolated at its base (BI)",
-    "test": "Wang_ElevatorSystem-2016|BI-5|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|BI-5",
     "label": "01",
     "damage_location": ""
   }
@@ -28075,7 +28075,7 @@
   "model": "ned_app.observation",
   "pk": 1145,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|BI-6|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|BI-6|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28088,7 +28088,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building isolated at its base (BI)",
-    "test": "Wang_ElevatorSystem-2016|BI-6|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|BI-6",
     "label": "01",
     "damage_location": ""
   }
@@ -28097,7 +28097,7 @@
   "model": "ned_app.observation",
   "pk": 1146,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|BI-7|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|BI-7|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28110,7 +28110,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building isolated at its base (BI)",
-    "test": "Wang_ElevatorSystem-2016|BI-7|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|BI-7",
     "label": "01",
     "damage_location": ""
   }
@@ -28119,7 +28119,7 @@
   "model": "ned_app.observation",
   "pk": 1147,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|FB-1|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|FB-1|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28132,7 +28132,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building fixed at its base (FB)",
-    "test": "Wang_ElevatorSystem-2016|FB-1|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|FB-1",
     "label": "01",
     "damage_location": ""
   }
@@ -28141,7 +28141,7 @@
   "model": "ned_app.observation",
   "pk": 1148,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|FB-2|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|FB-2|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28154,7 +28154,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building fixed at its base (FB)",
-    "test": "Wang_ElevatorSystem-2016|FB-2|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|FB-2",
     "label": "01",
     "damage_location": ""
   }
@@ -28163,7 +28163,7 @@
   "model": "ned_app.observation",
   "pk": 1149,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|FB-3|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|FB-3|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28176,7 +28176,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building fixed at its base (FB)",
-    "test": "Wang_ElevatorSystem-2016|FB-3|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|FB-3",
     "label": "01",
     "damage_location": ""
   }
@@ -28185,7 +28185,7 @@
   "model": "ned_app.observation",
   "pk": 1150,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|FB-4|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|FB-4|01",
     "ds_description": "No Damage",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28198,7 +28198,7 @@
     "legacy_ds_rank": null,
     "ds_class": "No damage",
     "notes": "the building fixed at its base (FB)",
-    "test": "Wang_ElevatorSystem-2016|FB-4|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|FB-4",
     "label": "01",
     "damage_location": ""
   }
@@ -28207,7 +28207,7 @@
   "model": "ned_app.observation",
   "pk": 1151,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|FB-5|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|FB-5|01",
     "ds_description": "incipient door gaps (<25 mm) and minor crushing of the door with the surrounding cold-formed steel partition walls at levels 2 and 3",
     "legacy_prior_damage": "",
     "legacy_prior_damage_repaired": "",
@@ -28220,7 +28220,7 @@
     "legacy_ds_rank": 1,
     "ds_class": "Inconsequential",
     "notes": "the building fixed at its base (FB)",
-    "test": "Wang_ElevatorSystem-2016|FB-5|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|FB-5",
     "label": "01",
     "damage_location": ""
   }
@@ -28229,7 +28229,7 @@
   "model": "ned_app.observation",
   "pk": 1152,
   "fields": {
-    "observation_id": "Wang_ElevatorSystem-2016|FB-6|a|01",
+    "observation_id": "Wang_ElevatorSystem-2016|elevator|FB-6|01",
     "ds_description": "the doors at the lower three levels sustained severe damage when averaged PIDR demands were extremely large (6% at the lower two levels and 3.5% at level 3). The gaps\n between the doors at levels 2 and 3 reached a maximum residual of 200 mm at their base (Figure 7(b)), and corner crushing of the elevator doors progressed as a result of severe interaction between the doors and the partition walls (Figure 7(c)). The damaged doors eventually resulted in inoperability of the elevator and loss of compartmentation in the case of post-earthquake fire",
     "legacy_prior_damage": "incipient door gaps (<25 mm) and minor crushing of the door with the surrounding cold-formed steel partition walls at levels 2 and 3",
     "legacy_prior_damage_repaired": "No",
@@ -28242,7 +28242,7 @@
     "legacy_ds_rank": 2,
     "ds_class": "Consequential",
     "notes": "the building fixed at its base (FB)",
-    "test": "Wang_ElevatorSystem-2016|FB-6|a",
+    "test": "Wang_ElevatorSystem-2016|elevator|FB-6",
     "label": "01",
     "damage_location": ""
   }
@@ -116886,12 +116886,12 @@
   "model": "ned_app.specimen",
   "pk": 919,
   "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|BI-1",
+    "specimen_id": "Wang_ElevatorSystem-2016|elevator",
     "program": "Wang_ElevatorSystem-2016",
     "facility": "UCSD",
     "reference": null,
-    "label": "BI-1",
-    "name": "BI-1",
+    "label": "elevator",
+    "name": "Traction elevator",
     "contributor": "NIST",
     "component": "D.10.1.1.A",
     "comp_detail": "Traction",
@@ -116906,258 +116906,6 @@
 {
   "model": "ned_app.specimen",
   "pk": 920,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|BI-2",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "BI-2",
-    "name": "BI-2",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 921,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|BI-3",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "BI-3",
-    "name": "BI-3",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 922,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|BI-4",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "BI-4",
-    "name": "BI-4",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 923,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|BI-5",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "BI-5",
-    "name": "BI-5",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 924,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|BI-6",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "BI-6",
-    "name": "BI-6",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 925,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|BI-7",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "BI-7",
-    "name": "BI-7",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 926,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|FB-1",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "FB-1",
-    "name": "FB-1",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 927,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|FB-2",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "FB-2",
-    "name": "FB-2",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 928,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|FB-3",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "FB-3",
-    "name": "FB-3",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 929,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|FB-4",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "FB-4",
-    "name": "FB-4",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 930,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|FB-5",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "FB-5",
-    "name": "FB-5",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 931,
-  "fields": {
-    "specimen_id": "Wang_ElevatorSystem-2016|FB-6",
-    "program": "Wang_ElevatorSystem-2016",
-    "facility": "UCSD",
-    "reference": null,
-    "label": "FB-6",
-    "name": "FB-6",
-    "contributor": "NIST",
-    "component": "D.10.1.1.A",
-    "comp_detail": "Traction",
-    "material": "Heavy-weight (metal)",
-    "size_class": "",
-    "governing_design_standard": "ASME A17.1 provisions",
-    "design_objective": "",
-    "comp_description": "fully functional traction elevator enclosed by reinforced concrete shear walls on the east and west faces and cold-formed steel partition walls on the south and north faces",
-    "notes": ""
-  }
-},
-{
-  "model": "ned_app.specimen",
-  "pk": 932,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Elbow_joint_-_Cyclic_1",
     "program": "Wang_GroovedPiping-2019",
@@ -117178,7 +116926,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 933,
+  "pk": 921,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Elbow_joint_-_Cyclic_2",
     "program": "Wang_GroovedPiping-2019",
@@ -117199,7 +116947,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 934,
+  "pk": 922,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Elbow_joint_-_Cyclic_3",
     "program": "Wang_GroovedPiping-2019",
@@ -117220,7 +116968,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 935,
+  "pk": 923,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Elbow_joint_-_Monotonic",
     "program": "Wang_GroovedPiping-2019",
@@ -117241,7 +116989,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 936,
+  "pk": 924,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN150_-_Cyclic_1",
     "program": "Wang_GroovedPiping-2019",
@@ -117262,7 +117010,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 937,
+  "pk": 925,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN150_-_Cyclic_2",
     "program": "Wang_GroovedPiping-2019",
@@ -117283,7 +117031,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 938,
+  "pk": 926,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN150_-_Cyclic_3",
     "program": "Wang_GroovedPiping-2019",
@@ -117304,7 +117052,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 939,
+  "pk": 927,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN150_-_Monotonic",
     "program": "Wang_GroovedPiping-2019",
@@ -117325,7 +117073,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 940,
+  "pk": 928,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN80_-_Cyclic_1",
     "program": "Wang_GroovedPiping-2019",
@@ -117346,7 +117094,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 941,
+  "pk": 929,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN80_-_Cyclic_2",
     "program": "Wang_GroovedPiping-2019",
@@ -117367,7 +117115,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 942,
+  "pk": 930,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN80_-_Cyclic_3",
     "program": "Wang_GroovedPiping-2019",
@@ -117388,7 +117136,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 943,
+  "pk": 931,
   "fields": {
     "specimen_id": "Wang_GroovedPiping-2019|Tee_joint_DN80_-_Monotonic",
     "program": "Wang_GroovedPiping-2019",
@@ -117409,7 +117157,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 944,
+  "pk": 932,
   "fields": {
     "specimen_id": "Zaghi-2012|Threaded_Braced",
     "program": "Zaghi-2012",
@@ -117430,7 +117178,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 945,
+  "pk": 933,
   "fields": {
     "specimen_id": "Zaghi-2012|Threaded_Unbraced",
     "program": "Zaghi-2012",
@@ -117451,7 +117199,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 946,
+  "pk": 934,
   "fields": {
     "specimen_id": "Zaghi-2012|Welded_Braced",
     "program": "Zaghi-2012",
@@ -117472,7 +117220,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 947,
+  "pk": 935,
   "fields": {
     "specimen_id": "Zaghi-2012|Welded_Unbraced",
     "program": "Zaghi-2012",
@@ -117493,7 +117241,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 948,
+  "pk": 936,
   "fields": {
     "specimen_id": "Zhang_StairHDRBearings-2023|CS",
     "program": "Zhang_StairHDRBearings-2023",
@@ -117514,7 +117262,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 949,
+  "pk": 937,
   "fields": {
     "specimen_id": "Zhang_StairHDRBearings-2023|DS",
     "program": "Zhang_StairHDRBearings-2023",
@@ -117535,7 +117283,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 950,
+  "pk": 938,
   "fields": {
     "specimen_id": "Zhang_StairSlidingJoint-2024|SS",
     "program": "Zhang_StairSlidingJoint-2024",
@@ -117556,7 +117304,7 @@
 },
 {
   "model": "ned_app.specimen",
-  "pk": 951,
+  "pk": 939,
   "fields": {
     "specimen_id": "Zhang_StairSlidingJoint-2024|TS",
     "program": "Zhang_StairSlidingJoint-2024",
@@ -134091,208 +133839,208 @@
   "model": "ned_app.test",
   "pk": 1033,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|BI-1|a",
-    "specimen": "Wang_ElevatorSystem-2016|BI-1",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|BI-1",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "BI-1",
+    "test_order": 1,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "CNP100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building base isolated; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1034,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|BI-2|a",
-    "specimen": "Wang_ElevatorSystem-2016|BI-2",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|BI-2",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "BI-2",
+    "test_order": 2,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "LAC100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building base isolated; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1035,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|BI-3|a",
-    "specimen": "Wang_ElevatorSystem-2016|BI-3",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|BI-3",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "BI-3",
+    "test_order": 3,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "LAC100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building base isolated; elevator in configuration C-III (cabin at level 5, counterweight at level 1)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1036,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|BI-4|a",
-    "specimen": "Wang_ElevatorSystem-2016|BI-4",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|BI-4",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "BI-4",
+    "test_order": 4,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "SP100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building base isolated; elevator in configuration C-III (cabin at level 5, counterweight at level 1)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1037,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|BI-5|a",
-    "specimen": "Wang_ElevatorSystem-2016|BI-5",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|BI-5",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "BI-5",
+    "test_order": 5,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA50",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building base isolated; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1038,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|BI-6|a",
-    "specimen": "Wang_ElevatorSystem-2016|BI-6",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|BI-6",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "BI-6",
+    "test_order": 6,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building base isolated; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1039,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|BI-7|a",
-    "specimen": "Wang_ElevatorSystem-2016|BI-7",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|BI-7",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "BI-7",
+    "test_order": 7,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA140",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building base isolated; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1040,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|FB-1|a",
-    "specimen": "Wang_ElevatorSystem-2016|FB-1",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|FB-1",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "FB-1",
+    "test_order": 8,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "CNP100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building fixed at its base; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1041,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|FB-2|a",
-    "specimen": "Wang_ElevatorSystem-2016|FB-2",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|FB-2",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "FB-2",
+    "test_order": 9,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "LAC100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building fixed at its base; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1042,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|FB-3|a",
-    "specimen": "Wang_ElevatorSystem-2016|FB-3",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|FB-3",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "FB-3",
+    "test_order": 10,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA50",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building fixed at its base; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1043,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|FB-4|a",
-    "specimen": "Wang_ElevatorSystem-2016|FB-4",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|FB-4",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "FB-4",
+    "test_order": 11,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "ICA100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building fixed at its base; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1044,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|FB-5|a",
-    "specimen": "Wang_ElevatorSystem-2016|FB-5",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|FB-5",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "FB-5",
+    "test_order": 12,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "DEN67",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building fixed at its base; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
   "model": "ned_app.test",
   "pk": 1045,
   "fields": {
-    "test_id": "Wang_ElevatorSystem-2016|FB-6|a",
-    "specimen": "Wang_ElevatorSystem-2016|FB-6",
-    "label": "a",
-    "test_order": null,
+    "test_id": "Wang_ElevatorSystem-2016|elevator|FB-6",
+    "specimen": "Wang_ElevatorSystem-2016|elevator",
+    "label": "FB-6",
+    "test_order": 13,
     "test_type": "Dynamic, uniaxial",
     "loading_protocol": "DEN100",
     "peak_test_amplitude": "",
     "prior_damage": "",
     "prior_damage_repaired": "",
-    "notes": ""
+    "notes": "Building fixed at its base; elevator in configuration C-I (cabin at level 1, counterweight at level 5)."
   }
 },
 {
