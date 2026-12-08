@@ -20703,7 +20703,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "Cable Tray System\nin Nuclear Power Plants",
-        "test": "Huang-2017|1|a"
+        "test": "Huang-2017|cable-tray-system|1"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
@@ -20720,7 +20720,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "Cable Tray System\nin Nuclear Power Plants",
-        "test": "Huang-2017|2|a"
+        "test": "Huang-2017|cable-tray-system|2"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
@@ -20737,7 +20737,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "Cable Tray System\nin Nuclear Power Plants",
-        "test": "Huang-2017|3|a"
+        "test": "Huang-2017|cable-tray-system|3"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
@@ -20754,7 +20754,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "Cable Tray System\nin Nuclear Power Plants",
-        "test": "Huang-2017|4|a"
+        "test": "Huang-2017|cable-tray-system|4"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
@@ -20771,7 +20771,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "Cable Tray System\nin Nuclear Power Plants",
-        "test": "Huang-2017|5|a"
+        "test": "Huang-2017|cable-tray-system|5"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
@@ -20788,7 +20788,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "Cable Tray System\nin Nuclear Power Plants",
-        "test": "Huang-2017|6|a"
+        "test": "Huang-2017|cable-tray-system|6"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
@@ -20805,7 +20805,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "Cable Tray System\nin Nuclear Power Plants",
-        "test": "Huang-2017|7|a"
+        "test": "Huang-2017|cable-tray-system|7"
     },
     {
         "alt_edp_metric": "Peak Floor Acceleration, vertical",
@@ -20822,7 +20822,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "Cable Tray System\nin Nuclear Power Plants",
-        "test": "Huang-2017|8|a"
+        "test": "Huang-2017|cable-tray-system|8"
     },
     {
         "alt_edp_metric": "",
