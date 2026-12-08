@@ -1899,7 +1899,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Davies-2011|Config12._Specimen_31",
-        "test_order": 1,
+        "test_order": null,
         "test_type": "Quasi-static Cyclic, uniaxial"
     },
     {
@@ -8862,7 +8862,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Rashid-2022|40-25E-arm-overs-braced",
-        "test_order": 1,
+        "test_order": null,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -8873,7 +8873,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Rashid-2022|40-25E-basic",
-        "test_order": 1,
+        "test_order": null,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -8884,7 +8884,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Rashid-2022|40-25E-long-braced",
-        "test_order": 1,
+        "test_order": null,
         "test_type": "Dynamic, uniaxial"
     },
     {
@@ -9698,7 +9698,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Ryan-2016|Fifth_floor_piping",
-        "test_order": 1,
+        "test_order": null,
         "test_type": "Dynamic, 3D"
     },
     {
@@ -9709,7 +9709,7 @@
         "prior_damage": "",
         "prior_damage_repaired": "",
         "specimen": "Ryan-2016|Sixth_floor_piping",
-        "test_order": 1,
+        "test_order": null,
         "test_type": "Dynamic, 3D"
     },
     {
