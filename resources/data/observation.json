@@ -20839,7 +20839,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.60",
-        "test": "Chang-2021|Ground_RG_1.60|a"
+        "test": "Chang-2021|MCC|1"
     },
     {
         "alt_edp_metric": "",
@@ -20856,7 +20856,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.61",
-        "test": "Chang-2021|Ground_UHS|a"
+        "test": "Chang-2021|MCC|2"
     },
     {
         "alt_edp_metric": "",
@@ -20873,7 +20873,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.62",
-        "test": "Chang-2021|Floor_RG_1.60|a"
+        "test": "Chang-2021|MCC|3"
     },
     {
         "alt_edp_metric": "",
@@ -20890,7 +20890,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.63",
-        "test": "Chang-2021|Floor_UHS|a"
+        "test": "Chang-2021|MCC|4"
     },
     {
         "alt_edp_metric": "",
@@ -20907,7 +20907,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.64",
-        "test": "Chang-2021|SSE_UHS|a"
+        "test": "Chang-2021|MCC|5"
     },
     {
         "alt_edp_metric": "",
@@ -20924,7 +20924,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.65",
-        "test": "Chang-2021|HCLPF_UHS|a"
+        "test": "Chang-2021|MCC|6"
     },
     {
         "alt_edp_metric": "",
@@ -20941,7 +20941,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.66",
-        "test": "Chang-2021|Fragility_10_UHS|a"
+        "test": "Chang-2021|MCC|7"
     },
     {
         "alt_edp_metric": "",
@@ -20958,7 +20958,7 @@
         "legacy_prior_damage": "",
         "legacy_prior_damage_repaired": "",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.67",
-        "test": "Chang-2021|Fragility_20_UHS|a"
+        "test": "Chang-2021|MCC|8"
     },
     {
         "alt_edp_metric": "",
@@ -20975,7 +20975,7 @@
         "legacy_prior_damage": "chattering occurred in the relay",
         "legacy_prior_damage_repaired": "No",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.68",
-        "test": "Chang-2021|SSE_RG_1.60|a"
+        "test": "Chang-2021|MCC|9"
     },
     {
         "alt_edp_metric": "",
@@ -20992,7 +20992,7 @@
         "legacy_prior_damage": "chattering occurred in the relay",
         "legacy_prior_damage_repaired": "No",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.69",
-        "test": "Chang-2021|HCLPF_RG_1.60|a"
+        "test": "Chang-2021|MCC|10"
     },
     {
         "alt_edp_metric": "",
@@ -21009,7 +21009,7 @@
         "legacy_prior_damage": "chattering occurred in the relay",
         "legacy_prior_damage_repaired": "No",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.70",
-        "test": "Chang-2021|Fragility_10_RG_1.60|a"
+        "test": "Chang-2021|MCC|11"
     },
     {
         "alt_edp_metric": "",
@@ -21026,7 +21026,7 @@
         "legacy_prior_damage": "chattering occurred in the relay",
         "legacy_prior_damage_repaired": "No",
         "notes": "motor control center in nuclear power plants, Regulatory Guideline 1.60 = RG 1.71",
-        "test": "Chang-2021|Fragility_20_RG_1.60|a"
+        "test": "Chang-2021|MCC|12"
     },
     {
         "alt_edp_metric": "",
