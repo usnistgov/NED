@@ -12369,7 +12369,7 @@
     },
     {
         "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame.",
-        "comp_detail": "Swing, fire-rated",
+        "comp_detail": "Swinging - Fire-rated",
         "component": "C.10.2.1.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",
@@ -12385,7 +12385,7 @@
     },
     {
         "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame.",
-        "comp_detail": "Swing, fire-rated",
+        "comp_detail": "Swinging - Fire-rated",
         "component": "C.10.2.1.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",
@@ -12401,7 +12401,7 @@
     },
     {
         "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame.",
-        "comp_detail": "Swing, fire-rated",
+        "comp_detail": "Swinging - Fire-rated",
         "component": "C.10.2.1.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",
@@ -12417,7 +12417,7 @@
     },
     {
         "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame.",
-        "comp_detail": "Swing, fire-rated",
+        "comp_detail": "Swinging - Fire-rated",
         "component": "C.10.2.1.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",
@@ -12433,7 +12433,7 @@
     },
     {
         "comp_description": "Line C (open): L2; Line D (closed): L2, L3, L6, L9; Line E (closed): L3, L6. Hollow-metal swing doors with cylindrical door latch. 90 min fire rating for door, 20 min fire rating for door frame.",
-        "comp_detail": "Swing, fire-rated",
+        "comp_detail": "Swinging - Fire-rated",
         "component": "C.10.2.1.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",
@@ -12449,7 +12449,7 @@
     },
     {
         "comp_description": "L2 stair landing",
-        "comp_detail": "Roll-up, fire-rated",
+        "comp_detail": "Roll-up/Slide-up - Fire-rated",
         "component": "B.20.3.4.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",
@@ -12465,10 +12465,10 @@
     },
     {
         "comp_description": "West room Line 1. Aluminum-framed, double pane, fixed windows. Sliding detail to accommodate drift.",
-        "comp_detail": "Dry-glazed stick built, resilient",
+        "comp_detail": "Insulated Glazing Units (IGUs) (Double-, triple-pane)",
         "component": "B.20.2.1.A",
         "contributor": "Amanpreet Singh",
-        "design_objective": "standard practice",
+        "design_objective": "resilient: sliding detail to accommodate drift",
         "facility": "UCSD",
         "governing_design_standard": "AAMA/ WDMA/ CSA 101/ I.S.2/ A440-22",
         "label": "X3",
@@ -12481,10 +12481,10 @@
     },
     {
         "comp_description": "West room Line 1. Aluminum-framed, double pane, fixed windows. Sliding detail to accommodate drift.",
-        "comp_detail": "Dry-glazed stick built, resilient",
+        "comp_detail": "Insulated Glazing Units (IGUs) (Double-, triple-pane)",
         "component": "B.20.2.1.A",
         "contributor": "Amanpreet Singh",
-        "design_objective": "standard practice",
+        "design_objective": "resilient: sliding detail to accommodate drift",
         "facility": "UCSD",
         "governing_design_standard": "AAMA/ WDMA/ CSA 101/ I.S.2/ A440-22",
         "label": "X4",
@@ -12497,10 +12497,10 @@
     },
     {
         "comp_description": "West room Line 1. Aluminum-framed, double pane, fixed windows. Sliding detail to accommodate drift.",
-        "comp_detail": "Dry-glazed stick built, resilient",
+        "comp_detail": "Insulated Glazing Units (IGUs) (Double-, triple-pane)",
         "component": "B.20.2.1.A",
         "contributor": "Amanpreet Singh",
-        "design_objective": "standard practice",
+        "design_objective": "resilient: sliding detail to accommodate drift",
         "facility": "UCSD",
         "governing_design_standard": "AAMA/ WDMA/ CSA 101/ I.S.2/ A440-22",
         "label": "X5",
@@ -12513,7 +12513,7 @@
     },
     {
         "comp_description": "East room Line 1. Vinyl-framed windows. L1-4: triple pane; L5-6, L8, L10: double pane. L1, L3-4, L6, L10: operable; L2, L5, L8: fixed. 16 mm clearance between glazing and window frame to accommodate drift.",
-        "comp_detail": "Dry-glazed stick built",
+        "comp_detail": "Insulated Glazing Units (IGUs) (Double-, triple-pane)",
         "component": "B.20.2.1.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",
@@ -12529,7 +12529,7 @@
     },
     {
         "comp_description": "East room Line 1. Vinyl-framed windows. L1-4: triple pane; L5-6, L8, L10: double pane. L1, L3-4, L6, L10: operable; L2, L5, L8: fixed. 16 mm clearance between glazing and window frame to accommodate drift.",
-        "comp_detail": "Dry-glazed stick built",
+        "comp_detail": "Insulated Glazing Units (IGUs) (Double-, triple-pane)",
         "component": "B.20.2.1.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",
@@ -12545,7 +12545,7 @@
     },
     {
         "comp_description": "East room Line 1. Vinyl-framed windows. L1-4: triple pane; L5-6, L8, L10: double pane. L1, L3-4, L6, L10: operable; L2, L5, L8: fixed. 16 mm clearance between glazing and window frame to accommodate drift.",
-        "comp_detail": "Dry-glazed stick built",
+        "comp_detail": "Insulated Glazing Units (IGUs) (Double-, triple-pane)",
         "component": "B.20.2.1.A",
         "contributor": "Amanpreet Singh",
         "design_objective": "standard practice",

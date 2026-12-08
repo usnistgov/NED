@@ -71,8 +71,7 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Dry-glazed stick built
-- Dry-glazed stick built, resilient
+- Insulated Glazing Units (IGUs) (Double-, triple-pane)
 
 **`material`**
 
@@ -87,6 +86,7 @@ No values recorded yet.
 
 **`design_objective`**
 
+- resilient: sliding detail to accommodate drift
 - standard practice
 
 **`governing_design_standard`**
@@ -159,7 +159,7 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Roll-up, fire-rated
+- Roll-up/Slide-up - Fire-rated
 - Roll-up/Slide-up - Not fire-rated
 
 **`material`**
@@ -243,7 +243,6 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Swing, fire-rated
 - Swinging - Fire-rated
 - Swinging - Not fire-rated
 
