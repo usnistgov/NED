@@ -2090,5 +2090,61 @@
     {
         "component": "C.10.2.1.A",
         "fragility_model": "FEMA_P58-2018|door2"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.011a"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.011b"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.012a"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.012b"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.013a"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.013b"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.014a"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.014b"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.021a"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.022a"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.023a"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.023b"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.024a"
+    },
+    {
+        "component": "D.20.2.1.A",
+        "fragility_model": "FEMA_P58-2018|D2021.024b"
     }
 ]

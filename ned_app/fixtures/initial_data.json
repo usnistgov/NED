@@ -107138,6 +107138,118 @@
   }
 },
 {
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 524,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.011a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 525,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.011b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 526,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.012a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 527,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.012b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 528,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.013a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 529,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.013b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 530,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.014a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 531,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.014b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 532,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.021a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 533,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.022a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 534,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.023a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 535,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.023b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 536,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.024a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 537,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.024b"
+  }
+},
+{
   "model": "ned_app.fragilitycurve",
   "pk": 1,
   "fields": {
