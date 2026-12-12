@@ -279,13 +279,9 @@ def orphan_problems(path):
     return problems
 
 
-# The largest plausible value for each EDP unit; a unit not listed is not
-# checked. A drift recorded in percent under the Ratio unit is 100x too large,
-# and the bound catches it, as it would have caught every such error found so
-# far. The largest genuine Ratio value in resources/data/ is 0.16 (the FEMA
-# P-58 B2023.051-053 curve medians), so 0.20 leaves headroom with no false
-# positives. If a genuine value above a bound is ever added, check it against
-# its source, then raise the bound here with a comment naming that record.
+# Largest plausible value per EDP unit; the largest genuine Ratio is 0.16
+# (FEMA P-58 B2023.051-053). To exceed a bound, verify the value against its
+# source, then raise the bound with a comment naming the record.
 EDP_UPPER_BOUNDS = {'Ratio': 0.20}
 
 
