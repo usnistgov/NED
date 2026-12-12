@@ -65206,6 +65206,24 @@
   }
 },
 {
+  "model": "ned_app.fragilitymodel",
+  "pk": 524,
+  "fields": {
+    "fragility_model_id": "Pali-2018|all_specimens",
+    "reference": "Pali-2018",
+    "model_id": "all_specimens",
+    "p58_fragility": "",
+    "comp_detail": "",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "comp_description": "All specimens: type 1 and type 2 indoor partition walls, with fixed and sliding connections, pooled into one group",
+    "contributor": "NIST",
+    "source": "Literature",
+    "edp_metric": "Story Drift Ratio",
+    "edp_unit": "Ratio"
+  }
+},
+{
   "model": "ned_app.observationfragilitymodelbridge",
   "pk": 1,
   "fields": {
@@ -80822,6 +80840,14 @@
   }
 },
 {
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 524,
+  "fields": {
+    "component": "C.10.1.1.A",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
   "model": "ned_app.fragilitycurve",
   "pk": 1,
   "fields": {
@@ -94969,7 +94995,7 @@
     "basis": "Experiment",
     "num_observations": null,
     "ds_rank": 3,
-    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel?to?frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0149",
     "beta": "0.290",
     "probability": "1.00"
@@ -95011,7 +95037,7 @@
     "basis": "Experiment",
     "num_observations": null,
     "ds_rank": 3,
-    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel?to?frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0210",
     "beta": "0.250",
     "probability": "1.00"
@@ -95053,7 +95079,7 @@
     "basis": "Experiment",
     "num_observations": null,
     "ds_rank": 3,
-    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel?to?frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0144",
     "beta": "0.390",
     "probability": "1.00"
@@ -95095,7 +95121,7 @@
     "basis": "Experiment",
     "num_observations": null,
     "ds_rank": 3,
-    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel?to?frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0120",
     "beta": "0.290",
     "probability": "1.00"
@@ -95728,6 +95754,48 @@
     "ds_description": "Damage is produced to the door lock and/or hinges",
     "median": "0.0056",
     "beta": "0.400",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1066,
+  "fields": {
+    "fragility_model": "Pali-2018|all_specimens",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 1,
+    "ds_description": "Drop of gypsum dust, Detachment of joint tape, Crack in joints, Detachment between indoor partition walls and surrounding structural elements (<5 mm).",
+    "median": "0.0057",
+    "beta": "0.640",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1067,
+  "fields": {
+    "fragility_model": "Pali-2018|all_specimens",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 2,
+    "ds_description": "Detachment between indoor partition walls and surrounding structural elements (>5 mm), Crack in panels, Corner crushing of panels, Local plastic deformations of studs, Rupture of panel portions (<50 cm2), Collapse of panel-to-frame fixings (<5%), Collapse of dowels (<5%).",
+    "median": "0.0120",
+    "beta": "0.320",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1068,
+  "fields": {
+    "fragility_model": "Pali-2018|all_specimens",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 3,
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "median": "0.0171",
+    "beta": "0.320",
     "probability": "1.00"
   }
 },

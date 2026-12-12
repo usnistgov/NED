@@ -5,7 +5,8 @@ Derived ids are not stored in the JSON, and every child file stores its
 parent's derived id, so these checks catch an id that can't be built, a
 case-only duplicate and a dangling parent before ingest does. They also hold
 the one rule that spans rows: every test of a specimen with several tests
-has a test_order.
+has a test_order. Separate guards report unused rows and EDP values too large
+for their unit.
 """
 
 import json
@@ -274,5 +275,73 @@ def orphan_problems(path):
             if derived not in used:
                 problems.append(
                     f'{name}.json: record {index}: {derived} has no {child}'
+                )
+    return problems
+
+
+# The largest plausible value for each EDP unit; a unit not listed is not
+# checked. A drift recorded in percent under the Ratio unit is 100x too large,
+# and the bound catches it, as it would have caught every such error found so
+# far. The largest genuine Ratio value in resources/data/ is 0.16 (the FEMA
+# P-58 B2023.051-053 curve medians), so 0.20 leaves headroom with no false
+# positives. If a genuine value above a bound is ever added, check it against
+# its source, then raise the bound here with a comment naming that record.
+EDP_UPPER_BOUNDS = {'Ratio': 0.20}
+
+
+def edp_bound_problems(path):
+    """
+    Report fragility medians and observation EDP values above their unit's bound.
+
+    A curve takes its unit from its fragility model's edp_unit. An observation
+    is checked on edp_value against edp_unit and on alt_edp_value against
+    alt_edp_unit. Kept out of check_data_dir, as orphan_problems is: it judges
+    the values, not the structure.
+
+    Args:
+        path (str): The directory holding the JSON files.
+
+    Returns:
+        list[str]: One line per value above its bound, prefixed with its file;
+            empty when every value is within bounds.
+    """
+    units = {}
+    for record in _load(path, 'fragility_model'):
+        try:
+            units[f'{record["reference"]}|{record["model_id"]}'] = record['edp_unit']
+        except KeyError:
+            # Ingest rejects a model without these keys.
+            continue
+
+    problems = []
+    for index, curve in enumerate(_load(path, 'fragility_curve')):
+        model = curve.get('fragility_model')
+        unit = units.get(model)
+        bound = EDP_UPPER_BOUNDS.get(unit)
+        median = curve.get('median')
+        if bound is not None and median is not None and median > bound:
+            problems.append(
+                f'fragility_curve.json: record {index}: {model} DS'
+                f'{curve.get("ds_rank")} median {median} is above the {unit} '
+                f'bound {bound}'
+            )
+
+    for index, observation in enumerate(_load(path, 'observation')):
+        try:
+            name = f'record {index}: {DERIVE_ID["observation"](observation)}'
+        except (KeyError, IndexError, TypeError):
+            # derived_id_problems reports it.
+            name = f'record {index}'
+        for unit_key, value_key in (
+            ('edp_unit', 'edp_value'),
+            ('alt_edp_unit', 'alt_edp_value'),
+        ):
+            unit = observation.get(unit_key)
+            bound = EDP_UPPER_BOUNDS.get(unit)
+            value = observation.get(value_key)
+            if bound is not None and value is not None and value > bound:
+                problems.append(
+                    f'observation.json: {name}: {value_key} {value} is above '
+                    f'the {unit} bound {bound}'
                 )
     return problems

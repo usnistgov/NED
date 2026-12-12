@@ -6797,5 +6797,18 @@
         "reference": "FEMA_P58-2018",
         "size_class": "",
         "source": "FEMA P-58"
+    },
+    {
+        "comp_description": "All specimens: type 1 and type 2 indoor partition walls, with fixed and sliding connections, pooled into one group",
+        "comp_detail": "",
+        "contributor": "NIST",
+        "edp_metric": "Story Drift Ratio",
+        "edp_unit": "Ratio",
+        "material": "Cold-formed steel stud with gypsum sheathing",
+        "model_id": "all_specimens",
+        "p58_fragility": "",
+        "reference": "Pali-2018",
+        "size_class": "",
+        "source": "Literature"
     }
 ]

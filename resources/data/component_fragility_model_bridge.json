@@ -2090,5 +2090,9 @@
     {
         "component": "C.10.2.1.A",
         "fragility_model": "FEMA_P58-2018|door2"
+    },
+    {
+        "component": "C.10.1.1.A",
+        "fragility_model": "Pali-2018|all_specimens"
     }
 ]
