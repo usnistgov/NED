@@ -2150,5 +2150,13 @@
     {
         "component": "C.10.1.1.A",
         "fragility_model": "Pali-2018|all_specimens"
+    },
+    {
+        "component": "C.10.1.1.A",
+        "fragility_model": "Davies-2011|0"
+    },
+    {
+        "component": "C.10.1.1.A",
+        "fragility_model": "Davies-2011|0_accel"
     }
 ]

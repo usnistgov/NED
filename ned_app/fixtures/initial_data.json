@@ -65224,6 +65224,42 @@
   }
 },
 {
+  "model": "ned_app.fragilitymodel",
+  "pk": 525,
+  "fields": {
+    "fragility_model_id": "Davies-2011|0",
+    "reference": "Davies-2011",
+    "model_id": "0",
+    "p58_fragility": "",
+    "comp_detail": "",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "comp_description": "All specimen data: Specimens 1-10, 17-28 and 31-36, tested in-plane quasi-statically; the in-plane dynamic Specimens 11-16 and 29-30 are excluded",
+    "contributor": "NIST",
+    "source": "Literature",
+    "edp_metric": "Story Drift Ratio",
+    "edp_unit": "Ratio"
+  }
+},
+{
+  "model": "ned_app.fragilitymodel",
+  "pk": 526,
+  "fields": {
+    "fragility_model_id": "Davies-2011|0_accel",
+    "reference": "Davies-2011",
+    "model_id": "0_accel",
+    "p58_fragility": "",
+    "comp_detail": "Full height - Slip track",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "comp_description": "All acceleration sensitive walls tested out-of-plane: Specimens 37-47 (13 tests, including the refurbished retests of Specimens 43 and 44)",
+    "contributor": "NIST",
+    "source": "Literature",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g"
+  }
+},
+{
   "model": "ned_app.observationfragilitymodelbridge",
   "pk": 1,
   "fields": {
@@ -80960,6 +80996,22 @@
   }
 },
 {
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 539,
+  "fields": {
+    "component": "C.10.1.1.A",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 540,
+  "fields": {
+    "component": "C.10.1.1.A",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
   "model": "ned_app.fragilitycurve",
   "pk": 1,
   "fields": {
@@ -95908,6 +95960,76 @@
     "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0171",
     "beta": "0.320",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1069,
+  "fields": {
+    "fragility_model": "Davies-2011|0",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 1,
+    "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
+    "median": "0.0035",
+    "beta": "0.560",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1070,
+  "fields": {
+    "fragility_model": "Davies-2011|0",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 2,
+    "ds_description": "Crushing of wall corners, out-of-plane bending and cracking of gypsum wallboards at wall intersections, bending of boundary studs, buckling of diagonal braces (partial height walls)",
+    "median": "0.0069",
+    "beta": "0.390",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1071,
+  "fields": {
+    "fragility_model": "Davies-2011|0",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 3,
+    "ds_description": "Tears in steel tracks through slab fasteners, track flanges bent at wall intersections, hinges forming in studs, partition wall collapse",
+    "median": "0.0104",
+    "beta": "0.550",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1072,
+  "fields": {
+    "fragility_model": "Davies-2011|0_accel",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 2,
+    "ds_description": "Failure of the fence staples connecting the equivalent weight of the unbraced rigid ceiling to the partition wall",
+    "median": "0.7000",
+    "beta": "0.250",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1073,
+  "fields": {
+    "fragility_model": "Davies-2011|0_accel",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 3,
+    "ds_description": "Collapse of wall with attached bookshelf",
+    "median": "0.8000",
+    "beta": "0.250",
     "probability": "1.00"
   }
 },

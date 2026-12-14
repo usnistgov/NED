@@ -10678,5 +10678,55 @@
         "median": 0.0171,
         "num_observations": null,
         "probability": 1.0
+    },
+    {
+        "basis": "Experiment",
+        "beta": 0.56,
+        "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
+        "ds_rank": 1,
+        "fragility_model": "Davies-2011|0",
+        "median": 0.0035,
+        "num_observations": null,
+        "probability": 1.0
+    },
+    {
+        "basis": "Experiment",
+        "beta": 0.39,
+        "ds_description": "Crushing of wall corners, out-of-plane bending and cracking of gypsum wallboards at wall intersections, bending of boundary studs, buckling of diagonal braces (partial height walls)",
+        "ds_rank": 2,
+        "fragility_model": "Davies-2011|0",
+        "median": 0.0069,
+        "num_observations": null,
+        "probability": 1.0
+    },
+    {
+        "basis": "Experiment",
+        "beta": 0.55,
+        "ds_description": "Tears in steel tracks through slab fasteners, track flanges bent at wall intersections, hinges forming in studs, partition wall collapse",
+        "ds_rank": 3,
+        "fragility_model": "Davies-2011|0",
+        "median": 0.0104,
+        "num_observations": null,
+        "probability": 1.0
+    },
+    {
+        "basis": "Experiment",
+        "beta": 0.25,
+        "ds_description": "Failure of the fence staples connecting the equivalent weight of the unbraced rigid ceiling to the partition wall",
+        "ds_rank": 2,
+        "fragility_model": "Davies-2011|0_accel",
+        "median": 0.7,
+        "num_observations": null,
+        "probability": 1.0
+    },
+    {
+        "basis": "Experiment",
+        "beta": 0.25,
+        "ds_description": "Collapse of wall with attached bookshelf",
+        "ds_rank": 3,
+        "fragility_model": "Davies-2011|0_accel",
+        "median": 0.8,
+        "num_observations": null,
+        "probability": 1.0
     }
 ]

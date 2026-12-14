@@ -6810,5 +6810,31 @@
         "reference": "Pali-2018",
         "size_class": "",
         "source": "Literature"
+    },
+    {
+        "comp_description": "All specimen data: Specimens 1-10, 17-28 and 31-36, tested in-plane quasi-statically; the in-plane dynamic Specimens 11-16 and 29-30 are excluded",
+        "comp_detail": "",
+        "contributor": "NIST",
+        "edp_metric": "Story Drift Ratio",
+        "edp_unit": "Ratio",
+        "material": "Cold-formed steel stud with gypsum sheathing",
+        "model_id": "0",
+        "p58_fragility": "",
+        "reference": "Davies-2011",
+        "size_class": "",
+        "source": "Literature"
+    },
+    {
+        "comp_description": "All acceleration sensitive walls tested out-of-plane: Specimens 37-47 (13 tests, including the refurbished retests of Specimens 43 and 44)",
+        "comp_detail": "Full height - Slip track",
+        "contributor": "NIST",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "material": "Cold-formed steel stud with gypsum sheathing",
+        "model_id": "0_accel",
+        "p58_fragility": "",
+        "reference": "Davies-2011",
+        "size_class": "",
+        "source": "Literature"
     }
 ]
