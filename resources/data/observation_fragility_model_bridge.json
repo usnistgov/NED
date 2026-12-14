@@ -5766,5 +5766,1989 @@
     {
         "fragility_model": "Davies-2011|0_accel",
         "observation": "Davies-2011|Config19._Specimen_47|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_1|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_1|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_1|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_1|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_1|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_1|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_2|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_2|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_2|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_2|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_2|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_2|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_3|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_3|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_3|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_3|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config1._Specimen_3|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_31|1|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_31|1|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_31|1|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_31|1|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_31|1|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_31|1|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_32|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_32|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_32|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_32|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1a",
+        "observation": "Davies-2011|Config12._Specimen_32|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config2._Specimen_4|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config2._Specimen_4|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config2._Specimen_4|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config2._Specimen_4|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config2._Specimen_4|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config2._Specimen_4|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config2._Specimen_4|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_5|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_5|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_5|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_5|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_5|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_5|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_6|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_6|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_6|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_6|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_6|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_6|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_7|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_7|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_7|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_7|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_7|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_7|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_7|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_7|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_8|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_9|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_9|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_9|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_9|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_9|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_9|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config4._Specimen_9|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_10|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_10|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_10|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_10|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_10|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1b",
+        "observation": "Davies-2011|Config3._Specimen_10|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_1|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_1|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_1|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_1|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_1|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_1|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_2|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_2|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_2|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_2|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_2|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_2|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_3|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_3|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_3|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_3|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config1._Specimen_3|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config2._Specimen_4|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config2._Specimen_4|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config2._Specimen_4|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config2._Specimen_4|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config2._Specimen_4|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config2._Specimen_4|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config2._Specimen_4|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_5|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_5|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_5|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_5|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_5|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_5|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_6|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_6|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_6|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_6|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_6|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_6|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_7|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_7|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_7|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_7|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_7|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_7|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_7|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_7|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_8|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_9|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_9|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_9|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_9|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_9|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_9|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config4._Specimen_9|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_10|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_10|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_10|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_10|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_10|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config3._Specimen_10|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_31|1|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_31|1|06"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_31|1|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_31|1|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_31|1|04"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_31|1|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_32|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_32|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_32|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_32|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|1c",
+        "observation": "Davies-2011|Config12._Specimen_32|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_20|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_20|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_20|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_20|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_20|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_20|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_21|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_21|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_21|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_21|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_22|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_22|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2a",
+        "observation": "Davies-2011|Config8._Specimen_22|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_23|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|10"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_24|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_25|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_26|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_26|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_26|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_26|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_26|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_26|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_26|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config9._Specimen_26|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|10"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_27|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2b",
+        "observation": "Davies-2011|Config10._Specimen_28|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_20|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_20|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_20|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_20|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_20|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_20|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_20|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_21|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_21|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_21|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_21|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_22|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_22|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_22|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_22|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config8._Specimen_22|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_23|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|10"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_24|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_25|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_26|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_26|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_26|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_26|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_26|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_26|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_26|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config9._Specimen_26|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|10"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_27|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|2c",
+        "observation": "Davies-2011|Config10._Specimen_28|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_17|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_17|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_17|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_17|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_18|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_18|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_18|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_18|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_19|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_19|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_19|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_19|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_19|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config7._Specimen_19|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config22._Specimen_48|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config22._Specimen_48|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config22._Specimen_49|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config22._Specimen_49|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config22._Specimen_50|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|3",
+        "observation": "Davies-2011|Config22._Specimen_50|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|4",
+        "observation": "Davies-2011|Config13._Specimen_33|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|4",
+        "observation": "Davies-2011|Config13._Specimen_33|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|4",
+        "observation": "Davies-2011|Config14._Specimen_34|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|4",
+        "observation": "Davies-2011|Config14._Specimen_34|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|4",
+        "observation": "Davies-2011|Config15._Specimen_35|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|4",
+        "observation": "Davies-2011|Config16._Specimen_36|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_1|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_1|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_1|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_1|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_1|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_1|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_2|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_2|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_2|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_2|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_2|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_2|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_3|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_3|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_3|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_3|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config1._Specimen_3|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config2._Specimen_4|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config2._Specimen_4|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config2._Specimen_4|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config2._Specimen_4|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config2._Specimen_4|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config2._Specimen_4|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config2._Specimen_4|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_5|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_5|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_5|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_5|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_5|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_5|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_6|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_6|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_6|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_6|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_6|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_6|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_7|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_7|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_7|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_7|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_7|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_7|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_7|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_7|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_8|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_9|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_9|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_9|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_9|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_9|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_9|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config4._Specimen_9|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_10|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_10|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_10|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_10|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_10|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config3._Specimen_10|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_17|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_17|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_17|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_17|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_18|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_18|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_18|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_18|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_19|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_19|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_19|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_19|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_19|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config7._Specimen_19|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_20|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_20|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_20|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_20|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_20|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_20|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_20|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_21|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_21|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_21|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_21|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_22|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_22|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_22|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_22|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config8._Specimen_22|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_23|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|10"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_24|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_25|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_26|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_26|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_26|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_26|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_26|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_26|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_26|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config9._Specimen_26|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|10"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_27|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|09"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|08"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config10._Specimen_28|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_31|1|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_31|1|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_31|1|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_31|1|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_31|1|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_31|1|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_32|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_32|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_32|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_32|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config12._Specimen_32|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config13._Specimen_33|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config13._Specimen_33|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config14._Specimen_34|a|07"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config14._Specimen_34|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config14._Specimen_34|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config14._Specimen_34|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config14._Specimen_34|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config14._Specimen_34|a|05"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config14._Specimen_34|a|06"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config15._Specimen_35|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config16._Specimen_36|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config16._Specimen_36|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config16._Specimen_36|a|03"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config16._Specimen_36|a|04"
+    },
+    {
+        "fragility_model": "Davies-2011|0",
+        "observation": "Davies-2011|Config16._Specimen_36|a|05"
     }
 ]
