@@ -55792,6 +55792,292 @@
   }
 },
 {
+  "model": "ned_app.observation",
+  "pk": 2405,
+  "fields": {
+    "observation_id": "Davies-2011|Config17._Specimen_37|a|01",
+    "ds_description": "Minor damage at the top end of cornerbeads and crushing of the corners of the return walls; screws pulled out from wallboard-to-stud connections",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.820000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031900",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 2.50 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config17._Specimen_37|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2406,
+  "fields": {
+    "observation_id": "Davies-2011|Config18._Specimen_38|a|01",
+    "ds_description": "Most screws connecting the top row of gypsum boards to studs pulled out",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031900",
+    "legacy_ds_rank": null,
+    "ds_class": "Inconsequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.73 g; peak specimen acceleration 2.86 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config18._Specimen_38|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2407,
+  "fields": {
+    "observation_id": "Davies-2011|Config19._Specimen_39|a|01",
+    "ds_description": "Bending of boundary studs and damage along the top portion of cornerbeads; screws pulled out from gypsum-to-stud connections; bookshelf connectors needed tightening",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.032200",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 4.11 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config19._Specimen_39|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2408,
+  "fields": {
+    "observation_id": "Davies-2011|Config20._Specimen_40|a|01",
+    "ds_description": "Collapse of wall with attached bookshelf",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.800000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.004300",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.76 g; peak specimen acceleration 2.71 g. The wall collapsed.",
+    "test": "Davies-2011|Config20._Specimen_40|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2409,
+  "fields": {
+    "observation_id": "Davies-2011|Config20._Specimen_41|a|01",
+    "ds_description": "Screws pulled out from gypsum-to-stud connections; horizontal crack along a gypsum board joint; damage along the top end of cornerbeads; bookshelf connectors needed tightening",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031400",
+    "legacy_ds_rank": null,
+    "ds_class": "Inconsequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 2.60 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config20._Specimen_41|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2410,
+  "fields": {
+    "observation_id": "Davies-2011|Config21._Specimen_42|a|01",
+    "ds_description": "Crushing of gypsum boards around the fence-staple ceiling connectors; damage at the top and bottom ends of cornerbeads; screws pulled out from gypsum-to-stud connections",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.800000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031400",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.74 g; peak specimen acceleration 2.06 g. The ceiling connectors survived this demand.",
+    "test": "Davies-2011|Config21._Specimen_42|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2411,
+  "fields": {
+    "observation_id": "Davies-2011|Config20._Specimen_43|a|01",
+    "ds_description": "Screws pulled out from gypsum-to-stud connections; horizontal crack along a gypsum board joint; damage along the top end of cornerbeads; bookshelf connectors needed tightening",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031500",
+    "legacy_ds_rank": null,
+    "ds_class": "Inconsequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 2.04 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config20._Specimen_43|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2412,
+  "fields": {
+    "observation_id": "Davies-2011|Config20._Specimen_43|b|01",
+    "ds_description": "Collapse of wall with attached bookshelf",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.800000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.003600",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.70 g; peak specimen acceleration 1.39 g. The wall collapsed.",
+    "test": "Davies-2011|Config20._Specimen_43|b",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2413,
+  "fields": {
+    "observation_id": "Davies-2011|Config21._Specimen_44|a|01",
+    "ds_description": "Crushing of gypsum boards around the fence-staple ceiling connectors; damage at the top and bottom ends of cornerbeads; screws pulled out from gypsum-to-stud connections",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031500",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.75 g; peak specimen acceleration 1.44 g. The ceiling connectors survived this demand.",
+    "test": "Davies-2011|Config21._Specimen_44|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2414,
+  "fields": {
+    "observation_id": "Davies-2011|Config21._Specimen_44|b|01",
+    "ds_description": "Equivalent ceiling completely detached from the partition wall after failure of the fence-staple connectors",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031500",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.73 g; peak specimen acceleration 2.00 g. The ceiling connectors failed.",
+    "test": "Davies-2011|Config21._Specimen_44|b",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2415,
+  "fields": {
+    "observation_id": "Davies-2011|Config19._Specimen_45|a|01",
+    "ds_description": "Bending of boundary studs and damage along the top portion of cornerbeads; screws pulled out from gypsum-to-stud connections; bookshelf connectors needed tightening",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.790000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031600",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 1.72 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config19._Specimen_45|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2416,
+  "fields": {
+    "observation_id": "Davies-2011|Config21._Specimen_46|a|01",
+    "ds_description": "Equivalent ceiling completely detached from the partition wall after failure of the fence-staple connectors",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.720000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.002400",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.60 g; peak specimen acceleration 1.73 g. The ceiling connectors failed.",
+    "test": "Davies-2011|Config21._Specimen_46|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2417,
+  "fields": {
+    "observation_id": "Davies-2011|Config19._Specimen_47|a|01",
+    "ds_description": "Collapse of wall with attached bookshelf",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.780000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.003900",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.71 g; peak specimen acceleration 2.09 g. The wall collapsed.",
+    "test": "Davies-2011|Config19._Specimen_47|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
   "model": "ned_app.fragilitymodel",
   "pk": 1,
   "fields": {
@@ -76689,6 +76975,110 @@
   "fields": {
     "observation": "Tian_SprinklerPipingUB_NCS-2015|Specimen-2-braced|a|02",
     "fragility_model": "Bhatta_SprinklerFragilityFunctions-2026|6"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1430,
+  "fields": {
+    "observation": "Davies-2011|Config17._Specimen_37|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1431,
+  "fields": {
+    "observation": "Davies-2011|Config18._Specimen_38|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1432,
+  "fields": {
+    "observation": "Davies-2011|Config19._Specimen_39|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1433,
+  "fields": {
+    "observation": "Davies-2011|Config20._Specimen_40|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1434,
+  "fields": {
+    "observation": "Davies-2011|Config20._Specimen_41|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1435,
+  "fields": {
+    "observation": "Davies-2011|Config21._Specimen_42|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1436,
+  "fields": {
+    "observation": "Davies-2011|Config20._Specimen_43|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1437,
+  "fields": {
+    "observation": "Davies-2011|Config20._Specimen_43|b|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1438,
+  "fields": {
+    "observation": "Davies-2011|Config21._Specimen_44|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1439,
+  "fields": {
+    "observation": "Davies-2011|Config21._Specimen_44|b|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1440,
+  "fields": {
+    "observation": "Davies-2011|Config19._Specimen_45|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1441,
+  "fields": {
+    "observation": "Davies-2011|Config21._Specimen_46|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1442,
+  "fields": {
+    "observation": "Davies-2011|Config19._Specimen_47|a|01",
+    "fragility_model": "Davies-2011|0_accel"
   }
 },
 {
@@ -116759,6 +117149,237 @@
   }
 },
 {
+  "model": "ned_app.specimen",
+  "pk": 904,
+  "fields": {
+    "specimen_id": "Davies-2011|Config17._Specimen_37",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config17._Specimen_37",
+    "name": "Config17. Specimen 37",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Unloaded wall with return walls\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. No attached mass",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 905,
+  "fields": {
+    "specimen_id": "Davies-2011|Config18._Specimen_38",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config18._Specimen_38",
+    "name": "Config18. Specimen 38",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Unloaded wall without return walls\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. No attached mass",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 906,
+  "fields": {
+    "specimen_id": "Davies-2011|Config19._Specimen_39",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config19._Specimen_39",
+    "name": "Config19. Specimen 39",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 907,
+  "fields": {
+    "specimen_id": "Davies-2011|Config20._Specimen_40",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config20._Specimen_40",
+    "name": "Config20. Specimen 40",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall without return walls and with an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 908,
+  "fields": {
+    "specimen_id": "Davies-2011|Config20._Specimen_41",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config20._Specimen_41",
+    "name": "Config20. Specimen 41",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall without return walls and with an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 909,
+  "fields": {
+    "specimen_id": "Davies-2011|Config21._Specimen_42",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config21._Specimen_42",
+    "name": "Config21. Specimen 42",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and the equivalent weight of a rigid ceiling attached 8 ft above the bottom of the wall\n2. Out-of-plane, dynamic\n3. Studs connected to bottom track, not to top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Ceiling molding angles connected to the gypsum boards with 1-1/4 in. galvanized fence staples at 24 in. on center",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 910,
+  "fields": {
+    "specimen_id": "Davies-2011|Config20._Specimen_43",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config20._Specimen_43",
+    "name": "Config20. Specimen 43",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall without return walls and with an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 911,
+  "fields": {
+    "specimen_id": "Davies-2011|Config21._Specimen_44",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config21._Specimen_44",
+    "name": "Config21. Specimen 44",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and the equivalent weight of a rigid ceiling attached 8 ft above the bottom of the wall\n2. Out-of-plane, dynamic\n3. Studs connected to bottom track, not to top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Ceiling molding angles connected to the gypsum boards with 1-1/4 in. galvanized fence staples at 24 in. on center",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 912,
+  "fields": {
+    "specimen_id": "Davies-2011|Config19._Specimen_45",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config19._Specimen_45",
+    "name": "Config19. Specimen 45",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 913,
+  "fields": {
+    "specimen_id": "Davies-2011|Config21._Specimen_46",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config21._Specimen_46",
+    "name": "Config21. Specimen 46",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and the equivalent weight of a rigid ceiling attached 8 ft above the bottom of the wall\n2. Out-of-plane, dynamic\n3. Studs connected to bottom track, not to top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Ceiling molding angles connected to the gypsum boards with 1-1/4 in. galvanized fence staples at 24 in. on center",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 914,
+  "fields": {
+    "specimen_id": "Davies-2011|Config19._Specimen_47",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config19._Specimen_47",
+    "name": "Config19. Specimen 47",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
   "model": "ned_app.test",
   "pk": 1,
   "fields": {
@@ -133731,6 +134352,214 @@
     "peak_test_amplitude": "PIDR = 4.0%",
     "prior_damage": "",
     "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1062,
+  "fields": {
+    "test_id": "Davies-2011|Config17._Specimen_37|a",
+    "specimen": "Davies-2011|Config17._Specimen_37",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.82 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1063,
+  "fields": {
+    "test_id": "Davies-2011|Config18._Specimen_38|a",
+    "specimen": "Davies-2011|Config18._Specimen_38",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1064,
+  "fields": {
+    "test_id": "Davies-2011|Config19._Specimen_39|a",
+    "specimen": "Davies-2011|Config19._Specimen_39",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1065,
+  "fields": {
+    "test_id": "Davies-2011|Config20._Specimen_40|a",
+    "specimen": "Davies-2011|Config20._Specimen_40",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.80 g peak floor acceleration",
+    "prior_damage": "Damage from earlier tests that the report does not identify: it states that every bookshelf wall that failed was a specimen previously used for other tests.",
+    "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1066,
+  "fields": {
+    "test_id": "Davies-2011|Config20._Specimen_41|a",
+    "specimen": "Davies-2011|Config20._Specimen_41",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1067,
+  "fields": {
+    "test_id": "Davies-2011|Config21._Specimen_42|a",
+    "specimen": "Davies-2011|Config21._Specimen_42",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.80 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1068,
+  "fields": {
+    "test_id": "Davies-2011|Config20._Specimen_43|a",
+    "specimen": "Davies-2011|Config20._Specimen_43",
+    "label": "a",
+    "test_order": 1,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "The report identifies this test as 43."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1069,
+  "fields": {
+    "test_id": "Davies-2011|Config20._Specimen_43|b",
+    "specimen": "Davies-2011|Config20._Specimen_43",
+    "label": "b",
+    "test_order": 2,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.80 g peak floor acceleration",
+    "prior_damage": "Damage from test a: screws pulled out from gypsum-to-stud connections, a horizontal crack along a gypsum board joint and damage along the top end of cornerbeads.",
+    "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+    "notes": "The report identifies this test as 43b. It is a retest of the repaired wall."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1070,
+  "fields": {
+    "test_id": "Davies-2011|Config21._Specimen_44|a",
+    "specimen": "Davies-2011|Config21._Specimen_44",
+    "label": "a",
+    "test_order": 1,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "The report identifies this test as 44."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1071,
+  "fields": {
+    "test_id": "Davies-2011|Config21._Specimen_44|b",
+    "specimen": "Davies-2011|Config21._Specimen_44",
+    "label": "b",
+    "test_order": 2,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "Damage from test a: crushing of gypsum boards around the fence-staple ceiling connectors, damage at the top and bottom ends of cornerbeads and screws pulled out from gypsum-to-stud connections.",
+    "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+    "notes": "The report identifies this test as 44b. It is a retest of the repaired wall."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1072,
+  "fields": {
+    "test_id": "Davies-2011|Config19._Specimen_45|a",
+    "specimen": "Davies-2011|Config19._Specimen_45",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.79 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1073,
+  "fields": {
+    "test_id": "Davies-2011|Config21._Specimen_46|a",
+    "specimen": "Davies-2011|Config21._Specimen_46",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.72 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1074,
+  "fields": {
+    "test_id": "Davies-2011|Config19._Specimen_47|a",
+    "specimen": "Davies-2011|Config19._Specimen_47",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.78 g peak floor acceleration",
+    "prior_damage": "Damage from earlier tests that the report does not identify: it states that every bookshelf wall that failed was a specimen previously used for other tests.",
+    "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
     "notes": ""
   }
 }

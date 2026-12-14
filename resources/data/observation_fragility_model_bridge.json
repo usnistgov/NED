@@ -5714,5 +5714,57 @@
     {
         "fragility_model": "Bhatta_SprinklerFragilityFunctions-2026|6",
         "observation": "Tian_SprinklerPipingUB_NCS-2015|Specimen-2-braced|a|02"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config17._Specimen_37|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config18._Specimen_38|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config19._Specimen_39|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config20._Specimen_40|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config20._Specimen_41|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config21._Specimen_42|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config20._Specimen_43|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config20._Specimen_43|b|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config21._Specimen_44|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config21._Specimen_44|b|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config19._Specimen_45|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config21._Specimen_46|a|01"
+    },
+    {
+        "fragility_model": "Davies-2011|0_accel",
+        "observation": "Davies-2011|Config19._Specimen_47|a|01"
     }
 ]
