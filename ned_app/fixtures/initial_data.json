@@ -81050,6 +81050,782 @@
   }
 },
 {
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1939,
+  "fields": {
+    "observation": "Pali-2018|1|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1940,
+  "fields": {
+    "observation": "Pali-2018|1|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1941,
+  "fields": {
+    "observation": "Pali-2018|1|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1942,
+  "fields": {
+    "observation": "Pali-2018|1|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1943,
+  "fields": {
+    "observation": "Pali-2018|1|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1944,
+  "fields": {
+    "observation": "Pali-2018|1|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1945,
+  "fields": {
+    "observation": "Pali-2018|1|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1946,
+  "fields": {
+    "observation": "Pali-2018|1|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1947,
+  "fields": {
+    "observation": "Pali-2018|1|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1948,
+  "fields": {
+    "observation": "Pali-2018|1|a|10",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1949,
+  "fields": {
+    "observation": "Pali-2018|1|a|11",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1950,
+  "fields": {
+    "observation": "Pali-2018|2|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1951,
+  "fields": {
+    "observation": "Pali-2018|2|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1952,
+  "fields": {
+    "observation": "Pali-2018|2|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1953,
+  "fields": {
+    "observation": "Pali-2018|2|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1954,
+  "fields": {
+    "observation": "Pali-2018|2|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1955,
+  "fields": {
+    "observation": "Pali-2018|2|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1956,
+  "fields": {
+    "observation": "Pali-2018|2|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1957,
+  "fields": {
+    "observation": "Pali-2018|2|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1958,
+  "fields": {
+    "observation": "Pali-2018|2|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1959,
+  "fields": {
+    "observation": "Pali-2018|2|a|10",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1960,
+  "fields": {
+    "observation": "Pali-2018|3|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1961,
+  "fields": {
+    "observation": "Pali-2018|3|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1962,
+  "fields": {
+    "observation": "Pali-2018|3|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1963,
+  "fields": {
+    "observation": "Pali-2018|3|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1964,
+  "fields": {
+    "observation": "Pali-2018|3|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1965,
+  "fields": {
+    "observation": "Pali-2018|3|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1966,
+  "fields": {
+    "observation": "Pali-2018|3|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1967,
+  "fields": {
+    "observation": "Pali-2018|3|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1968,
+  "fields": {
+    "observation": "Pali-2018|3|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1969,
+  "fields": {
+    "observation": "Pali-2018|3|a|10",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1970,
+  "fields": {
+    "observation": "Pali-2018|4|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1971,
+  "fields": {
+    "observation": "Pali-2018|4|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1972,
+  "fields": {
+    "observation": "Pali-2018|4|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1973,
+  "fields": {
+    "observation": "Pali-2018|4|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1974,
+  "fields": {
+    "observation": "Pali-2018|4|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1975,
+  "fields": {
+    "observation": "Pali-2018|4|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1976,
+  "fields": {
+    "observation": "Pali-2018|4|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1977,
+  "fields": {
+    "observation": "Pali-2018|4|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1978,
+  "fields": {
+    "observation": "Pali-2018|4|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1979,
+  "fields": {
+    "observation": "Pali-2018|5|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1980,
+  "fields": {
+    "observation": "Pali-2018|5|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1981,
+  "fields": {
+    "observation": "Pali-2018|5|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1982,
+  "fields": {
+    "observation": "Pali-2018|5|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1983,
+  "fields": {
+    "observation": "Pali-2018|5|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1984,
+  "fields": {
+    "observation": "Pali-2018|5|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1985,
+  "fields": {
+    "observation": "Pali-2018|5|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1986,
+  "fields": {
+    "observation": "Pali-2018|5|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1987,
+  "fields": {
+    "observation": "Pali-2018|5|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1988,
+  "fields": {
+    "observation": "Pali-2018|5|a|10",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1989,
+  "fields": {
+    "observation": "Pali-2018|6|a|01",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1990,
+  "fields": {
+    "observation": "Pali-2018|6|a|02",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1991,
+  "fields": {
+    "observation": "Pali-2018|6|a|03",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1992,
+  "fields": {
+    "observation": "Pali-2018|6|a|04",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1993,
+  "fields": {
+    "observation": "Pali-2018|6|a|05",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1994,
+  "fields": {
+    "observation": "Pali-2018|6|a|06",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1995,
+  "fields": {
+    "observation": "Pali-2018|6|a|07",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1996,
+  "fields": {
+    "observation": "Pali-2018|7|a|01",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1997,
+  "fields": {
+    "observation": "Pali-2018|7|a|02",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1998,
+  "fields": {
+    "observation": "Pali-2018|7|a|03",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1999,
+  "fields": {
+    "observation": "Pali-2018|7|a|04",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2000,
+  "fields": {
+    "observation": "Pali-2018|7|a|05",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2001,
+  "fields": {
+    "observation": "Pali-2018|8|a|01",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2002,
+  "fields": {
+    "observation": "Pali-2018|8|a|02",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2003,
+  "fields": {
+    "observation": "Pali-2018|8|a|03",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2004,
+  "fields": {
+    "observation": "Pali-2018|8|a|04",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2005,
+  "fields": {
+    "observation": "Pali-2018|8|a|05",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2006,
+  "fields": {
+    "observation": "Pali-2018|8|a|06",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2007,
+  "fields": {
+    "observation": "Pali-2018|8|a|07",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2008,
+  "fields": {
+    "observation": "Pali-2018|8|a|08",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2009,
+  "fields": {
+    "observation": "Pali-2018|9|a|01",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2010,
+  "fields": {
+    "observation": "Pali-2018|9|a|02",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2011,
+  "fields": {
+    "observation": "Pali-2018|9|a|03",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2012,
+  "fields": {
+    "observation": "Pali-2018|9|a|04",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2013,
+  "fields": {
+    "observation": "Pali-2018|9|a|05",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2014,
+  "fields": {
+    "observation": "Pali-2018|9|a|06",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2015,
+  "fields": {
+    "observation": "Pali-2018|9|a|07",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2016,
+  "fields": {
+    "observation": "Pali-2018|10|a|01",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2017,
+  "fields": {
+    "observation": "Pali-2018|10|a|02",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2018,
+  "fields": {
+    "observation": "Pali-2018|10|a|03",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2019,
+  "fields": {
+    "observation": "Pali-2018|10|a|04",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2020,
+  "fields": {
+    "observation": "Pali-2018|10|a|05",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2021,
+  "fields": {
+    "observation": "Pali-2018|10|a|06",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2022,
+  "fields": {
+    "observation": "Pali-2018|11|a|01",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2023,
+  "fields": {
+    "observation": "Pali-2018|11|a|02",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2024,
+  "fields": {
+    "observation": "Pali-2018|11|a|03",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2025,
+  "fields": {
+    "observation": "Pali-2018|11|a|04",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2026,
+  "fields": {
+    "observation": "Pali-2018|11|a|05",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2027,
+  "fields": {
+    "observation": "Pali-2018|11|a|06",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2028,
+  "fields": {
+    "observation": "Pali-2018|11|a|07",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2029,
+  "fields": {
+    "observation": "Pali-2018|12|a|01",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2030,
+  "fields": {
+    "observation": "Pali-2018|12|a|02",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2031,
+  "fields": {
+    "observation": "Pali-2018|12|a|03",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2032,
+  "fields": {
+    "observation": "Pali-2018|12|a|04",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2033,
+  "fields": {
+    "observation": "Pali-2018|12|a|05",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2034,
+  "fields": {
+    "observation": "Pali-2018|12|a|06",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2035,
+  "fields": {
+    "observation": "Pali-2018|12|a|07",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
   "model": "ned_app.componentfragilitymodelbridge",
   "pk": 1,
   "fields": {

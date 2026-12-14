@@ -7750,5 +7750,393 @@
     {
         "fragility_model": "Davies-2011|0",
         "observation": "Davies-2011|Config16._Specimen_36|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|08"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|09"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|10"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|1|a|11"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|08"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|09"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|2|a|10"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|08"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|09"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|3|a|10"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|08"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|4|a|09"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|08"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|09"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_fixed",
+        "observation": "Pali-2018|5|a|10"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|6|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|6|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|6|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|6|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|6|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|6|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|6|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|7|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|7|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|7|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|7|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|7|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|8|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|8|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|8|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|8|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|8|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|8|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|8|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type1_sliding",
+        "observation": "Pali-2018|8|a|08"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|9|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|9|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|9|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|9|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|9|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|9|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|9|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|10|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|10|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|10|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|10|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|10|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_fixed",
+        "observation": "Pali-2018|10|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|11|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|11|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|11|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|11|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|11|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|11|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|11|a|07"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|12|a|01"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|12|a|02"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|12|a|03"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|12|a|04"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|12|a|05"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|12|a|06"
+    },
+    {
+        "fragility_model": "Pali-2018|type2_sliding",
+        "observation": "Pali-2018|12|a|07"
     }
 ]
