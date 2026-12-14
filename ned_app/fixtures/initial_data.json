@@ -81826,6 +81826,782 @@
   }
 },
 {
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2036,
+  "fields": {
+    "observation": "Pali-2018|1|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2037,
+  "fields": {
+    "observation": "Pali-2018|1|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2038,
+  "fields": {
+    "observation": "Pali-2018|1|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2039,
+  "fields": {
+    "observation": "Pali-2018|1|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2040,
+  "fields": {
+    "observation": "Pali-2018|1|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2041,
+  "fields": {
+    "observation": "Pali-2018|1|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2042,
+  "fields": {
+    "observation": "Pali-2018|1|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2043,
+  "fields": {
+    "observation": "Pali-2018|1|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2044,
+  "fields": {
+    "observation": "Pali-2018|1|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2045,
+  "fields": {
+    "observation": "Pali-2018|1|a|10",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2046,
+  "fields": {
+    "observation": "Pali-2018|1|a|11",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2047,
+  "fields": {
+    "observation": "Pali-2018|2|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2048,
+  "fields": {
+    "observation": "Pali-2018|2|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2049,
+  "fields": {
+    "observation": "Pali-2018|2|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2050,
+  "fields": {
+    "observation": "Pali-2018|2|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2051,
+  "fields": {
+    "observation": "Pali-2018|2|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2052,
+  "fields": {
+    "observation": "Pali-2018|2|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2053,
+  "fields": {
+    "observation": "Pali-2018|2|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2054,
+  "fields": {
+    "observation": "Pali-2018|2|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2055,
+  "fields": {
+    "observation": "Pali-2018|2|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2056,
+  "fields": {
+    "observation": "Pali-2018|2|a|10",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2057,
+  "fields": {
+    "observation": "Pali-2018|3|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2058,
+  "fields": {
+    "observation": "Pali-2018|3|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2059,
+  "fields": {
+    "observation": "Pali-2018|3|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2060,
+  "fields": {
+    "observation": "Pali-2018|3|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2061,
+  "fields": {
+    "observation": "Pali-2018|3|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2062,
+  "fields": {
+    "observation": "Pali-2018|3|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2063,
+  "fields": {
+    "observation": "Pali-2018|3|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2064,
+  "fields": {
+    "observation": "Pali-2018|3|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2065,
+  "fields": {
+    "observation": "Pali-2018|3|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2066,
+  "fields": {
+    "observation": "Pali-2018|3|a|10",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2067,
+  "fields": {
+    "observation": "Pali-2018|4|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2068,
+  "fields": {
+    "observation": "Pali-2018|4|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2069,
+  "fields": {
+    "observation": "Pali-2018|4|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2070,
+  "fields": {
+    "observation": "Pali-2018|4|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2071,
+  "fields": {
+    "observation": "Pali-2018|4|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2072,
+  "fields": {
+    "observation": "Pali-2018|4|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2073,
+  "fields": {
+    "observation": "Pali-2018|4|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2074,
+  "fields": {
+    "observation": "Pali-2018|4|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2075,
+  "fields": {
+    "observation": "Pali-2018|4|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2076,
+  "fields": {
+    "observation": "Pali-2018|5|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2077,
+  "fields": {
+    "observation": "Pali-2018|5|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2078,
+  "fields": {
+    "observation": "Pali-2018|5|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2079,
+  "fields": {
+    "observation": "Pali-2018|5|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2080,
+  "fields": {
+    "observation": "Pali-2018|5|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2081,
+  "fields": {
+    "observation": "Pali-2018|5|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2082,
+  "fields": {
+    "observation": "Pali-2018|5|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2083,
+  "fields": {
+    "observation": "Pali-2018|5|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2084,
+  "fields": {
+    "observation": "Pali-2018|5|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2085,
+  "fields": {
+    "observation": "Pali-2018|5|a|10",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2086,
+  "fields": {
+    "observation": "Pali-2018|6|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2087,
+  "fields": {
+    "observation": "Pali-2018|6|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2088,
+  "fields": {
+    "observation": "Pali-2018|6|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2089,
+  "fields": {
+    "observation": "Pali-2018|6|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2090,
+  "fields": {
+    "observation": "Pali-2018|6|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2091,
+  "fields": {
+    "observation": "Pali-2018|6|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2092,
+  "fields": {
+    "observation": "Pali-2018|6|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2093,
+  "fields": {
+    "observation": "Pali-2018|7|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2094,
+  "fields": {
+    "observation": "Pali-2018|7|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2095,
+  "fields": {
+    "observation": "Pali-2018|7|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2096,
+  "fields": {
+    "observation": "Pali-2018|7|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2097,
+  "fields": {
+    "observation": "Pali-2018|7|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2098,
+  "fields": {
+    "observation": "Pali-2018|8|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2099,
+  "fields": {
+    "observation": "Pali-2018|8|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2100,
+  "fields": {
+    "observation": "Pali-2018|8|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2101,
+  "fields": {
+    "observation": "Pali-2018|8|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2102,
+  "fields": {
+    "observation": "Pali-2018|8|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2103,
+  "fields": {
+    "observation": "Pali-2018|8|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2104,
+  "fields": {
+    "observation": "Pali-2018|8|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2105,
+  "fields": {
+    "observation": "Pali-2018|8|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2106,
+  "fields": {
+    "observation": "Pali-2018|9|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2107,
+  "fields": {
+    "observation": "Pali-2018|9|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2108,
+  "fields": {
+    "observation": "Pali-2018|9|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2109,
+  "fields": {
+    "observation": "Pali-2018|9|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2110,
+  "fields": {
+    "observation": "Pali-2018|9|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2111,
+  "fields": {
+    "observation": "Pali-2018|9|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2112,
+  "fields": {
+    "observation": "Pali-2018|9|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2113,
+  "fields": {
+    "observation": "Pali-2018|10|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2114,
+  "fields": {
+    "observation": "Pali-2018|10|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2115,
+  "fields": {
+    "observation": "Pali-2018|10|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2116,
+  "fields": {
+    "observation": "Pali-2018|10|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2117,
+  "fields": {
+    "observation": "Pali-2018|10|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2118,
+  "fields": {
+    "observation": "Pali-2018|10|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2119,
+  "fields": {
+    "observation": "Pali-2018|11|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2120,
+  "fields": {
+    "observation": "Pali-2018|11|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2121,
+  "fields": {
+    "observation": "Pali-2018|11|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2122,
+  "fields": {
+    "observation": "Pali-2018|11|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2123,
+  "fields": {
+    "observation": "Pali-2018|11|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2124,
+  "fields": {
+    "observation": "Pali-2018|11|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2125,
+  "fields": {
+    "observation": "Pali-2018|11|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2126,
+  "fields": {
+    "observation": "Pali-2018|12|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2127,
+  "fields": {
+    "observation": "Pali-2018|12|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2128,
+  "fields": {
+    "observation": "Pali-2018|12|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2129,
+  "fields": {
+    "observation": "Pali-2018|12|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2130,
+  "fields": {
+    "observation": "Pali-2018|12|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2131,
+  "fields": {
+    "observation": "Pali-2018|12|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2132,
+  "fields": {
+    "observation": "Pali-2018|12|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
   "model": "ned_app.componentfragilitymodelbridge",
   "pk": 1,
   "fields": {

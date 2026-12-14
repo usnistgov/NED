@@ -10,7 +10,8 @@ model. ``GROUPS`` gives each model's specimens:
     * type 1 sliding connections: #6-#8 (#6 slides at the top and is fixed
       at the sides, and the paper groups it as sliding);
     * type 2 fixed connections: #9-#10;
-    * type 2 sliding connections: #11-#12.
+    * type 2 sliding connections: #11-#12;
+    * all specimens, the paper's pooled group 5: #1-#12.
 
 Every damage phenomenon the paper records belongs to one of its three DSs,
 and every model publishes all three, so each observation of a member
@@ -51,6 +52,7 @@ GROUPS = {
     'type1_sliding': range(6, 9),
     'type2_fixed': range(9, 11),
     'type2_sliding': range(11, 13),
+    'all_specimens': range(1, 13),
 }
 
 
