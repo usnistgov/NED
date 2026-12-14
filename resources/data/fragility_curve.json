@@ -10231,7 +10231,7 @@
     },
     {
         "basis": "Experiment",
-        "beta": 0.45,
+        "beta": 0.44,
         "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
         "ds_rank": 1,
         "fragility_model": "Davies-2011|1b",
@@ -10241,7 +10241,7 @@
     },
     {
         "basis": "Experiment",
-        "beta": 0.42,
+        "beta": 0.41,
         "ds_description": "Crushing of wall corners, out-of-plane bending and cracking of gypsum wallboards at wall intersections, bending of boundary studs, buckling of diagonal braces (partial height walls)",
         "ds_rank": 2,
         "fragility_model": "Davies-2011|1b",
@@ -10255,13 +10255,13 @@
         "ds_description": "Tears in steel tracks through slab fasteners, track flanges bent at wall intersections, hinges forming in studs, partition wall collapse",
         "ds_rank": 3,
         "fragility_model": "Davies-2011|1b",
-        "median": 0.012,
+        "median": 0.0118,
         "num_observations": null,
         "probability": 1.0
     },
     {
         "basis": "Experiment",
-        "beta": 0.44,
+        "beta": 0.43,
         "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
         "ds_rank": 1,
         "fragility_model": "Davies-2011|1c",
@@ -10295,13 +10295,13 @@
         "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
         "ds_rank": 1,
         "fragility_model": "Davies-2011|2a",
-        "median": 0.0037,
+        "median": 0.0036,
         "num_observations": null,
         "probability": 1.0
     },
     {
         "basis": "Experiment",
-        "beta": 0.35,
+        "beta": 0.34,
         "ds_description": "Crushing of wall corners, out-of-plane bending and cracking of gypsum wallboards at wall intersections, bending of boundary studs, buckling of diagonal braces (partial height walls)",
         "ds_rank": 2,
         "fragility_model": "Davies-2011|2a",
