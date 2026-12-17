@@ -106,5 +106,11 @@
         "location": "Republic of Korea",
         "name": "Seismic Research and Test Center (SESTEC)",
         "notes": ""
+    },
+    {
+        "label": "USC",
+        "location": "Los Angeles, CA",
+        "name": "University of Southern California",
+        "notes": ""
     }
 ]

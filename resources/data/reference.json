@@ -2352,5 +2352,35 @@
             "type": "paper-conference"
         },
         "study_type": "Experiment"
+    },
+    {
+        "comp_type": "Tile roofs",
+        "csl_data": {
+            "DOI": "https://doi.org/10.1061/(ASCE)0733-9445(1998)124:5(482)",
+            "author": [
+                {
+                    "family": "Xiao",
+                    "given": "Yan"
+                },
+                {
+                    "family": "Yun",
+                    "given": "Henry W."
+                }
+            ],
+            "container-title": "Journal of Structural Engineering",
+            "issue": "5",
+            "issued": {
+                "date-parts": [
+                    [
+                        1998
+                    ]
+                ]
+            },
+            "page": "482-489",
+            "title": "Dynamic Testing of Full-Scale Concrete and Clay Tile Roof Models",
+            "type": "article-journal",
+            "volume": "124"
+        },
+        "study_type": "Experiment"
     }
 ]

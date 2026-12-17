@@ -2904,6 +2904,45 @@
   }
 },
 {
+  "model": "ned_app.reference",
+  "pk": 66,
+  "fields": {
+    "reference_id": "Xiao-1998",
+    "reference_label": "",
+    "title": "Dynamic Testing of Full-Scale Concrete and Clay Tile Roof Models",
+    "author": "Xiao and Yun",
+    "year": 1998,
+    "study_type": "Experiment",
+    "comp_type": "Tile roofs",
+    "csl_data": {
+      "DOI": "https://doi.org/10.1061/(ASCE)0733-9445(1998)124:5(482)",
+      "author": [
+        {
+          "family": "Xiao",
+          "given": "Yan"
+        },
+        {
+          "family": "Yun",
+          "given": "Henry W."
+        }
+      ],
+      "container-title": "Journal of Structural Engineering",
+      "issue": "5",
+      "issued": {
+        "date-parts": [
+          [
+            1998
+          ]
+        ]
+      },
+      "page": "482-489",
+      "title": "Dynamic Testing of Full-Scale Concrete and Clay Tile Roof Models",
+      "type": "article-journal",
+      "volume": "124"
+    }
+  }
+},
+{
   "model": "ned_app.observation",
   "pk": 1,
   "fields": {
@@ -56078,6 +56117,534 @@
   }
 },
 {
+  "model": "ned_app.observation",
+  "pk": 2418,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-flat-42pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.600000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.6g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.4 < a_u <= 1.6 g.",
+    "test": "Xiao-1998|concrete-flat-42pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2419,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-flat-42pct-parallel|a|01",
+    "ds_description": "Unfastened tiles slipped along the rows; the edge tiles restrained them",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.600000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.6g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.4 < a_u <= 1.6 g.\nNo damage below 1.6g.",
+    "test": "Xiao-1998|concrete-flat-42pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2420,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-flat-100pct-perpendicular|a|01",
+    "ds_description": "One unfastened tile near the end of the second row from the top slipped and fell",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.2 < a_u <= 1.4 g.\nNo damage below 1.4g.",
+    "test": "Xiao-1998|concrete-flat-100pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2421,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-flat-100pct-parallel|a|01",
+    "ds_description": "No tiles dislocated or fell; several tiles rotated slightly",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "Inconsequential",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.2 < a_u <= 1.4 g.\nTable 1 reports no damage; the text (p. 486) reports the slight rotation.",
+    "test": "Xiao-1998|concrete-flat-100pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2422,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-flat-200pct-perpendicular|a|01",
+    "ds_description": "Tiles fractured",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.600000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.6g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.4 < a_u <= 1.6 g.\nNo damage at 1.4g; 1.6g was an extra shaking (Fig. 5b).",
+    "test": "Xiao-1998|concrete-flat-200pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2423,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-flat-200pct-parallel|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.4 < a_u <= 1.6 g.\nFig. 4 records this test: roof peaks of about 1.8-2.0g and -2.2g against the 1.4g table input.",
+    "test": "Xiao-1998|concrete-flat-200pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2424,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-mission-42pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.600000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.6g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.2 < a_u <= 1.4 g.",
+    "test": "Xiao-1998|concrete-mission-42pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2425,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-mission-42pct-parallel|a|01",
+    "ds_description": "Most of the unfastened field tiles slipped",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.2 < a_u <= 1.4 g.\nNo damage up to 1.2g (Fig. 6a).",
+    "test": "Xiao-1998|concrete-mission-42pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2426,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-mission-100pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.4 g.\nTest terminated at 1.4g.",
+    "test": "Xiao-1998|concrete-mission-100pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2427,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-mission-100pct-parallel|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.4 g.\nTest terminated at 1.4g.",
+    "test": "Xiao-1998|concrete-mission-100pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2428,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-mission-200pct-perpendicular|a|01",
+    "ds_description": "One tile at the top row fractured and fell",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.2 < a_u <= 1.4 g.\nNo damage up to 1.2g (Fig. 6b).",
+    "test": "Xiao-1998|concrete-mission-200pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2429,
+  "fields": {
+    "observation_id": "Xiao-1998|concrete-mission-200pct-parallel|a|01",
+    "ds_description": "Edge tiles fell",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.2 < a_u <= 1.4 g.\nNo damage up to 1.2g.",
+    "test": "Xiao-1998|concrete-mission-200pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2430,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-s-tile-42pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.200000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.2g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.2 g.\nTesting stopped before any damage (p. 487).",
+    "test": "Xiao-1998|clay-s-tile-42pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2431,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-s-tile-42pct-parallel|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.2 g.\nTesting stopped before any damage (p. 487).",
+    "test": "Xiao-1998|clay-s-tile-42pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2432,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-s-tile-100pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.4 g.\nTesting stopped before any damage (p. 487).",
+    "test": "Xiao-1998|clay-s-tile-100pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2433,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-s-tile-100pct-parallel|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.4 g.\nTesting stopped before any damage (p. 487).",
+    "test": "Xiao-1998|clay-s-tile-100pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2434,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-s-tile-200pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.600000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.6g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.4 g.\nTesting stopped before any damage (p. 487; Fig. 7).",
+    "test": "Xiao-1998|clay-s-tile-200pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2435,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-s-tile-200pct-parallel|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.4 g.\nTesting stopped before any damage (p. 487).",
+    "test": "Xiao-1998|clay-s-tile-200pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2436,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-mission-42pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.200000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.2g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.2 g.\nNot taken past 1.2g, for concern about exceeding the shaking tables' capacity (p. 487).",
+    "test": "Xiao-1998|clay-mission-42pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2437,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-mission-42pct-parallel|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.2 g.\nTest terminated at 1.4g.",
+    "test": "Xiao-1998|clay-mission-42pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2438,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-mission-100pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.4 g.\nTest terminated at 1.4g.",
+    "test": "Xiao-1998|clay-mission-100pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2439,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-mission-100pct-parallel|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): a_u > 1.4 g.\nTest terminated at 1.4g.",
+    "test": "Xiao-1998|clay-mission-100pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2440,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-mission-200pct-perpendicular|a|01",
+    "ds_description": "No damage",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.400000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "No damage",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.4g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.4 < a_u <= 1.6 g.\nTest terminated at 1.4g.",
+    "test": "Xiao-1998|clay-mission-200pct-perpendicular|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2441,
+  "fields": {
+    "observation_id": "Xiao-1998|clay-mission-200pct-parallel|a|01",
+    "ds_description": "One bird-stop block fractured and fell; the roof kept its integrity",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Table Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "1.600000",
+    "alt_edp_metric": "",
+    "alt_edp_unit": "",
+    "alt_edp_value": null,
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "EDP: the target peak table acceleration of the highest shaking step reached, 1.6g (Table 1, col. 4, which the paper labels the maximum roof acceleration tested; Eq. 2).\nTable to roof: the roof supporting system was built as rigid as possible so that the shaking table's input acceleration would reach the tiles without significant change (p. 483). The recorded accelerations (p. 485, Fig. 4) show the table reaching the target while the roof panel peaks exceeded both the target and the measured table acceleration, mainly from amplification by the supporting frame; the authors conclude that the tiles saw peak accelerations equal to or higher than the input, and assess performance conservatively on the target input values only.\nUltimate acceleration for this tile and slope, the lower of the two directions (Table 1, col. 6): 1.4 < a_u <= 1.6 g.\nTable 1, Fig. 8 and Fig. 9d place this on the two-piece mission roof; the text on p. 488 says one-piece S-tile.",
+    "test": "Xiao-1998|clay-mission-200pct-parallel|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
   "model": "ned_app.fragilitymodel",
   "pk": 1,
   "fields": {
@@ -103024,6 +103591,16 @@
   }
 },
 {
+  "model": "ned_app.facility",
+  "pk": 19,
+  "fields": {
+    "label": "USC",
+    "name": "University of Southern California",
+    "location": "Los Angeles, CA",
+    "notes": ""
+  }
+},
+{
   "model": "ned_app.program",
   "pk": 1,
   "fields": {
@@ -103703,6 +104280,17 @@
     "name": "",
     "notes": "",
     "reference": "Zhang_StairSlidingJoint-2024"
+  }
+},
+{
+  "model": "ned_app.program",
+  "pk": 63,
+  "fields": {
+    "label": "",
+    "program_id": "Xiao-1998",
+    "name": "",
+    "notes": "",
+    "reference": "Xiao-1998"
   }
 },
 {
@@ -122900,6 +123488,510 @@
   }
 },
 {
+  "model": "ned_app.specimen",
+  "pk": 915,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-flat-42pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-flat-42pct-perpendicular",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Flat",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete flat tile, 432 x 314 mm, 32 mm deep (Fig. 1a)\n2. Roof slope 42% (5/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Unfastened field tiles held by the battens",
+    "notes": "Specimen 1 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 916,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-flat-42pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-flat-42pct-parallel",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Flat",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete flat tile, 432 x 314 mm, 32 mm deep (Fig. 1a)\n2. Roof slope 42% (5/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Unfastened field tiles held by the battens",
+    "notes": "Specimen 2 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 917,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-flat-100pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-flat-100pct-perpendicular",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Flat",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete flat tile, 432 x 314 mm, 32 mm deep (Fig. 1a)\n2. Roof slope 100% (12/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Tiles fastened at alternate rows",
+    "notes": "Specimen 3 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 918,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-flat-100pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-flat-100pct-parallel",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Flat",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete flat tile, 432 x 314 mm, 32 mm deep (Fig. 1a)\n2. Roof slope 100% (12/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Tiles fastened at alternate rows",
+    "notes": "Specimen 4 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 919,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-flat-200pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-flat-200pct-perpendicular",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Flat",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete flat tile, 432 x 314 mm, 32 mm deep (Fig. 1a)\n2. Roof slope 200% (24/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. All tiles fastened",
+    "notes": "Specimen 5 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 920,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-flat-200pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-flat-200pct-parallel",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Flat",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete flat tile, 432 x 314 mm, 32 mm deep (Fig. 1a)\n2. Roof slope 200% (24/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. All tiles fastened",
+    "notes": "Specimen 6 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 921,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-mission-42pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-mission-42pct-perpendicular",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete mission tile, 432 x 314 mm, 76 mm deep (Fig. 1b)\n2. Roof slope 42% (5/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Only the perimeter tiles nailed",
+    "notes": "Specimen 7 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 922,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-mission-42pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-mission-42pct-parallel",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete mission tile, 432 x 314 mm, 76 mm deep (Fig. 1b)\n2. Roof slope 42% (5/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Only the perimeter tiles nailed",
+    "notes": "Specimen 8 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 923,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-mission-100pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-mission-100pct-perpendicular",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete mission tile, 432 x 314 mm, 76 mm deep (Fig. 1b)\n2. Roof slope 100% (12/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)",
+    "notes": "Specimen 9 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 924,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-mission-100pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-mission-100pct-parallel",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete mission tile, 432 x 314 mm, 76 mm deep (Fig. 1b)\n2. Roof slope 100% (12/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)",
+    "notes": "Specimen 10 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 925,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-mission-200pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-mission-200pct-perpendicular",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete mission tile, 432 x 314 mm, 76 mm deep (Fig. 1b)\n2. Roof slope 200% (24/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. All tiles fastened",
+    "notes": "Specimen 11 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 926,
+  "fields": {
+    "specimen_id": "Xiao-1998|concrete-mission-200pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "concrete-mission-200pct-parallel",
+    "name": "",
+    "contributor": "Morgan McBain",
+    "component": "B.30.1.1.A",
+    "comp_detail": "Secured",
+    "material": "Concrete tile - Mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Concrete mission tile, 432 x 314 mm, 76 mm deep (Fig. 1b)\n2. Roof slope 200% (24/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles on 19 x 38 mm horizontal wood battens with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. All tiles fastened",
+    "notes": "Specimen 12 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 927,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-s-tile-42pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-s-tile-42pct-perpendicular",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - One-piece S",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay one-piece S-tile, 483 x 356 mm, 89 mm deep (Fig. 1c)\n2. Roof slope 42% (5/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Two nails per tile; no bird-stops or steel wire nose clips",
+    "notes": "Specimen 13 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 928,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-s-tile-42pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-s-tile-42pct-parallel",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - One-piece S",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay one-piece S-tile, 483 x 356 mm, 89 mm deep (Fig. 1c)\n2. Roof slope 42% (5/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Two nails per tile; no bird-stops or steel wire nose clips",
+    "notes": "Specimen 14 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 929,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-s-tile-100pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-s-tile-100pct-perpendicular",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - One-piece S",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay one-piece S-tile, 483 x 356 mm, 89 mm deep (Fig. 1c)\n2. Roof slope 100% (12/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Two nails per tile, bird-stop blocks at the first row and steel wire nose clips on each tile",
+    "notes": "Specimen 15 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 930,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-s-tile-100pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-s-tile-100pct-parallel",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - One-piece S",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay one-piece S-tile, 483 x 356 mm, 89 mm deep (Fig. 1c)\n2. Roof slope 100% (12/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Two nails per tile, bird-stop blocks at the first row and steel wire nose clips on each tile",
+    "notes": "Specimen 16 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 931,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-s-tile-200pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-s-tile-200pct-perpendicular",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - One-piece S",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay one-piece S-tile, 483 x 356 mm, 89 mm deep (Fig. 1c)\n2. Roof slope 200% (24/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Two nails per tile, bird-stop blocks at the first row and steel wire nose clips on each tile",
+    "notes": "Specimen 17 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 932,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-s-tile-200pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-s-tile-200pct-parallel",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - One-piece S",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay one-piece S-tile, 483 x 356 mm, 89 mm deep (Fig. 1c)\n2. Roof slope 200% (24/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Two nails per tile, bird-stop blocks at the first row and steel wire nose clips on each tile",
+    "notes": "Specimen 18 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 933,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-mission-42pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-mission-42pct-perpendicular",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - Two-piece mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay two-piece mission tile, tapered pieces 457 mm long and 178 to 216 mm wide (Fig. 1d)\n2. Roof slope 42% (5/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Bird-stops; one nail per tile, no steel wire nose clips",
+    "notes": "Specimen 19 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 934,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-mission-42pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-mission-42pct-parallel",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - Two-piece mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay two-piece mission tile, tapered pieces 457 mm long and 178 to 216 mm wide (Fig. 1d)\n2. Roof slope 42% (5/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Bird-stops; one nail per tile, no steel wire nose clips",
+    "notes": "Specimen 20 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 935,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-mission-100pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-mission-100pct-perpendicular",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - Two-piece mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay two-piece mission tile, tapered pieces 457 mm long and 178 to 216 mm wide (Fig. 1d)\n2. Roof slope 100% (12/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Bird-stops",
+    "notes": "Specimen 21 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 936,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-mission-100pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-mission-100pct-parallel",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - Two-piece mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay two-piece mission tile, tapered pieces 457 mm long and 178 to 216 mm wide (Fig. 1d)\n2. Roof slope 100% (12/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Bird-stops",
+    "notes": "Specimen 22 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 937,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-mission-200pct-perpendicular",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-mission-200pct-perpendicular",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - Two-piece mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay two-piece mission tile, tapered pieces 457 mm long and 178 to 216 mm wide (Fig. 1d)\n2. Roof slope 200% (24/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Bird-stops; steel wire nose clips on the tiles",
+    "notes": "Specimen 23 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 938,
+  "fields": {
+    "specimen_id": "Xiao-1998|clay-mission-200pct-parallel",
+    "program": "Xiao-1998",
+    "facility": "USC",
+    "reference": null,
+    "label": "clay-mission-200pct-parallel",
+    "name": "",
+    "contributor": "NIST",
+    "component": "B.30.1.1.B",
+    "comp_detail": "Secured",
+    "material": "Clay tile - Two-piece mission",
+    "size_class": "",
+    "governing_design_standard": "Uniform Building Code (1994)",
+    "design_objective": "Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)",
+    "comp_description": "1. Clay two-piece mission tile, tapered pieces 457 mm long and 178 to 216 mm wide (Fig. 1d)\n2. Roof slope 200% (24/12 pitch)\n3. 1.524 x 2.438 m (5 x 8 ft) deck of 12 mm (15/32 in.) plywood on 51 x 102 mm (2 x 4 in.) rafters at 610 mm, with waterproof underlayment\n4. Tiles laid directly on the underlayment and fastened to the deck, with a minimum 76 mm head-lap, installed by professional tile installers to UBC (1994)\n5. Bird-stops; steel wire nose clips on the tiles",
+    "notes": "Specimen 24 in FEMA P-58 BD-3.9.9 Table 3."
+  }
+},
+{
   "model": "ned_app.test",
   "pk": 1,
   "fields": {
@@ -140081,6 +141173,390 @@
     "prior_damage": "Damage from earlier tests that the report does not identify: it states that every bookshelf wall that failed was a specimen previously used for other tests.",
     "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
     "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1075,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-flat-42pct-perpendicular|a",
+    "specimen": "Xiao-1998|concrete-flat-42pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.6g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1076,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-flat-42pct-parallel|a",
+    "specimen": "Xiao-1998|concrete-flat-42pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.6g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1077,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-flat-100pct-perpendicular|a",
+    "specimen": "Xiao-1998|concrete-flat-100pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1078,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-flat-100pct-parallel|a",
+    "specimen": "Xiao-1998|concrete-flat-100pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1079,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-flat-200pct-perpendicular|a",
+    "specimen": "Xiao-1998|concrete-flat-200pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.6g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1080,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-flat-200pct-parallel|a",
+    "specimen": "Xiao-1998|concrete-flat-200pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1081,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-mission-42pct-perpendicular|a",
+    "specimen": "Xiao-1998|concrete-mission-42pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.6g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1082,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-mission-42pct-parallel|a",
+    "specimen": "Xiao-1998|concrete-mission-42pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1083,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-mission-100pct-perpendicular|a",
+    "specimen": "Xiao-1998|concrete-mission-100pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1084,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-mission-100pct-parallel|a",
+    "specimen": "Xiao-1998|concrete-mission-100pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1085,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-mission-200pct-perpendicular|a",
+    "specimen": "Xiao-1998|concrete-mission-200pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1086,
+  "fields": {
+    "test_id": "Xiao-1998|concrete-mission-200pct-parallel|a",
+    "specimen": "Xiao-1998|concrete-mission-200pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1087,
+  "fields": {
+    "test_id": "Xiao-1998|clay-s-tile-42pct-perpendicular|a",
+    "specimen": "Xiao-1998|clay-s-tile-42pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.2g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1088,
+  "fields": {
+    "test_id": "Xiao-1998|clay-s-tile-42pct-parallel|a",
+    "specimen": "Xiao-1998|clay-s-tile-42pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1089,
+  "fields": {
+    "test_id": "Xiao-1998|clay-s-tile-100pct-perpendicular|a",
+    "specimen": "Xiao-1998|clay-s-tile-100pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1090,
+  "fields": {
+    "test_id": "Xiao-1998|clay-s-tile-100pct-parallel|a",
+    "specimen": "Xiao-1998|clay-s-tile-100pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1091,
+  "fields": {
+    "test_id": "Xiao-1998|clay-s-tile-200pct-perpendicular|a",
+    "specimen": "Xiao-1998|clay-s-tile-200pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.6g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1092,
+  "fields": {
+    "test_id": "Xiao-1998|clay-s-tile-200pct-parallel|a",
+    "specimen": "Xiao-1998|clay-s-tile-200pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1093,
+  "fields": {
+    "test_id": "Xiao-1998|clay-mission-42pct-perpendicular|a",
+    "specimen": "Xiao-1998|clay-mission-42pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.2g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1094,
+  "fields": {
+    "test_id": "Xiao-1998|clay-mission-42pct-parallel|a",
+    "specimen": "Xiao-1998|clay-mission-42pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1095,
+  "fields": {
+    "test_id": "Xiao-1998|clay-mission-100pct-perpendicular|a",
+    "specimen": "Xiao-1998|clay-mission-100pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1096,
+  "fields": {
+    "test_id": "Xiao-1998|clay-mission-100pct-parallel|a",
+    "specimen": "Xiao-1998|clay-mission-100pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1097,
+  "fields": {
+    "test_id": "Xiao-1998|clay-mission-200pct-perpendicular|a",
+    "specimen": "Xiao-1998|clay-mission-200pct-perpendicular",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking perpendicular to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.4g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on two 152 x 203 mm (6 x 8 in.) timber cross beams spanning the two tables, stiffened with two 76 x 76 mm steel angles (Fig. 2a)."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1098,
+  "fields": {
+    "test_id": "Xiao-1998|clay-mission-200pct-parallel|a",
+    "specimen": "Xiao-1998|clay-mission-200pct-parallel",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "Horizontal sinusoidal shaking parallel to the ridge on the USC dual shaking tables, run synchronously. Steps of increasing peak displacement (7.6 mm, about 0.19g, per step), each of 3 ramp-up, 14 constant-amplitude and 3 decay cycles, with a stop after each step to inspect the tiles. 2.5 Hz up to the 1.2g step (46 mm peak displacement); if the roof survived, 3.0 Hz for the 1.4g and 1.6g steps (Fig. 3).",
+    "peak_test_amplitude": "1.6g target peak table acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "Rafters on 102 x 102 mm (4 x 4 in.) girders supported on the timber cross beams, stiffened with two 76 x 76 mm steel angles (Fig. 2b)."
   }
 }
 ]
