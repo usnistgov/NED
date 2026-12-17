@@ -8526,5 +8526,101 @@
     {
         "fragility_model": "Pali-2018|all_specimens",
         "observation": "Pali-2018|12|a|07"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-flat-42pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-flat-42pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-flat-100pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-flat-100pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-flat-200pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-flat-200pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-mission-42pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-mission-42pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-mission-100pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-mission-100pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-mission-200pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.011",
+        "observation": "Xiao-1998|concrete-mission-200pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-s-tile-42pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-s-tile-42pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-s-tile-100pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-s-tile-100pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-s-tile-200pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-s-tile-200pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-mission-42pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-mission-42pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-mission-100pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-mission-100pct-parallel|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-mission-200pct-perpendicular|a|01"
+    },
+    {
+        "fragility_model": "FEMA_P58-2018|B3011.012",
+        "observation": "Xiao-1998|clay-mission-200pct-parallel|a|01"
     }
 ]
