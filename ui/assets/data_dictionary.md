@@ -112,9 +112,9 @@ The laboratories and test facilities where specimens were tested. One row per fa
 
 | Field | Type | Required | Description |
 |---|---|---|---|
-| `label` | Label (max 100), unique | Required | The facility's identity: a short-hand name such as `UCSD_LHPOST`, unique across the database regardless of case. A facility has no parent, so its label is its id, and `Specimen.facility` points at it. Migrated facilities are labelled from their old location text (`UCSD, California` → `UCSD_California`), or `unknown_<reference_id>` when the location was not recorded, until they are curated. |
-| `name` | String (max 255) | Optional | The facility's full official title (e.g. "Englekirk High Performance Large Outdoor Shake Table"). Display only; blank on migrated facilities until they are curated. |
-| `location` | String (max 255) | Optional | Where the facility is (e.g. lab, institution, and/or country). Migrated facilities keep the old free-text location verbatim. Shown in the browser UI's Location column. |
+| `label` | Label (max 100), unique | Required | The facility's identity: a short-hand name such as `UCSD_LHPOST`, unique across the database regardless of case. A facility has no parent, so its label is its id, and `Specimen.facility` points at it. Where the reference does not name the laboratory, the label is the country (e.g. `Japan`), and the specimens of every such reference share it. |
+| `name` | String (max 255) | Optional | The facility's full official title (e.g. "Englekirk High Performance Large Outdoor Shake Table"). Display only; blank where the reference does not name the laboratory. |
+| `location` | String (max 255) | Optional | Where the facility is: its city and state or country (e.g. `Buffalo, NY`, `Naples, Italy`), or the country alone where the reference gives no more. Shown in the browser UI's Location column. |
 | `notes` | Text | Optional | Free-text notes about the facility. |
 
 ## Program
