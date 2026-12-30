@@ -121,17 +121,32 @@ class ImportModelCommandTests(TransactionTestCase):
             Reference.objects.filter(reference_id='FEMA_P58-2020').exists()
         )
 
-    def test_observation_import_is_rejected(self):
-        # Observations are imported with import_observation instead.
-        with self.assertRaises(CommandError) as cm:
+    def test_a_model_with_its_own_importer_is_rejected_naming_it(self):
+        for model, template, command in (
+            ('Observation', 'observation_template.csv', 'import_observation'),
+            ('Specimen', 'observation_template.csv', 'import_observation'),
+            ('FragilityModel', 'fragility_import_template.csv', 'import_fragility'),
+        ):
+            with (
+                self.subTest(model=model),
+                self.assertRaisesMessage(CommandError, f'manage.py {command}'),
+            ):
+                call_command(
+                    'import_model',
+                    model=model,
+                    input_file=_template(template),
+                    stdout=StringIO(),
+                )
+        self.assertEqual(os.listdir(self.temp_dir), [])
+
+    def test_a_model_without_an_importer_is_rejected(self):
+        with self.assertRaisesMessage(CommandError, 'does not support CSV import'):
             call_command(
                 'import_model',
-                model='Observation',
-                input_file=_template('observation_template.csv'),
+                model='Component',
+                input_file=_template('reference_template.csv'),
                 stdout=StringIO(),
             )
-        self.assertIn('does not support CSV import', str(cm.exception))
-        self.assertFalse(os.path.exists(self._json_path('observation.json')))
 
     def test_bridge_template_converts_to_expected_record(self):
         # The bridge uses the generic conversion path; verify the appended

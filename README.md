@@ -363,7 +363,7 @@ A CSV can add tests to an existing specimen, or observations to an existing test
 1. **References first,** with `import_model --model Reference` (see [Using the `import_model` Command](#using-the-import_model-command)). If your specimens use a component type NED doesn't have yet, add it to `component.json` by hand; there is no component importer.
 2. **Observations,** with `import_observation`: run it with `--dry_run`, fix what it reports, then run it without.
 3. **Fragility models,** if you have any, with `import_fragility`.
-4. **Observation–fragility links,** with `import_model --model ObservationFragilityModelBridge`. They need each observation's `observation_id`, which you can build from your CSV: the `program_id`, then the specimen, test and observation labels, joined with `|` (e.g. `Smith-2020|W1|1|obs01`).
+4. **Observation–fragility links,** with `import_model --model ObservationFragilityModelBridge`. They need each observation's `observation_id`. `import_observation` lists the new ones, and you can also build them from your CSV: the `program_id`, then the specimen, test and observation labels, joined with `|` (e.g. `Smith-2020|W1|1|obs01`).
 5. **Validate and regenerate the fixture.** After a real import into `resources/data/`, the command prints the steps: build a fresh database, regenerate the fixture, run the tests, and commit the data and the fixture together (see [Validate Locally](#3-validate-locally-recommended)). If you like, also rerun `python scripts/list_field_values.py` to refresh the list of existing specimen values, and commit it with them.
 
 #### Trying the example

@@ -31,6 +31,18 @@ _MODEL_CONFIG = {
     },
 }
 
+# Models that another command imports.
+_OTHER_IMPORTERS = {
+    **dict.fromkeys(
+        ('Facility', 'Program', 'Specimen', 'Test', 'Observation'),
+        'import_observation',
+    ),
+    **dict.fromkeys(
+        ('FragilityModel', 'FragilityCurve', 'ComponentFragilityModelBridge'),
+        'import_fragility',
+    ),
+}
+
 _CSL_COLUMNS = {
     'csl_type',
     'csl_title',
@@ -221,6 +233,11 @@ class Command(BaseCommand):
                 'Use --list-models to see available models.'
             )
 
+        if model_name in _OTHER_IMPORTERS:
+            raise CommandError(
+                f"Model '{model_name}' is not imported here. Use "
+                f'`python manage.py {_OTHER_IMPORTERS[model_name]}` instead.'
+            )
         if model_name not in _MODEL_CONFIG:
             raise CommandError(
                 f"Model '{model_name}' does not support CSV import. "

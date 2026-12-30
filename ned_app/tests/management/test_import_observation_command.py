@@ -492,6 +492,7 @@ class ImportObservationCommandTests(ImportObservationTestMixin, SimpleTestCase):
             "Row 2, column 'test_order': stored test 'a' of specimen "
             "'Smith-2020|W9' has no test_order",
             'set its order in test.json first',
+            'If the paper gives no basis for an order, raise it before importing',
         )
 
     # -- the CSV itself ---------------------------------------------------------
@@ -503,6 +504,37 @@ class ImportObservationCommandTests(ImportObservationTestMixin, SimpleTestCase):
             "Row 2, column 'observation': required, but blank",
         )
         self.assertIn('Found 2 error(s)', err)
+
+    def test_blank_rows_are_skipped_and_keep_the_row_numbers(self):
+        path = self._csv({}, {'observation': ''})
+        with open(path, encoding='utf-8', newline='') as f:
+            header, first, second = f.read().splitlines()
+        commas = ',' * (len(TEMPLATE_COLUMNS) - 1)
+        with open(path, 'w', encoding='utf-8', newline='') as f:
+            f.write(f'{header}\n{first}\n{commas}\n{second}\n{commas}\n{commas}')
+        err = self._assert_fails(
+            path, "Row 4, column 'observation': required, but blank"
+        )
+        self.assertIn('Found 1 error(s)', err)
+
+    def test_a_csv_of_blank_rows_imports_nothing(self):
+        path = self._csv(dict.fromkeys(TEMPLATE_COLUMNS, ' '))
+        before = self._snapshot()
+        out, _, exc = self._import(path)
+        self.assertIsNone(exc)
+        self.assertIn('No data rows found', out)
+        self.assertEqual(self._snapshot(), before)
+
+    def test_the_new_observation_ids_are_listed(self):
+        out, _, _ = self._import(EXAMPLE_CSV)
+        for row in self.example_rows:
+            observation_id = '|'.join([
+                row['reference'],
+                row['specimen'],
+                row['test'],
+                row['observation'],
+            ])
+            self.assertIn(f'  {observation_id}\n', out)
 
     def _header_error(self, columns):
         """Import the example's first row under these columns; return the error."""
@@ -607,4 +639,5 @@ class ImportObservationDryRunTests(ImportObservationTestMixin, SimpleTestCase):
         self.assertIn('"Bogus" is not a valid choice', err)
         self.assertIn('component_id=B.99.9.9 does not exist', err)
         self.assertIn('facility.json: Lab: duplicates Lab', err)
+        self.assertIn(f'the files in {self.data_dir}', str(exc))
         self.assertEqual(self._snapshot(), before)

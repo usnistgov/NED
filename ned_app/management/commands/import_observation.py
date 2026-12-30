@@ -87,6 +87,16 @@ def _clean(value):
     return (value or '').replace('\r\n', '\n').replace('\r', '\n').strip()
 
 
+def _is_blank(row):
+    """Whether every cell of a CSV row is blank, extra cells included."""
+    # DictReader keeps the cells beyond the header as a list.
+    return not any(
+        _clean(cell)
+        for value in row.values()
+        for cell in (value if isinstance(value, list) else [value])
+    )
+
+
 def _stored(value):
     """A stored value as text, for comparison with a CSV cell."""
     return '' if value is None else _clean(str(value))
@@ -169,14 +179,16 @@ class Command(BaseCommand):
 
         self._check_header(columns)
 
-        if not raw_rows:
-            self.stdout.write('No data rows found in CSV file.')
-            return
-
+        # Excel can save empty rows below the data; skipping them keeps the
+        # other rows' numbers.
         rows = [
             (num, {c: _clean(row.get(c)) for c in TEMPLATE_COLUMNS})
             for num, row in enumerate(raw_rows, start=2)
+            if not _is_blank(row)
         ]
+        if not rows:
+            self.stdout.write('No data rows found in CSV file.')
+            return
 
         # ------------------------------------------------------------------
         # Resolve each level against the data directory's JSON, top down.
@@ -223,6 +235,9 @@ class Command(BaseCommand):
             return
 
         write_json_files(files, data_dir=data_dir)
+        self.stdout.write('New observation ids, for linking to fragility models:')
+        for record in self.new['observation']:
+            self.stdout.write(f'  {DERIVE_ID["observation"](record)}')
         for record in self.new['facility']:
             self.stdout.write(
                 self.style.WARNING(
@@ -644,7 +659,8 @@ class Command(BaseCommand):
                         f'{specimen_id!r} has no test_order, and a specimen '
                         'with several tests needs one on each. This command '
                         'never changes a stored test, so set its order in '
-                        'test.json first',
+                        'test.json first. If the paper gives no basis for an '
+                        'order, raise it before importing',
                     )
 
     def _build_observations(self, rows, test_of):
@@ -759,7 +775,9 @@ class Command(BaseCommand):
 
         if failed:
             raise CommandError(
-                'Dry run failed: see the errors above. No changes were written.'
+                'Dry run failed: see the errors above. No changes were written. '
+                f'Fix the CSV, or the files in {data_dir}; the scratch copy that '
+                'the errors name is gone.'
             )
         self.stdout.write(
             self.style.SUCCESS(
