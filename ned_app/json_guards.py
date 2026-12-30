@@ -17,13 +17,21 @@ from django.core.exceptions import ValidationError
 from ned_app.models import derive_reference_id
 from ned_app.validators import validate_label
 
+
+def _facility_id(record):
+    """A facility's label is its id, so unlike the joined ids it must be text."""
+    if not isinstance(record['label'], str):
+        raise TypeError(f'label {record["label"]!r} is not text')
+    return record['label']
+
+
 # How each file's derived id is rebuilt from a record, as ingest derives it
 # for its lookup.
 DERIVE_ID = {
     'reference': lambda r: derive_reference_id(
         r.get('reference_label', '') or '', r['csl_data']
     ),
-    'facility': lambda r: r['label'],
+    'facility': _facility_id,
     'program': lambda r: r.get('label') or r['reference'],
     'specimen': lambda r: f'{r["program"]}|{r["label"]}',
     'test': lambda r: f'{r["specimen"]}|{r["label"]}',
@@ -90,6 +98,9 @@ def label_problems(records, allow_blank=False):
     for index, record in enumerate(records):
         label = record.get('label', '')
         if allow_blank and not label:
+            continue
+        if not isinstance(label, str):
+            problems.append(f'record {index}: label {label!r} is not text')
             continue
         try:
             validate_label(label)

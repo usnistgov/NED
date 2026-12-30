@@ -295,8 +295,10 @@ class CanonicalHierarchyDataTests(SimpleTestCase):
         self.assertEqual(
             problems,
             [],
-            'resources/data/ fails the JSON guards (fix the data, or add a '
-            'reference_label for a duplicate reference id):\n' + '\n'.join(problems),
+            'resources/data/ fails the JSON guards. Fix the records named below '
+            '(for two references with the same id, give one a reference_label; '
+            'for a missing test_order, see the README, "Label rules"):\n'
+            + '\n'.join(problems),
         )
 
     def test_canonical_data_has_no_orphans(self):
@@ -351,6 +353,18 @@ class HierarchyGuardTests(SimpleTestCase):
     def test_bad_label_is_reported(self):
         tests = [{'specimen': 'P1|S1', 'label': 'T 1'}]
         self.assertEqual(len(label_problems(tests)), 1)
+
+    def test_a_label_that_is_not_text_is_reported(self):
+        for label in (None, 7):
+            with self.subTest(label=label):
+                records = [{'label': label}]
+                self.assertEqual(
+                    label_problems(records),
+                    [f'record 0: label {label!r} is not text'],
+                )
+                problems = derived_id_problems(records, DERIVE_ID['facility'])
+                self.assertEqual(len(problems), 1)
+                self.assertIn('cannot be derived', problems[0])
 
     def test_blank_label_is_reported_unless_allowed(self):
         records = [{'label': ''}]
@@ -457,6 +471,16 @@ class HierarchyGuardTests(SimpleTestCase):
             "test_order; missing on 'T1'"
         )
         self.assertEqual(self._check(self._data_dir_files(tests)), [expected])
+
+    def test_check_data_dir_reports_a_facility_label_that_is_not_text(self):
+        for label in (None, 7):
+            with self.subTest(label=label):
+                files = self._data_dir_files([])
+                files['facility.json'].append({'label': label})
+                problems = self._check(files)
+                self.assertIn(
+                    f'facility.json: record 1: label {label!r} is not text', problems
+                )
 
     def test_check_data_dir_names_the_file(self):
         files = self._data_dir_files([{'specimen': 'smith-2020|S1', 'label': 'T1'}])
