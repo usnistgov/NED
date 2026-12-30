@@ -391,6 +391,9 @@ class RenameIdentityCommandTests(TransactionTestCase):
         with self.assertRaisesMessage(CommandError, 'facility.json'):
             self._rename('specimen', 'Smith-2020|S1', label='Wall_1')
         self.assertEqual(self._ids(Test, 'test_id'), ['Smith-2020|S1|T1'])
+        with self.assertRaisesMessage(CommandError, 'facility.json'):
+            self._rename('facility', 'Lab2', merge_into='Lab')
+        self.assertEqual(self._ids(Facility, 'label'), ['Lab', 'Lab2'])
 
     def test_no_op_writes_nothing(self):
         # Put the data dir out of step: a no-op neither checks nor exports.

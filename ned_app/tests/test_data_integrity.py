@@ -461,6 +461,16 @@ class HierarchyGuardTests(SimpleTestCase):
                     json.dump(records, f)
             return check_data_dir(data_dir)
 
+    def test_check_data_dir_reports_a_missing_reference_override(self):
+        files = self._data_dir_files([])
+        files['specimen.json'][0]['reference'] = 'Smith-2020'
+        self.assertEqual(self._check(files), [])
+        files['specimen.json'][0]['reference'] = 'Nobody-1999'
+        self.assertEqual(
+            self._check(files),
+            ["specimen.json: record 0: reference 'Nobody-1999' does not resolve"],
+        )
+
     def test_check_data_dir_reports_a_missing_test_order(self):
         tests = [
             {'specimen': 'Smith-2020|S1', 'label': 'T1', 'test_order': None},
