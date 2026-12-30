@@ -102,9 +102,16 @@ All observations of damage in the database are assigned into one of the three af
 A specimen is one physical installation of one component, and a test is one loading run of it. When a reference loads the same installation again, decide whether the result is a new specimen or another test of the same specimen. This is a judgment call, guided by these cases:
 -	**A physical change that alters the specimen's target performance or installation makes a new specimen**, for example adding bracing to an unbraced component, or removing it. Give the new specimen its own label, and say in its `notes` which specimen it was changed from.
 -	**A repair that restores the specimen to its state before it was first damaged, without changing its target performance or installation, makes a new test of the same specimen.** Record the damage carried into the test in `prior_damage` and the repair in `prior_damage_repaired`.
+-	**A test that follows damage nobody repaired is also a new test of the same specimen**, for example the next, stronger motion of a test series. Record the damage carried into it in `prior_damage`, and that it was not repaired in `prior_damage_repaired`.
 -	**A change to the test setup is a variation of the test, not a new specimen**, for example the loading condition, an axial load, the position of a movable object in the building, or the location of an elevator cab and counterweight. Record the variation in the test's label, `loading_protocol` or `notes`.
 
-Several tests of one specimen each need a `test_order` (see the `test_order` rule under [Label rules](#label-rules)). Where a case fits none of these, choose the closest reading and explain the choice in the notes.
+Several tests of one specimen each need a `test_order` (see the `test_order` rule under [Label rules](#label-rules)).
+
+Two cases concern the reference rather than the specimen:
+-	**One specimen of a program is documented by its own report.** Keep it in the program and set its `reference` in `specimen.json`, which overrides the program's. A paper that reports its own test campaign gets its own program instead.
+-	**Two papers report the same tests.** Keep both sets of records, each under its own reference, and give the matching specimens the same label. Say in the `notes` of each which records it matches and where the values differ, so that nobody counts the tests twice.
+
+Where a case fits none of these, choose the closest reading and explain the choice in the notes.
 
 ## Setting up the environment
 NED manages its Python environment with [uv](https://docs.astral.sh/uv/). Install it once, with no admin rights required:
@@ -342,8 +349,8 @@ The `facility`, `program`, `specimen`, `test` and `observation` columns are **la
 - **Case is kept but not significant.** `S6` and `s6` are the same label, so they can't both exist under one parent. A label that differs from a stored one only in case (`ucsd_lab` for a stored `UCSD_Lab`) is an error naming both spellings; use the stored one.
 - **Uniqueness:** a facility label and a program label are unique across the whole database (a facility has no parent, and a program label replaces the reference id outright, so it can't equal another program's id). A specimen label is unique within its program, a test label within its specimen, and an observation label within its test.
 - **The `reference_label` rule:** a reference's optional `reference_label` is a token in its derived `reference_id`, with stricter rules than the labels here: 1 to 100 letters, digits and underscores only (no hyphens, since the hyphen comes before the year, and no dots or spaces), no leading or trailing underscore, and not a bare number such as a year. The labels here may use `.` and `-`, and may be a bare number (test `1`).
-- **Test labels carry no order.** Name the test as the paper does (`Test_14`, `B-1`). The order goes in `test_order`.
-- **Observation labels sort as text**, and a test's observations are shown in label order, so `10` sorts before `2`. Zero-pad numbers (`01`, `02`), or better, use a prefix (`obs01`, `obs02`): Excel strips the leading zeros from a bare number such as `01`. The command warns when a test's observation labels have numbers of different widths.
+- **Test labels carry no order.** Name the test as the paper does (`Test_14`, `B-1`). The order goes in `test_order`. A test labelled `1` with a blank `test_order`, as a few in the data are, is not known to be its specimen's first.
+- **Observation labels sort as text**, and a test's observations are shown in label order, so `10` sorts before `2`. Zero-pad numbers (`01`, `02`), or better, use a prefix (`obs01`, `obs02`): Excel strips the leading zeros from a bare number such as `01`. Excel also rewrites other labels that look like numbers or dates, and the result can still be a valid label that the command accepts: `1.10` becomes `1.1`, and `1-2` becomes `2-Jan`. Format the label columns as Text before you type in them. The command warns when a test's observation labels have numbers of different widths.
 - **The `test_order` rule:** the paper's test number, copied exactly, gaps included (tests 7–13 stay 7–13), as a positive whole number unique within the specimen. If the paper's identifiers aren't whole numbers (`3a`, `3b`), put them in the `test` label, give whole numbers that keep their order here, and say so in `test_notes`. Leave it blank if the paper gives no basis for an order, rather than writing `1`: NED may hold only some of a specimen's tests, so an invented order can be wrong.
   - **Required when a specimen has more than one test**, on every one of its tests, because the order decides whether earlier damage was present. The command reports a missing order, including on a stored test: to add a second test to a specimen whose stored test has no order, set that order in `test.json` first (the command never changes a stored test). If a paper reports several tests of one specimen and gives no basis for their order, raise it before importing.
 
@@ -642,6 +649,7 @@ python manage.py rename_identity reference   Smith-2020 [--reference_label Smith
 *   `--csl_json` replaces the citation with the one CSL-JSON object in the file. It is validated as `ingest` validates it, and any `id` in it is dropped. `--reference_label` and `--csl_json` can be combined.
 *   `--merge_into` (facilities only) repoints the facility's specimens to the target and deletes it. It refuses if the facility has a non-blank `name`, `location` or `notes` that differs from the target's; `--force` discards them, and the command prints what it discards.
 *   **Renaming an observation changes its display order**, since observations are shown in label order.
+*   **A rename on one branch and new records on another can merge without a git conflict**, leaving records that name the old id. CI reports them as missing parents. Merge `main` into your branch before renaming, and rebuild the database after merging.
 *   Old ids don't follow a rename: `resources/archive/observation_id_map.json` (old `exp…` ids, as of the observation split) and deep links published with an old id still name it.
 
 ### How to Modify the Database Structure
