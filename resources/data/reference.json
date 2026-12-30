@@ -259,8 +259,8 @@
                     ]
                 ]
             },
-            "note": "Davies, R., Retamales, R., Mosqueda, G., and Filiatrault, A. (2012) Experimental Seismic Evaluation, Model Parameterization, and Effects of Cold-formed Steel-framed Gypsum Partition Walls on the Seismic Performance of an Essential Facility. NEES Nonstructural Technical Report MCEER-11-0005, October 12, 2011.",
-            "publisher": "October 12",
+            "note": "Davies, R., Retamales, R., Mosqueda, G., and Filiatrault, A. (2011) Experimental Seismic Evaluation, Model Parameterization, and Effects of Cold-formed Steel-framed Gypsum Partition Walls on the Seismic Performance of an Essential Facility. NEES Nonstructural Technical Report MCEER-11-0005, October 12, 2011.",
+            "publisher": "MCEER, University at Buffalo, State University of New York",
             "title": "Experimental Seismic Evaluation, Model Parameterization, and Effects of Cold-Formed Steel-Framed Gypsum Partition Walls on the Seismic Performance of an Essential Facility",
             "type": "report"
         },
@@ -1221,6 +1221,7 @@
                     "given": "Raffaele"
                 }
             ],
+            "container-title": "Earthquake Engineering & Structural Dynamics",
             "issued": {
                 "date-parts": [
                     [
