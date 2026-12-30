@@ -4,8 +4,8 @@ JSON-level guards on a data directory (resources/data/ by default).
 Derived ids are not stored in the JSON, and every child file stores its
 parent's derived id, so these checks catch an id that can't be built, a
 case-only duplicate and a dangling parent before ingest does. They also hold
-the one rule that spans rows: every test of a specimen with several tests
-has a test_order. Separate guards report unused rows and EDP values too large
+the one rule that spans rows, which ingest runs too: every test of a specimen
+with several tests has a test_order. Separate guards report unused rows and EDP values too large
 for their unit.
 """
 
@@ -184,8 +184,8 @@ def _load(path, name):
     if not os.path.exists(file_path):
         return []
     with open(file_path, 'r', encoding='utf-8') as f:
-        # Ignore the _comment key, as ingest does; a record that is only a
-        # comment is a note (ingest would reject it).
+        # Ignore the _comment key, and skip a record that is only a comment
+        # (a note), as ingest does.
         records = [
             {k: v for k, v in r.items() if k != '_comment'} for r in json.load(f)
         ]

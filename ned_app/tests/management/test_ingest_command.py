@@ -1261,6 +1261,31 @@ class IngestCommandTests(TransactionTestCase):
                 self.assertIsNotNone(exc)
                 self.assertIn("unknown key(s) 'typo'", err)
 
+    def test_ingest_reports_a_missing_test_order(self):
+        files = self._one_of_each()
+        first = files['test.json'][0]
+        files['test.json'] = [
+            {**first, 'test_order': 1},
+            {**first, 'label': 'b', 'test_order': None},
+        ]
+        out, err, exc = self._ingest(files)
+        self.assertIn('finished with 1 failure(s)', str(exc))
+        self.assertIn(
+            'Error in test.json: Smith-2020|S1: has 2 tests, so each needs a '
+            "test_order; missing on 'b'",
+            err,
+        )
+        self.assertNotIn('completed successfully', out)
+
+    def test_ingest_skips_a_record_that_is_only_a_comment(self):
+        files = {
+            name: [{'_comment': 'A note'}, *records]
+            for name, records in self._one_of_each().items()
+        }
+        _, err, exc = self._ingest(files)
+        self.assertIsNone(exc, err)
+        self.assertEqual(Observation.objects.count(), 1)
+
     def test_ingest_reports_a_file_it_does_not_read(self):
         out, err, exc = self._ingest({
             **self._one_of_each(),

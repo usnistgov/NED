@@ -67,8 +67,9 @@ class DataIntegrityTests(TransactionTestCase):
         Seed synthetic Facility/Program/Specimen/Test rows and link an observation.
 
         The converted data never has a labelled program or a specimen with its
-        own reference, so these rows cover those cases. They use references
-        with no program yet, so the unlabelled program doesn't clash.
+        own reference, so these rows cover those cases, along with a test
+        whose order is blank. They use references with no program yet, so the
+        unlabelled program doesn't clash.
         """
         reference, other_reference = Reference.objects.filter(
             program__isnull=True
@@ -88,7 +89,7 @@ class DataIntegrityTests(TransactionTestCase):
             component=component,
             comp_description='Synthetic specimen',
         )
-        Specimen.objects.create(
+        only_tested_once = Specimen.objects.create(
             program=labelled_program,
             facility=facility,
             reference=other_reference,
@@ -105,6 +106,13 @@ class DataIntegrityTests(TransactionTestCase):
         Test.objects.create(
             specimen=specimen,
             label='T2',
+            test_order=2,
+            test_type='Dynamic, uniaxial',
+        )
+        # Only a specimen's single test may leave its order blank.
+        Test.objects.create(
+            specimen=only_tested_once,
+            label='a',
             test_type='Dynamic, uniaxial',
         )
         # Relabelling re-derives the observation_id, so pick an observation

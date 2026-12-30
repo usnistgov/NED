@@ -570,7 +570,7 @@ rm -f db.sqlite3
 python manage.py migrate
 python manage.py ingest
 ```
-`ingest` stops with an error if any record fails, if a record holds a key that is not one of its fields (often a misspelling), or if the data directory holds a JSON file it does not read.
+`ingest` stops with an error if any record fails, if a record holds a key that is not one of its fields (often a misspelling), if a specimen with several tests has one without a `test_order`, or if the data directory holds a JSON file it does not read.
 
 Start from a fresh database, not one you have been ingesting into: the fixture below is dumped from it, and only a fresh build keeps the fixture's keys and order stable, so its diff shows just your changes. On Windows, deleting `db.sqlite3` fails while the Streamlit UI has it open, so stop the UI first (in PowerShell, delete it with `Remove-Item db.sqlite3`).
 

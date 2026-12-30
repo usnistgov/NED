@@ -5,6 +5,7 @@ from django.core.exceptions import ValidationError
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
+from ned_app.json_guards import missing_order_problems
 from ned_app.models import (
     Component,
     ComponentFragilityModelBridge,
@@ -174,6 +175,9 @@ class Command(BaseCommand):
                 'lookup_deriver': lambda item: {
                     'test_id': f'{item["specimen"]}|{item["label"]}'
                 },
+                # Needs all of a specimen's tests, so the serializer, which
+                # sees one record at a time, can't check it.
+                'file_check': missing_order_problems,
             },
             {
                 'model': FragilityModel,
@@ -218,6 +222,7 @@ class Command(BaseCommand):
                 data_file=config['file'],
                 lookup_field=config['lookup_field'],
                 lookup_deriver=config.get('lookup_deriver'),
+                file_check=config.get('file_check'),
             )
         total_failed += self._report_unread_files({
             config['file'] for config in processing_config
@@ -270,6 +275,7 @@ class Command(BaseCommand):
         data_file,
         lookup_field,
         lookup_deriver=None,
+        file_check=None,
     ):
         """
         Process a JSON data file for a given model.
@@ -284,6 +290,8 @@ class Command(BaseCommand):
             lookup_field (list): List of field names used to identify existing records.
             lookup_deriver (callable | None): Builds the lookup from a record
                 whose id is derived rather than stored.
+            file_check (callable | None): Checks a rule that spans the file's
+                records; returns one line per problem, each counted as a failure.
 
         Returns:
             int: The number of failures (unreadable file or invalid records).
@@ -310,6 +318,9 @@ class Command(BaseCommand):
         except json.JSONDecodeError as ex:
             self.stderr.write(f'Error: Invalid JSON in {data_filepath}: {ex}')
             return 1
+
+        # A record holding only a _comment is a note, not data.
+        data = [item for item in data if set(item) != {'_comment'}]
 
         known_keys = {*serializer_class.Meta.fields, '_comment'}
         for item in data:
@@ -379,6 +390,10 @@ class Command(BaseCommand):
                 self.stderr.write(f'Error processing {model_name} [{record_label}]:')
                 for line in _format_errors(ex):
                     self.stderr.write(f'    - {line}')
+
+        for problem in file_check(data) if file_check else []:
+            failed_count += 1
+            self.stderr.write(f'Error in {data_file}: {problem}')
 
         self.stdout.write(
             self.style.SUCCESS(
