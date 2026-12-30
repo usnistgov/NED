@@ -101,6 +101,23 @@ class ImportModelCommandTests(TransactionTestCase):
         # No 'id' is carried into the stored CSL data.
         self.assertNotIn('id', ref.csl_data)
 
+    def test_reference_without_a_label_exports_unchanged(self):
+        # The template ships with a blank reference_label.
+        call_command(
+            'import_model',
+            model='Reference',
+            input_file=_template('reference_template.csv'),
+            stdout=StringIO(),
+        )
+        imported = self._read_json('reference.json')
+        self.assertNotIn('reference_label', imported[0])
+
+        call_command('ingest', stdout=StringIO(), stderr=StringIO())
+        export_dir = os.path.join(self.temp_dir, 'export')
+        call_command('export_data', output_dir=export_dir, stdout=StringIO())
+        with open(os.path.join(export_dir, 'reference.json'), encoding='utf-8') as f:
+            self.assertEqual(json.load(f), imported)
+
     def test_reference_label_drives_derived_id(self):
         # An optional reference_label overrides the surname token in the id.
         header = (

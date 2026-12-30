@@ -143,6 +143,10 @@ def _row_to_record(row, model_name):
             if isinstance(val, str):
                 val = val.strip()
             record[key] = coerce_value(key, val)
+        # export_data writes the label only when it is set, so a stored blank
+        # would fail the round-trip test.
+        if not record.get('reference_label'):
+            record.pop('reference_label', None)
         record['csl_data'] = _build_csl_data(row)
         return record
 
