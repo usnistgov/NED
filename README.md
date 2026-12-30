@@ -570,6 +570,8 @@ rm -f db.sqlite3
 python manage.py migrate
 python manage.py ingest
 ```
+`ingest` stops with an error if any record fails, if a record holds a key that is not one of its fields (often a misspelling), or if the data directory holds a JSON file it does not read.
+
 Start from a fresh database, not one you have been ingesting into: the fixture below is dumped from it, and only a fresh build keeps the fixture's keys and order stable, so its diff shows just your changes. On Windows, deleting `db.sqlite3` fails while the Streamlit UI has it open, so stop the UI first (in PowerShell, delete it with `Remove-Item db.sqlite3`).
 
 **Regenerate the fixture snapshot:**
@@ -688,7 +690,7 @@ cp db_before.sqlite3 db.sqlite3
 python manage.py migrate
 ```
 
-> **Do not rebuild the database with `ingest` at this point.** `ingest` would read `resources/data/*.json`, which still uses the *old* schema. The serializers silently ignore keys they no longer recognize, and any field that is `blank=True` is not required — so on a rename, `ingest` reports **0 failures** while dropping every value in the renamed field, and Step 5 then exports the emptied column over your source data. Migrating the populated database you saved in Step 1 is what carries the values across.
+> **Do not rebuild the database with `ingest` at this point.** `ingest` would read `resources/data/*.json`, which still uses the *old* schema, and it rejects every record with a key the serializers no longer have. Don't get around that by deleting the key from the JSON: a field that is `blank=True` is not required, so `ingest` would then report **0 failures** with every value of the field gone, and Step 5 would export the emptied column over your source data. Migrating the populated database you saved in Step 1 is what carries the values across.
 
 #### Step 5: Export Updated Canonical Data
 Export the migrated database to generate the updated canonical JSON files, then regenerate the fixture from a **fresh** build of those files, not from the migrated database:

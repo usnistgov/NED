@@ -1181,6 +1181,98 @@ class IngestCommandTests(TransactionTestCase):
             )
             self.assertEqual(Observation.objects.get(label='new').legacy_ds_rank, 2)
 
+    def _ingest(self, files):
+        """Ingest these files; return (stdout, stderr, the CommandError or None)."""
+        out, err = StringIO(), StringIO()
+        with tempfile.TemporaryDirectory() as data_dir:
+            for name, records in files.items():
+                with open(os.path.join(data_dir, name), 'w') as f:
+                    json.dump(records, f)
+            try:
+                call_command('ingest', data_dir=data_dir, stdout=out, stderr=err)
+            except CommandError as exc:
+                return out.getvalue(), err.getvalue(), exc
+        return out.getvalue(), err.getvalue(), None
+
+    def _one_of_each(self):
+        """A valid record in every file ingest reads."""
+        return {
+            'reference.json': [
+                {
+                    'study_type': 'Experiment',
+                    'csl_data': {
+                        'type': 'article-journal',
+                        'title': 'T',
+                        'author': [{'family': 'Smith', 'given': 'John'}],
+                        'issued': {'date-parts': [[2020]]},
+                    },
+                }
+            ],
+            'component.json': [{'component_id': 'B.20.1.1.A', 'name': 'Wall'}],
+            **_hierarchy_files('Smith-2020', {'S1': 'B.20.1.1.A'}),
+            'observation.json': [
+                {
+                    'test': 'Smith-2020|S1|a',
+                    'label': '01',
+                    'ds_description': 'Cracking',
+                    'ds_class': 'Consequential',
+                    'edp_metric': 'Story Drift Ratio',
+                    'edp_unit': 'Ratio',
+                }
+            ],
+            'fragility_model.json': [
+                {
+                    'reference': 'Smith-2020',
+                    'model_id': 'm1',
+                    'comp_description': 'Wall',
+                    'edp_metric': 'Story Drift Ratio',
+                    'edp_unit': 'Ratio',
+                }
+            ],
+            'fragility_curve.json': [
+                {
+                    'fragility_model': 'Smith-2020|m1',
+                    'ds_rank': 1,
+                    'ds_description': 'Cracking',
+                    'median': 0.01,
+                    'beta': 0.4,
+                    'basis': 'Experiment',
+                }
+            ],
+            'component_fragility_model_bridge.json': [
+                {'component': 'B.20.1.1.A', 'fragility_model': 'Smith-2020|m1'}
+            ],
+            'observation_fragility_model_bridge.json': [
+                {
+                    'observation': 'Smith-2020|S1|a|01',
+                    'fragility_model': 'Smith-2020|m1',
+                }
+            ],
+        }
+
+    def test_ingest_rejects_an_unknown_key_in_every_file(self):
+        _, err, exc = self._ingest(self._one_of_each())
+        self.assertIsNone(exc, err)
+        for name in self._one_of_each():
+            files = self._one_of_each()
+            files[name][0]['typo'] = 'value'
+            with self.subTest(name=name):
+                _, err, exc = self._ingest(files)
+                self.assertIsNotNone(exc)
+                self.assertIn("unknown key(s) 'typo'", err)
+
+    def test_ingest_reports_a_file_it_does_not_read(self):
+        out, err, exc = self._ingest({
+            **self._one_of_each(),
+            'experiment.json': [{'id': 'exp0001a'}],
+        })
+        self.assertIsNotNone(exc)
+        self.assertIn('experiment.json is not one of the data files', err)
+        self.assertEqual(err.count('is not one of the data files'), 1)
+        self.assertNotIn('completed successfully', out)
+        # The files it does read are still ingested.
+        self.assertEqual(Observation.objects.count(), 1)
+
     def test_ingest_handles_empty_data_directory(self):
         """Test that the command handles empty data directory (no files found) gracefully."""
         with tempfile.TemporaryDirectory() as temp_dir:
