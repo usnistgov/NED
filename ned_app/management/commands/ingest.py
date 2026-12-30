@@ -366,9 +366,11 @@ class Command(BaseCommand):
                     serializer = serializer_class(data=item)
 
                 serializer.is_valid(raise_exception=True)
-                # A savepoint per record: a database error (e.g. a case-only
-                # label clash, which DRF doesn't validate for the Lower(...)
-                # constraints) fails this record only, and the rest continue.
+                # A transaction per record, so a database error (e.g. a
+                # case-only label clash, which DRF doesn't validate for the
+                # Lower(...) constraints) undoes this record only. Inside an
+                # outer transaction it is a savepoint, without which the first
+                # error would block every later query.
                 with transaction.atomic():
                     serializer.save()
 
