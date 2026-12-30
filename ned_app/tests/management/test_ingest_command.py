@@ -1261,6 +1261,16 @@ class IngestCommandTests(TransactionTestCase):
                 self.assertIsNotNone(exc)
                 self.assertIn("unknown key(s) 'typo'", err)
 
+    def test_the_example_data_ingests(self):
+        # Contributors copy these files as templates.
+        out, err = StringIO(), StringIO()
+        example_dir = os.path.join('resources', 'example_data')
+        call_command('ingest', data_dir=example_dir, stdout=out, stderr=err)
+        self.assertEqual(err.getvalue(), '')
+        self.assertNotIn('File not found', out.getvalue())
+        self.assertTrue(ComponentFragilityModelBridge.objects.exists())
+        self.assertTrue(ObservationFragilityModelBridge.objects.exists())
+
     def test_ingest_reports_a_missing_test_order(self):
         files = self._one_of_each()
         first = files['test.json'][0]
