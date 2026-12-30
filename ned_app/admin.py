@@ -35,6 +35,7 @@ class ReferenceAdmin(admin.ModelAdmin):
 class ObservationAdmin(admin.ModelAdmin):
     # how column data is displayed in the report for all entered data
     list_display = ('observation_id', 'test', 'label')
+    readonly_fields = ('observation_id',)
 
 
 @admin.register(Component)
