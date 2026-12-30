@@ -23,7 +23,7 @@ from ned_app.management.import_utils import (
 from ned_app.serialization.file_and_path_utiles import DATA_DIR
 from ned_app.validators import suggest_label, validate_label
 
-# Required in the header and non-blank on every row.
+# Non-blank on every row.
 IDENTITY_COLUMNS = ['reference', 'facility', 'specimen', 'test', 'observation']
 
 # CSV column -> record key, per level. A parent's columns must agree across
@@ -64,7 +64,7 @@ OBSERVATION_COLUMNS = [
     'notes',
 ]
 
-# The template's columns, in its order.
+# The template's columns, in its order. The header must hold exactly these.
 TEMPLATE_COLUMNS = [
     'reference',
     'program',
@@ -167,23 +167,11 @@ class Command(BaseCommand):
                 'and try again.'
             )
 
-        missing = [c for c in IDENTITY_COLUMNS if c not in columns]
-        if missing:
-            raise CommandError(f'Missing required column(s): {", ".join(missing)}.')
+        self._check_header(columns)
 
         if not raw_rows:
             self.stdout.write('No data rows found in CSV file.')
             return
-
-        unknown = find_unknown_columns(columns, TEMPLATE_COLUMNS)
-        if unknown:
-            self.stdout.write(
-                self.style.WARNING(
-                    f'Warning: unrecognized column(s) in CSV header: {unknown}.\n'
-                    'These columns will be ignored. Check for typos against the '
-                    'template.'
-                )
-            )
 
         rows = [
             (num, {c: _clean(row.get(c)) for c in TEMPLATE_COLUMNS})
@@ -249,6 +237,32 @@ class Command(BaseCommand):
                 f'result first.\n{FIXTURE_STEPS}'
             )
         )
+
+    def _check_header(self, columns):
+        """
+        Refuse a header that isn't the template's, in any column order.
+
+        A misspelled or missing column would otherwise read as blank on every
+        row, and ingest accepts a blank in most of them, edp_value included.
+        """
+        problems = []
+        missing = [c for c in TEMPLATE_COLUMNS if c not in columns]
+        if missing:
+            problems.append(f'missing column(s): {", ".join(missing)}')
+        unknown = find_unknown_columns(columns, TEMPLATE_COLUMNS)
+        if unknown:
+            problems.append(f'unrecognized column(s): {", ".join(unknown)}')
+        repeated = [c for c in TEMPLATE_COLUMNS if columns.count(c) > 1]
+        if repeated:
+            problems.append(f'repeated column(s): {", ".join(repeated)}')
+        if problems:
+            raise CommandError(
+                "The CSV header does not match the template's:\n"
+                + ''.join(f'  - {problem}\n' for problem in problems)
+                + 'Every template column must be there once, spelled as in '
+                'resources/import_templates/observation_template.csv. Leave the '
+                'cells of an optional column blank rather than removing it.'
+            )
 
     # -- errors -----------------------------------------------------------
 

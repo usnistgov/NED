@@ -302,7 +302,7 @@ python manage.py import_observation --input_file my_observations.csv
 | `--dry_run` | No | Import into a scratch copy of the data directory, then run `migrate` and `ingest` into a scratch database and the JSON integrity checks over the copy. Reports every problem and writes nothing. It rebuilds the whole database, so it takes minutes |
 | `--data_dir` | No | The JSON data directory to import into (default: `resources/data/`) |
 
-**What is checked, and where.** The command itself checks identity and consistency: the identity columns, the labels, that the rows naming a record agree, and that no id is taken. Choice values, required fields and the component are checked by `ingest`, which is what `--dry_run` runs on the scratch copy, so the dry run applies the same checks `ingest` will apply after a real import (you still regenerate the fixture afterwards: see the [working order](#working-order)). **Always run the dry run first.** Every problem the command finds is reported with its row and column, and both values where two disagree, and nothing is written until all of them are fixed. A disagreement is never resolved by majority vote or by taking the first row.
+**What is checked, and where.** The command itself checks identity and consistency: the header, the identity columns, the labels, that the rows naming a record agree, and that no id is taken. Choice values, required fields and the component are checked by `ingest`, which is what `--dry_run` runs on the scratch copy, so the dry run applies the same checks `ingest` will apply after a real import (you still regenerate the fixture afterwards: see the [working order](#working-order)). **Always run the dry run first.** Every problem the command finds is reported with its row and column, and both values where two disagree, and nothing is written until all of them are fixed. A disagreement is never resolved by majority vote or by taking the first row.
 
 #### Template columns
 
@@ -326,7 +326,9 @@ Start from `resources/import_templates/observation_template.csv`. Rows that desc
 | `observation` | Observation | Yes | The observation's label. Observations sort by it as text: see [Label rules](#label-rules) |
 | `damage_location`, `ds_description`, `ds_class`, `edp_metric`, `edp_unit`, `edp_value`, `alt_edp_metric`, `alt_edp_unit`, `alt_edp_value`, `notes` | Observation | `ds_description`, `ds_class`, `edp_metric`, `edp_unit`, `edp_value` | `edp_value` may be blank only when it is genuinely unavailable |
 
-The **identity columns**, `reference`, `facility`, `specimen`, `test` and `observation`, must be in the header and filled in on every row. Rows are grouped by them: the rows with the same `reference` and `program` belong to one program, the rows with the same `specimen` label in that program to one specimen, the rows with the same `test` label in that specimen to one test, and every row is one observation.
+**Every template column must be in the header**, once and spelled as in the template, in any order. A missing, misspelled, repeated or extra column is an error, because its values would otherwise be lost without notice. To leave an optional column out, keep it and leave its cells blank.
+
+The **identity columns**, `reference`, `facility`, `specimen`, `test` and `observation`, must also be filled in on every row. Rows are grouped by them: the rows with the same `reference` and `program` belong to one program, the rows with the same `specimen` label in that program to one specimen, the rows with the same `test` label in that specimen to one test, and every row is one observation.
 
 Whether a reloading of the same installation is a new specimen or another test of it is explained under [New Specimen or New Test](#new-specimen-or-new-test).
 

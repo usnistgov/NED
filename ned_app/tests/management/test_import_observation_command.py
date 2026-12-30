@@ -504,12 +504,53 @@ class ImportObservationCommandTests(ImportObservationTestMixin, SimpleTestCase):
         )
         self.assertIn('Found 2 error(s)', err)
 
-    def test_missing_identity_column_is_an_error(self):
-        path = os.path.join(self.temp_dir, 'short.csv')
-        with open(path, 'w', encoding='utf-8') as f:
-            f.write('reference,facility,specimen,observation\nSmith-2020,L,S,o\n')
+    def _header_error(self, columns):
+        """Import the example's first row under these columns; return the error."""
+        path = os.path.join(self.temp_dir, 'header.csv')
+        with open(path, 'w', encoding='utf-8', newline='') as f:
+            writer = csv.writer(f)
+            writer.writerow(columns)
+            writer.writerow([self.example_rows[0].get(c, 'x') for c in columns])
+        before = self._snapshot()
         _, _, exc = self._import(path)
-        self.assertIn('Missing required column(s): test', str(exc))
+        self.assertIsNotNone(exc, 'the import should have failed')
+        self.assertEqual(self._snapshot(), before)
+        return str(exc)
+
+    def test_a_misspelled_column_is_an_error(self):
+        columns = ['edp_vale' if c == 'edp_value' else c for c in TEMPLATE_COLUMNS]
+        error = self._header_error(columns)
+        self.assertIn('missing column(s): edp_value\n', error)
+        self.assertIn('unrecognized column(s): edp_vale\n', error)
+
+    def test_every_template_column_is_required(self):
+        for column in TEMPLATE_COLUMNS:
+            with self.subTest(column=column):
+                error = self._header_error([
+                    c for c in TEMPLATE_COLUMNS if c != column
+                ])
+                self.assertIn(f'missing column(s): {column}\n', error)
+                self.assertNotIn('unrecognized', error)
+
+    def test_an_extra_column_is_an_error(self):
+        error = self._header_error([*TEMPLATE_COLUMNS, 'my_notes'])
+        self.assertIn('unrecognized column(s): my_notes\n', error)
+        self.assertNotIn('missing', error)
+
+    def test_a_repeated_column_is_an_error(self):
+        # A dict reader keeps only the last of them.
+        error = self._header_error([*TEMPLATE_COLUMNS, 'notes'])
+        self.assertIn('repeated column(s): notes\n', error)
+
+    def test_columns_may_come_in_any_order(self):
+        path = os.path.join(self.temp_dir, 'reversed.csv')
+        with open(path, 'w', encoding='utf-8', newline='') as f:
+            writer = csv.DictWriter(f, fieldnames=TEMPLATE_COLUMNS[::-1])
+            writer.writeheader()
+            writer.writerow(self.example_rows[0])
+        _, err, exc = self._import(path)
+        self.assertIsNone(exc, err)
+        self.assertEqual(self._read('observation.json')[0]['edp_value'], 0.005)
 
     def test_records_with_a_comment_key_are_read(self):
         # The example reference.json carries a _comment, as ingest allows.
