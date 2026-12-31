@@ -1,5 +1,6 @@
 import html
 import re
+from urllib.parse import parse_qs
 
 import pandas as pd
 import streamlit as st
@@ -32,36 +33,15 @@ _RESTORE_SCROLL_JS = """
         || doc.scrollingElement
     );
 
-    const scrollKey = () => 'ned-scroll:' + win.location.pathname + win.location.search;
-
-    // Save the departing page's own scroll position the instant the user
-    // clicks something that navigates away from it (every in-app navigation
-    // control -- page_link, the top nav, a table's View link -- renders as
-    // an <a>). This only fires on that genuine user action rather than on
-    // `scroll` events, which also fire as a side effect of Streamlit tearing
-    // the old page's content down once the new page starts mounting -- that
-    // teardown collapses the container's scrollHeight and forces scrollTop
-    // to 0, and a listener reacting to it would save that 0 under the
-    // *old* page's key, overwriting the position being navigated away from
-    // right as it's needed. Attached at most once per browser tab (guarded
-    // on `win`, which survives every rerun, rather than on this script's own
-    // — recreated each time — iframe realm), and in the capture phase so it
-    // always runs before the click's own navigation handling.
-    if (container && !win.__nedScrollListenerAttached) {
-        win.__nedScrollListenerAttached = true;
-        doc.addEventListener('click', (event) => {
-            const target = event.target;
-            const link = target && target.closest ? target.closest('a') : null;
-            if (!link) return;
-            try {
-                win.sessionStorage.setItem(scrollKey(), String(container.scrollTop));
-            } catch (e) {}
-        }, true);
-    }
-
+    // Saved by the listener in _CLICK_JS, under the same key. The params are
+    // sorted because a link back need not have them in the order the user set
+    // them in.
+    const params = new URLSearchParams(win.location.search);
+    params.sort();
+    const key = 'ned-scroll:' + win.location.pathname + '?' + params;
     let target = 0;
     try {
-        const saved = win.sessionStorage.getItem(scrollKey());
+        const saved = win.sessionStorage.getItem(key);
         if (saved !== null) target = parseFloat(saved) || 0;
     } catch (e) {}
 
@@ -73,14 +53,17 @@ _RESTORE_SCROLL_JS = """
     // rows well after this first runs, and each layout shift can undo the
     // restored offset, so keep reapplying it until the container's height
     // has held steady for a few checks in a row (content has settled) or a
-    // hard cap is hit, rather than a fixed handful of early retries.
+    // hard cap is hit, rather than a fixed handful of early retries. A page
+    // too short to reach the offset has not settled, however steady: it stays
+    // empty for a while before its records arrive.
     let lastHeight = -1;
     let stableChecks = 0;
     let ticks = 0;
     const tick = () => {
         applyScroll();
         const height = container ? container.scrollHeight : 0;
-        if (height === lastHeight) {
+        const reachable = !container || height - container.clientHeight >= target;
+        if (height === lastHeight && reachable) {
             stableChecks += 1;
         } else {
             stableChecks = 0;
@@ -127,33 +110,64 @@ def restore_scroll_on_page_change(page: str) -> None:
     _inject_js(f'<!-- restore-scroll {nonce} -->{_RESTORE_SCROLL_JS}')
 
 
-_ROW_CLICK_JS = """
+_CLICK_JS = """
 <script>
     const win = window.parent;
     const doc = win.document;
 
+    // Save the departing page's own scroll position the instant the user
+    // clicks something that navigates away from it (every in-app navigation
+    // control -- page_link, the top nav, a table's View link -- renders as
+    // an <a>). This only fires on that genuine user action rather than on
+    // `scroll` events, which also fire as a side effect of Streamlit tearing
+    // the old page's content down once the new page starts mounting -- that
+    // teardown collapses the container's scrollHeight and forces scrollTop
+    // to 0, and a listener reacting to it would save that 0 under the
+    // *old* page's key, overwriting the position being navigated away from
+    // right as it's needed. Attached at most once per browser tab, and in the
+    // capture phase so it always runs before the click's own navigation
+    // handling. It is here and not in _RESTORE_SCROLL_JS because a listener
+    // stops working once the iframe that added it is gone: that script's
+    // iframe is replaced on every page change, this one stays.
+    if (!win.__nedScrollListenerAttached) {
+        win.__nedScrollListenerAttached = true;
+        doc.addEventListener('click', (event) => {
+            const target = event.target;
+            const link = target && target.closest ? target.closest('a') : null;
+            const container = doc.querySelector('[data-testid="stMain"]');
+            if (!link || !container) return;
+            const params = new URLSearchParams(win.location.search);
+            params.sort();
+            const key = 'ned-scroll:' + win.location.pathname + '?' + params;
+            try {
+                win.sessionStorage.setItem(key, String(container.scrollTop));
+            } catch (e) {}
+        }, true);
+    }
+
     // Forward a click anywhere in a keyed "row-*" table-row container
     // (components.py, experiments_table.py, fragility_models_table.py) to
-    // that row's own st.page_link anchor, which styles.py visually hides
+    // that row's own control -- a st.page_link anchor, or a st.button in the
+    // component list -- which styles.py visually hides
     // (not `display:none`, so it stays reachable via Tab+Enter) so the row
     // reads as one clickable unit instead of a separate "View" button.
-    // Dispatching a real .click() on the real anchor -- rather than
+    // Dispatching a real .click() on the real control -- rather than
     // navigating directly -- means Streamlit's SPA-navigation interception
-    // and the scroll-position save below both fire exactly as they do for a
+    // and the scroll-position save above both fire exactly as they do for a
     // literal click on a visible link. Guarded on `win` (survives every
     // rerun) so it's attached at most once per browser tab; a click that
-    // already landed on the anchor is left alone so the synthetic .click()
+    // already landed on the control is left alone so the synthetic .click()
     // doesn't recurse back into this same handler.
     if (!win.__nedRowClickDelegationAttached) {
         win.__nedRowClickDelegationAttached = true;
+        const control = 'a[data-testid="stPageLink-NavLink"], button';
         doc.addEventListener('click', (event) => {
             const target = event.target;
             if (!target || !target.closest) return;
-            if (target.closest('a[data-testid="stPageLink-NavLink"]')) return;
             const row = target.closest('[class*="st-key-row-"]');
-            if (!row) return;
-            const link = row.querySelector('a[data-testid="stPageLink-NavLink"]');
-            if (link) link.click();
+            if (!row || target.closest(control)) return;
+            const own = row.querySelector(control);
+            if (own) own.click();
         }, true);
     }
 </script>
@@ -162,11 +176,112 @@ _ROW_CLICK_JS = """
 
 def enable_row_click_navigation() -> None:
     """Make every keyed "row-*" table-row container clickable anywhere in
-    the row, not just on its st.page_link (see `_ROW_CLICK_JS` above).
+    the row, not just on its own control (see `_CLICK_JS` above).
     Injected once, up front, so it covers all four row-tables (Components,
     Experiments, and the two Fragility Models tables) rather than needing a
-    separate call per page."""
-    _inject_js(_ROW_CLICK_JS)
+    separate call per page. The same script saves the scroll position that
+    ``restore_scroll_on_page_change`` goes back to."""
+    _inject_js(_CLICK_JS)
+
+
+_PICKED_ROW_JS = """
+<script>
+    const doc = window.parent.document;
+
+    // Bring the picked row into view, e.g. after opening a shared link. A row
+    // picked by clicking on it is already in view, and is left where it is.
+    const row = doc.querySelector('.st-key-row-comp-selected');
+    const header = doc.querySelector('.st-key-component-list-header');
+    let list = header;
+    while (list && getComputedStyle(list).overflowY !== 'auto') {
+        list = list.parentElement;
+    }
+    const show = () => {
+        const top = header.getBoundingClientRect().bottom;
+        const bottom = list.getBoundingClientRect().bottom;
+        const box = row.getBoundingClientRect();
+        if (box.top < top || box.bottom > bottom) {
+            list.scrollTop += box.top - top;
+        }
+    };
+    if (row && list) {
+        show();
+        // Once more when a newly opened page has finished laying out its rows.
+        setTimeout(show, 300);
+    }
+</script>
+"""
+
+
+def scroll_to_picked_row(picked: str) -> None:
+    """Scroll the component list to the row of ``picked``.
+
+    Draw it after the list. The script runs again only when its markup
+    changes (see ``restore_scroll_on_page_change``), so the id goes into it;
+    ``picked`` must be a known id, never text straight from the URL."""
+    _inject_js(f'<!-- {esc(picked)} -->{_PICKED_ROW_JS}')
+
+
+# Reports the query string in the browser's address bar after Back or Forward.
+_BROWSER_URL_JS = """
+export default function ({ data, setTriggerValue }) {
+    // Streamlit calls this again whenever it redraws the component, without
+    // cleaning up after the call before. So the listener is added once per
+    // browser tab, and reads what the latest call stored here.
+    const state = (window.__nedBrowserUrl ??= {});
+    state.report = (arrived) => {
+        // Streamlit does not let the app set the embed options.
+        const params = new URLSearchParams(window.location.search);
+        params.delete('embed');
+        params.delete('embed_options');
+        setTriggerValue('went', { search: params.toString(), arrived });
+    };
+    // `data` names the page being shown. After going back to another page,
+    // report only once it is shown: a report from the page being left would
+    // call the move off.
+    if (state.left !== undefined && state.left !== data) {
+        state.left = undefined;
+        state.report(true);
+    }
+    state.page = data;
+    state.path = window.location.pathname;
+
+    if (!state.listening) {
+        state.listening = true;
+        window.addEventListener('popstate', () => {
+            if (window.location.pathname === state.path) {
+                state.report(false);
+            } else {
+                state.left = state.page;
+            }
+        });
+    }
+}
+"""
+_BROWSER_URL_KEY = 'browser-url'
+
+
+def _use_browser_url() -> None:
+    reported = st.session_state.get(_BROWSER_URL_KEY)
+    if reported is None or reported.went is None:
+        return
+    search = reported.went['search']
+    st.query_params.from_dict(parse_qs(search, keep_blank_values=True))
+    if reported.went['arrived']:
+        # This run replaces the one that opened the page, and cuts its return
+        # to the saved scroll position short. Start that again.
+        st.session_state.pop('_last_rendered_page', None)
+
+
+def follow_browser_url(page: str) -> None:
+    """Keep ``st.query_params`` in step with the address bar on Back and
+    Forward. Call it once per run, before the page is drawn.
+
+    Streamlit reruns the app then, but with the query string it remembers from
+    before, so the app would keep showing the record the user just left."""
+    st.components.v2.component('ned_browser_url', js=_BROWSER_URL_JS)(
+        key=_BROWSER_URL_KEY, data=page, on_went_change=_use_browser_url
+    )
 
 
 def fmt(val) -> str:
@@ -176,8 +291,25 @@ def fmt(val) -> str:
     return s or '—'
 
 
+def has_values(series: pd.Series) -> bool:
+    """Whether at least one entry in ``series`` has a real (non-blank) value,
+    using the same notion of "blank" as the rest of the tables (``fmt()``
+    turns ``None``/``NaN``/empty strings into '—')."""
+    return series.apply(fmt).ne('—').any()
+
+
 def esc(val) -> str:
     return html.escape(fmt(val), quote=True)
+
+
+def id_cell(val) -> str:
+    """HTML for a table cell showing a record id such as
+    "ArayaLetelier-2012|Wall_Specimen_A".
+
+    An id has no spaces, so without help a narrow column breaks it in the
+    middle of a word. This lets it break after "|" and "_". The underscores
+    are written as entities, because Markdown would read some as italics."""
+    return esc(val).replace('|', '|<wbr>').replace('_', '&#95;<wbr>')
 
 
 # Any run of whitespace — including the newlines that many free-text fields
@@ -209,12 +341,6 @@ def clamp_cell(val) -> str:
     return f'<span class="ned-clamp" title="{text}">{text}</span>'
 
 
-def strip_prefix(val) -> str:
-    s = fmt(val)
-    parts = s.split(' - ', 1)
-    return parts[1] if len(parts) == 2 else s
-
-
 def attr(
     label: str,
     value: str,
@@ -242,6 +368,12 @@ def _md_to_plain(text: str) -> str:
     return re.sub(r'^- ', '• ', text, flags=re.MULTILINE)
 
 
+def column_alignment(label: str) -> str:
+    """How to align a table column, header included: counts, whose labels
+    start with "# ", are centered."""
+    return 'center' if label.startswith('# ') else 'left'
+
+
 def header_span(label: str, help_text: str | None = None) -> str:
     """HTML for a table column header label, with an inline help icon placed
     immediately after the text when ``help_text`` is given.
@@ -252,18 +384,32 @@ def header_span(label: str, help_text: str | None = None) -> str:
     text, making the icon look attached to whichever column happens to sit
     next to it. Rendering the icon inline as part of the same markdown
     string keeps it next to the text it actually describes.
+
+    In a narrow column the label wraps, but "#" stays with the word after it,
+    and the icon with the last word. Only the icon of a one-word label can go
+    to a line of its own, which beats breaking the word.
     """
-    out = (
-        f"<span style='font-size:0.8rem;font-weight:600;color:#555;"
-        f"text-transform:uppercase;letter-spacing:0.04em;'>{label}</span>"
-    )
-    if help_text:
-        out += (
-            f'<span title="{esc(_md_to_plain(help_text))}" '
-            "style='cursor:help;color:#888;margin-left:0.3rem;"
-            "font-size:0.75rem;'>&#9432;</span>"
+
+    def text(part: str) -> str:
+        return (
+            "<span style='font-size:0.8rem;font-weight:600;color:#555;"
+            f"text-transform:uppercase;letter-spacing:0.04em;'>{part}</span>"
         )
-    return out
+
+    label = label.replace('# ', '#&nbsp;')
+    if not help_text:
+        return text(label)
+    icon = (
+        f'<span title="{esc(_md_to_plain(help_text))}" '
+        "style='cursor:help;color:#888;margin-left:0.3rem;"
+        "font-size:0.75rem;'>&#9432;</span>"
+    )
+    start, _, last = label.rpartition(' ')
+    if not start:
+        return f'{text(label)}<wbr>{icon}'
+    return (
+        f"{text(start)} <span style='white-space:nowrap;'>{text(last)}{icon}</span>"
+    )
 
 
 # Pop-up helper descriptions for database fields, keyed by model field name.
@@ -348,6 +494,14 @@ FIELD_HELP = {
     'component_observations': (
         'Number of observations of damage recorded for those specimens. One '
         'test can record several, e.g., one for each damage state reached.'
+    ),
+    'specimen_observations': (
+        'Number of observations of damage recorded for this specimen, over all '
+        'of its tests.'
+    ),
+    'model_damage_states': (
+        'Number of damage states the fragility model covers. Each has a '
+        'fragility curve of its own.'
     ),
     'model_specimens': (
         'Number of specimens whose observations are linked to this fragility '

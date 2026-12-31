@@ -20,6 +20,7 @@ from db import (
     get_reference,
 )
 from utils import FIELD_HELP, attr, build_citation, csv_safe, fmt
+from views.components import link_back_params
 from views.experiments_table import render_experiments_table, with_reference
 
 
@@ -289,7 +290,7 @@ def render_damage_states(
             'DS Description': st.column_config.TextColumn('DS Description'),
             'Basis': st.column_config.TextColumn('Basis'),
             '# Observations': st.column_config.NumberColumn(
-                '# Observations', format='%d'
+                '# Observations', format='%d', alignment='center'
             ),
             'Median': st.column_config.NumberColumn('Median', format=median_format),
             'Beta': st.column_config.NumberColumn('Beta', format='%.3f'),
@@ -347,7 +348,7 @@ def render(pages: dict) -> None:
     st.session_state['selected_fragility_model_id'] = fragility_model_id
 
     # Deep-link backfill: a URL with only `?fragility_model=` (no `component`)
-    # would otherwise leave "Back to Component" with no id to go to. Look up
+    # would otherwise leave the link back with no component to open. Look up
     # the owning component (a model can be linked to more than one; the first
     # is good enough for a back-link) and write it into both session state
     # and the query param before the link below is drawn. Only touch
@@ -366,9 +367,9 @@ def render(pages: dict) -> None:
         st.session_state['selected_component_id'] = component_id
 
     st.page_link(
-        pages['component_detail'],
+        pages['components'],
         label='← Back to Component',
-        query_params={'component': component_id},
+        query_params=link_back_params(component_id, show='fragility-models'),
     )
 
     st.markdown(

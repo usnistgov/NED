@@ -1,6 +1,24 @@
 [
     {
         "basis": "Experiment",
+        "beta": 0.4,
+        "ds_description": "Joint leakage",
+        "ds_rank": 1,
+        "fragility_model": "Lee-2022|M1",
+        "median": 0.8,
+        "probability": 1.0
+    },
+    {
+        "basis": "Experiment",
+        "beta": 0.4,
+        "ds_description": "Pipe rupture",
+        "ds_rank": 2,
+        "fragility_model": "Lee-2022|M1",
+        "median": 1.6,
+        "probability": 1.0
+    },
+    {
+        "basis": "Experiment",
         "beta": 0.3,
         "ds_description": "Cracking",
         "ds_rank": 1,

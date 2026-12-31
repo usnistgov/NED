@@ -49,19 +49,21 @@ Always override the defaults before deploying to a shared environment. See [DEPL
 
 ## App pages
 
-### About NED
-
-Project overview with aggregate statistics (total specimens, observations and fragility models) and a description of the database architecture.
-
 ### Component database
 
-Browse all 71 component types. Components follow a four-level NISTIR taxonomy:
+The page the app opens on. Pick a component in the list at the top, and its records appear below on the same page. Three buttons choose which records to show: **Specimens**, **Observations** or **Fragility Models**. Each table can be downloaded as CSV. A button is greyed out when the component has no records of that kind.
+
+Components follow a four-level NISTIR taxonomy:
 
 **Major Group → Group → Element → Subelement**
 
 For example: *Mechanical, Electrical, Plumbing → Fire Protection → Sprinkler Systems → Horizontal Piping*
 
-Users can filter by Major Group and Group using dropdowns, or search by component ID, name, or element classification. The table counts each component's tested specimens, their observations and its fragility models. Each component links to a detail page showing its associated fragility models and experimental data, both downloadable as CSV.
+The list can be filtered by Major Group or Group, or searched by component ID, name, or element classification. It shows how many specimens, observations and fragility models each component has. Components with no records yet are listed too.
+
+### Compare Fragilities
+
+Plots two fragility models together and lists their attributes and damage states side by side.
 
 ### Fragility Model Detail
 
@@ -75,18 +77,23 @@ Shows all metadata for an individual test observation: specimen identifier, test
 
 Renders the human-readable data dictionary (`assets/data_dictionary.md`): a field-by-field description of the main database tables, including definitions, accepted data types, bounds, and the exact values allowed in choice fields.
 
+### About NED
+
+Project overview with aggregate statistics (total specimens, observations and fragility models) and a description of the database architecture.
+
 ## Deep linking
 
 Each page has its own URL path, so links can be bookmarked and shared directly:
 
 | URL pattern | Page |
 |---|---|
-| `/component?component=<id>` | Component detail |
+| `/?component=<id>` | A component's records |
+| `/?component=<id>&show=<records>` | The same, showing its `specimens`, `observations` or `fragility-models` |
 | `/fragility-model?fragility_model=<id>` | Fragility model detail |
 | `/experiment?experiment=<id>` | Experiment detail |
 
-Older bare-root links (e.g. `?component=<id>` with no path) still work — they redirect to
-the matching page above automatically.
+Older links still work. A bare-root `?fragility_model=<id>` or `?experiment=<id>` redirects to
+the matching page above, and `/component?component=<id>` opens the same page as `/?component=<id>`.
 
 ## Testing
 
@@ -154,7 +161,6 @@ All data lives in a single SQLite file. The app is strictly read-only.
 ├── views/                      # One module per page
 │   ├── home.py
 │   ├── components.py
-│   ├── component_detail.py
 │   ├── fragility_model.py
 │   ├── experiment.py
 │   └── data_dictionary.py

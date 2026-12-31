@@ -1,5 +1,4 @@
 import json
-import math
 
 import pandas as pd
 import streamlit as st
@@ -12,23 +11,19 @@ from utils import (
     esc,
     fmt,
     header_span,
+    id_cell,
 )
+from views.pagination import current_page, page_controls
 
-# Rows shown per page. Rendering every experiment at once makes the heavily
-# referenced models (200+ experiments) slow to build on each rerun and slow
-# to paint in the browser, so long tables are paginated.
-_PAGE_SIZE = 50
-
-_EXP_WIDTHS = [1.5, 1.5, 1.2, 1.5, 2, 1.5, 1, 1.2]
+_EXP_WIDTHS = [2.2, 1.5, 1.9, 1.4, 1, 1.6, 1.9]
 _EXP_HEADERS = [
-    'Reference',
-    'Specimen',
-    'Location',
+    'Reference | Specimen ID',
     'Component Detail',
     'Component Description',
     'EDP Metric',
     'EDP Value',
     'DS Class',
+    'Notes',
 ]
 _EXP_HEADER_HELP = {
     'Component Detail': FIELD_HELP['comp_detail'],
@@ -83,19 +78,22 @@ def render_experiments_table(
     """Render the experiments summary table (a count of the observations and
     specimens, a header row, one clickable row per observation, and a CSV
     download of ``df_export``).
-    Shared by the component detail and fragility model views; ``key_prefix``
+    Shared by the component and fragility model views; ``key_prefix``
     keeps widget keys unique across pages, and ``page_id`` (the component or
     fragility model id) keeps filter/pagination state from leaking when the
-    user navigates from one component/model page to another. Tables longer
-    than ``_PAGE_SIZE`` are paginated; the CSV download always contains every
-    experiment, regardless of the EDP/DS Class filters below.
+    user navigates from one component/model page to another. Those widgets keep
+    their values while another table or page is shown. The CSV download always
+    contains every experiment, regardless of the EDP/DS Class filters below.
     ``component_id``, when known from the calling page, is carried along in
     the row link's query params so the destination doesn't have to fall
     back to the database backfill for it."""
     c_edp, c_ds = st.columns(2)
     edp_options = ['All EDPs'] + sorted(df_exp['EDP Metric'].dropna().unique())
     edp_choice = c_edp.selectbox(
-        'Filter by EDP Metric', edp_options, key=f'{key_prefix}{page_id}_edp_filter'
+        'Filter by EDP Metric',
+        edp_options,
+        key=f'{key_prefix}{page_id}_edp_filter',
+        persist_state='session',
     )
     ds_options = ['All DS Classes'] + sorted(df_exp['DS Class'].dropna().unique())
     ds_choice = c_ds.selectbox(
@@ -103,6 +101,7 @@ def render_experiments_table(
         ds_options,
         key=f'{key_prefix}{page_id}_ds_filter',
         help=FIELD_HELP['ds_class'],
+        persist_state='session',
     )
     if edp_choice != 'All EDPs':
         df_exp = df_exp[df_exp['EDP Metric'] == edp_choice]
@@ -115,21 +114,8 @@ def render_experiments_table(
     else:
         st.markdown(f'**{observation_summary(df_exp)}**')
 
-    paginated = n > _PAGE_SIZE
-    if paginated:
-        n_pages = math.ceil(n / _PAGE_SIZE)
-        page_key = f'{key_prefix}exp_page'
-        # Clamp state left over from a longer table viewed earlier so the
-        # widget doesn't raise when its max shrinks.
-        if st.session_state.get(page_key, 1) > n_pages:
-            st.session_state[page_key] = n_pages
-        # Read the current page from session state (rather than creating the
-        # widget here) so the table can be sliced before the page controls
-        # are drawn below it.
-        page = st.session_state.get(page_key, 1)
-        start = (page - 1) * _PAGE_SIZE
-        stop = min(start + _PAGE_SIZE, n)
-        df_exp = df_exp.iloc[start:stop]
+    page_key = f'{key_prefix}{page_id}_exp_page'
+    df_exp = current_page(df_exp, page_key)
 
     h = st.columns(_EXP_WIDTHS)
     for col, label in zip(h, _EXP_HEADERS):
@@ -158,14 +144,14 @@ def render_experiments_table(
             for ci, val in zip(
                 c,
                 [
-                    esc(erow['Source']),
-                    esc(erow['Specimen']),
-                    esc(erow['Location']),
+                    # A specimen's id is its reference's id and its own label.
+                    id_cell(erow['specimen_id']),
                     esc(erow['Component Detail']),
                     clamp_cell(erow['Component Description']),
                     esc(erow['EDP Metric']),
                     esc(erow['EDP Value']),
                     esc(erow['DS Class']),
+                    clamp_cell(erow['Notes']),
                 ],
             ):
                 ci.markdown(
@@ -173,16 +159,7 @@ def render_experiments_table(
                     unsafe_allow_html=True,
                 )
 
-    if paginated:
-        c_info, c_page = st.columns([5, 1], vertical_alignment='bottom')
-        page = c_page.number_input(
-            'Page', min_value=1, max_value=n_pages, key=page_key
-        )
-        c_info.caption(
-            f'Showing observations {start + 1}–{stop} of {n} '
-            f'(page {page} of {n_pages}). The CSV download includes all '
-            'observations.'
-        )
+    page_controls(n, page_key, 'observations')
 
     st.download_button(
         'Download Experiments as CSV',

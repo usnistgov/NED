@@ -1,11 +1,21 @@
 import logging
 import math
+import re
 
 import pandas as pd
 import pytest
 from streamlit.testing.v1 import AppTest
 
-from utils import build_citation, csv_safe, doi_link, doi_url, esc, fmt, strip_prefix
+from utils import (
+    build_citation,
+    csv_safe,
+    doi_link,
+    doi_url,
+    esc,
+    fmt,
+    header_span,
+    id_cell,
+)
 
 
 class TestFmt:
@@ -36,20 +46,6 @@ class TestEsc:
 
     def test_none_becomes_em_dash(self):
         assert esc(None) == '—'
-
-
-class TestStripPrefix:
-    def test_strips_nistir_code_prefix(self):
-        assert strip_prefix('10 - Standard Foundations') == 'Standard Foundations'
-
-    def test_no_prefix_returned_unchanged(self):
-        assert strip_prefix('Standard Foundations') == 'Standard Foundations'
-
-    def test_none_becomes_em_dash(self):
-        assert strip_prefix(None) == '—'
-
-    def test_only_splits_on_first_separator(self):
-        assert strip_prefix('10 - Foo - Bar') == 'Foo - Bar'
 
 
 class TestDoiUrl:
@@ -206,6 +202,23 @@ restore_scroll_on_page_change(st.session_state.get('page', 'components'))
 """
 
 
+@pytest.mark.parametrize(
+    ('label', 'help_text', 'pattern'),
+    [
+        ('EDP Metric', None, r'>EDP Metric</span>$'),
+        ('# Damage States', 'Help', r'>#&nbsp;Damage</span> <.*nowrap.*>States<.*ⓘ'),
+        ('# Specimens', 'Help', r'>#&nbsp;Specimens</span><wbr><.*ⓘ'),
+    ],
+)
+def test_header_span_wraps_between_words_only(label, help_text, pattern):
+    assert re.search(pattern, header_span(label, help_text).replace('&#9432;', 'ⓘ'))
+
+
+def test_id_cell_offers_line_breaks_and_escapes_markdown():
+    assert id_cell('Lee-2022|A_-_b') == ('Lee-2022|<wbr>A&#95;<wbr>-&#95;<wbr>b')
+    assert id_cell(None) == '—'
+
+
 class TestJsInjection:
     """Both script-injecting helpers render their <script> blob through
     `st.iframe`. They previously used `st.components.v1.html`, which Streamlit
@@ -258,6 +271,34 @@ class TestJsInjection:
         at.run(timeout=30)
 
         assert at.session_state['_restore_scroll_nonce'] == first + 1
+
+    @pytest.mark.parametrize('arrived', [True, False])
+    def test_browser_back_applies_the_url_and_restarts_the_scroll(self, arrived):
+        """After Back or Forward the app takes over the address bar's query
+        string. Only when that opened another page does the return to the
+        saved scroll position start again: within a page it would pull the
+        user away from where they are."""
+
+        def script(arrived):
+            from types import SimpleNamespace
+
+            import streamlit as st
+
+            import utils
+
+            st.query_params['component'] = 'left'
+            st.query_params['search'] = 'gone'
+            st.session_state['_last_rendered_page'] = 'home'
+            went = {'search': 'component=A%7C1', 'arrived': arrived}
+            st.session_state[utils._BROWSER_URL_KEY] = SimpleNamespace(went=went)
+            utils._use_browser_url()
+
+        at = AppTest.from_function(script, args=(arrived,))
+        at.run(timeout=30)
+
+        assert not at.exception
+        assert at.query_params == {'component': ['A|1']}
+        assert ('_last_rendered_page' in at.session_state) is not arrived
 
     def test_same_page_rerun_does_not_reinject(self):
         """A rerun that stays on the same page (typing in a filter, say)

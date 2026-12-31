@@ -191,29 +191,22 @@ class TestGetGroups:
         assert db_module.get_groups('All groups') == db_module.get_groups()
 
 
-class TestGetComponentDetail:
-    def test_returns_single_row_for_id(self, db_module):
-        df = db_module.get_component_detail('B2011')
-        assert len(df) == 1
-        assert df.iloc[0]['name'] == 'Curtain Wall'
-        assert df.iloc[0]['component_id'] == 'B.20.1.1'
-
-    def test_unknown_id_returns_empty(self, db_module):
-        df = db_module.get_component_detail('nope')
-        assert df.empty
-
-
 class TestGetComponentFragilityModels:
-    def test_returns_linked_models_with_component_type(self, db_module):
+    def test_returns_linked_models(self, db_module):
         df = db_module.get_component_fragility_models('B2011')
         assert df['Fragility Model ID'].tolist() == ['Smith-2020|M1']
-        assert df.iloc[0]['Component Type'] == 'Curtain Wall'
+
+    def test_number_of_damage_states_counts_the_curves(self, db_module):
+        # The models' linked observations must not multiply the count.
+        df = db_module.get_component_fragility_models('D4011')
+        counts = df.set_index('Fragility Model ID')['# Damage States']
+        assert counts.to_dict() == {'Lee-2022|M1': 2, 'Lee-2022|M2': 0}
 
     def test_number_of_specimens_counts_linked_specimens_once(self, db_module):
         # Lee-2022|M1 is linked to two observations of one specimen, and
         # Lee-2022|M2 to none.
         df = db_module.get_component_fragility_models('D4011')
-        counts = df.set_index('Fragility Model ID')['Number of Specimens']
+        counts = df.set_index('Fragility Model ID')['# Specimens']
         assert counts.to_dict() == {'Lee-2022|M1': 1, 'Lee-2022|M2': 0}
 
     def test_component_without_models_returns_empty(self, db_module):
@@ -296,16 +289,37 @@ class TestGetExperimentFragilityModels:
     def test_reverse_lookup_from_experiment(self, db_module):
         df = db_module.get_experiment_fragility_models('Smith-2020|S1|1|01')
         assert df['Fragility Model ID'].tolist() == ['Smith-2020|M1']
-        assert df.iloc[0]['Component Type'] == 'Curtain Wall'
 
-    def test_number_of_specimens_counts_linked_specimens_once(self, db_module):
+    def test_counts_specimens_and_damage_states_once(self, db_module):
         df = db_module.get_experiment_fragility_models('Lee-2022|S1|1|01')
         assert df['Fragility Model ID'].tolist() == ['Lee-2022|M1']
-        assert df.iloc[0]['Number of Specimens'] == 1
+        assert df.iloc[0]['# Specimens'] == 1
+        assert df.iloc[0]['# Damage States'] == 2
 
     def test_experiment_without_models_returns_empty(self, db_module):
         df = db_module.get_experiment_fragility_models('Jones-2021|S2|1|01')
         assert df.empty
+
+
+class TestGetComponentSpecimens:
+    def test_one_row_per_specimen_with_its_observations_counted(self, db_module):
+        # B2012's one specimen was tested twice and has three observations.
+        df = db_module.get_component_specimens('B2012')
+        assert df[['Specimen', '# Observations']].values.tolist() == [['S2', 3]]
+
+    @pytest.mark.parametrize(
+        'query', ['get_component_specimens', 'get_component_specimens_export']
+    )
+    def test_agrees_with_the_counts_in_the_component_list(self, db_module, query):
+        for _, row in db_module.get_components().iterrows():
+            df = getattr(db_module, query)(row['ID'])
+            assert len(df) == row['# Specimens']
+            assert df['# Observations'].sum() == row['# Observations']
+
+    def test_export_includes_citation_fields(self, db_module):
+        df = db_module.get_component_specimens_export('B2011')
+        assert {'author', 'year', 'title', 'csl_data'} <= set(df.columns)
+        assert df['Specimen ID'].is_unique
 
 
 class TestGetComponentExperiments:
@@ -316,6 +330,7 @@ class TestGetComponentExperiments:
             'Smith-2020|S3|1|01',
         ]
         assert df.iloc[0]['NISTIR Subelement'] == '1 - Exterior Wall Construction'
+        assert df.iloc[0]['Notes'] == 'Damage taken from Table 2'
 
 
 class TestGetComponentExperimentsExport:

@@ -1,30 +1,31 @@
 import pandas as pd
 import streamlit as st
 
-from utils import FIELD_HELP, clamp_cell, esc, fmt, header_span
+from utils import (
+    FIELD_HELP,
+    clamp_cell,
+    column_alignment,
+    esc,
+    has_values,
+    header_span,
+)
 
 _FM_COLUMN_WIDTHS = {
     'Fragility Model ID': 2.5,
-    'Component Type': 1.8,
     'Component Detail': 1.8,
     'Material': 1.3,
     'Size Class': 1.3,
-    'Component Description': 2.6,
-    'Number of Specimens': 1.3,
+    'Component Description': 2.9,
+    '# Damage States': 1.1,
+    '# Specimens': 1.35,
 }
 _FM_HEADER_HELP = {
     'Component Detail': FIELD_HELP['comp_detail'],
     'Material': FIELD_HELP['material'],
     'Size Class': FIELD_HELP['size_class'],
-    'Number of Specimens': FIELD_HELP['model_specimens'],
+    '# Damage States': FIELD_HELP['model_damage_states'],
+    '# Specimens': FIELD_HELP['model_specimens'],
 }
-
-
-def _has_values(series: pd.Series) -> bool:
-    """Whether at least one entry in ``series`` has a real (non-blank) value,
-    using the same notion of "blank" as the rest of the table (``fmt()``
-    turns ``None``/``NaN``/empty strings into '—')."""
-    return series.apply(fmt).ne('—').any()
 
 
 def render_fragility_models_table(
@@ -40,12 +41,16 @@ def render_fragility_models_table(
     on a given model, so each is only shown as a column when at least one row
     of ``df_fm`` actually has a value — an all-blank column would otherwise
     take up table width on every page for nothing."""
-    headers = ['Fragility Model ID', 'Component Type', 'Component Detail']
-    if _has_values(df_fm['Material']):
+    headers = ['Fragility Model ID', 'Component Detail']
+    if has_values(df_fm['Material']):
         headers.append('Material')
-    if _has_values(df_fm['Size Class']):
+    if has_values(df_fm['Size Class']):
         headers.append('Size Class')
-    headers += ['Component Description', 'Number of Specimens']
+    headers += [
+        'Component Description',
+        '# Damage States',
+        '# Specimens',
+    ]
     widths = [_FM_COLUMN_WIDTHS[h] for h in headers]
 
     h = st.columns(widths)
@@ -53,6 +58,7 @@ def render_fragility_models_table(
         col.markdown(
             header_span(label, _FM_HEADER_HELP.get(label)),
             unsafe_allow_html=True,
+            text_alignment=column_alignment(label),
         )
     st.markdown(
         "<hr style='margin:0.25rem 0 0.1rem;border:none;border-top:2px solid #e0e0e0;'>",
@@ -74,7 +80,6 @@ def render_fragility_models_table(
                 )
             values = [
                 esc(fmrow['Fragility Model ID']),
-                esc(fmrow['Component Type']),
                 esc(fmrow['Component Detail']),
             ]
             if 'Material' in headers:
@@ -83,11 +88,13 @@ def render_fragility_models_table(
                 values.append(esc(fmrow['Size Class']))
             values += [
                 clamp_cell(fmrow['Component Description']),
-                esc(fmrow['Number of Specimens']),
+                esc(fmrow['# Damage States']),
+                esc(fmrow['# Specimens']),
             ]
 
-            for ci, val in zip(c, values):
+            for ci, label, val in zip(c, headers, values):
                 ci.markdown(
                     f"<span style='font-size:0.88rem;'>{val}</span>",
                     unsafe_allow_html=True,
+                    text_alignment=column_alignment(label),
                 )

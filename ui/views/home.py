@@ -146,7 +146,7 @@ def render() -> None:
         """
         Use the **top navigation bar** to move between pages:
 
-        - **Component database** — browse, filter, and search all component types in the database.
+        - **Component database** — pick a component to see its tested specimens, the damage observed, and its fragility models.
         - **Compare fragilities** — plot two fragility models side by side.
         - **Data dictionary** — definitions and accepted values for every field.
         - **About NED** — this page; project overview and documentation.

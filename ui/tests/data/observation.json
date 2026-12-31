@@ -7,6 +7,7 @@
         "edp_value": 0.02,
         "label": "01",
         "legacy_ds_rank": 1,
+        "notes": "Damage taken from Table 2",
         "test": "Smith-2020|S1|1"
     },
     {

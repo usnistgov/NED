@@ -157,20 +157,6 @@ def resolve_group_filter(option: str) -> tuple[str | None, str | None]:
 
 
 @st.cache_data
-def get_component_detail(component_id: str) -> pd.DataFrame:
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            'SELECT id, name, component_id, major_group, "group", element, subelement '
-            'FROM ned_app_component WHERE id = ?',
-            conn,
-            params=(component_id,),
-        )
-    finally:
-        conn.close()
-
-
-@st.cache_data
 def get_component_fragility_models(component_id: str) -> pd.DataFrame:
     conn = _connect()
     try:
@@ -178,12 +164,16 @@ def get_component_fragility_models(component_id: str) -> pd.DataFrame:
             """
             SELECT
                 fm.fragility_model_id   AS "Fragility Model ID",
-                c.name                  AS "Component Type",
                 fm.comp_detail          AS "Component Detail",
                 fm.material             AS "Material",
                 fm.size_class           AS "Size Class",
                 fm.comp_description     AS "Component Description",
-                COUNT(DISTINCT e.specimen_id) AS "Number of Specimens"
+                (
+                    SELECT COUNT(DISTINCT fc.ds_rank)
+                    FROM ned_app_fragilitycurve fc
+                    WHERE fc.fragility_model_id = fm.fragility_model_id
+                )                       AS "# Damage States",
+                COUNT(DISTINCT e.specimen_id) AS "# Specimens"
             FROM ned_app_componentfragilitymodelbridge b
             JOIN ned_app_fragilitymodel fm ON fm.fragility_model_id = b.fragility_model_id
             JOIN ned_app_component c ON c.component_id = b.component_id
@@ -192,7 +182,7 @@ def get_component_fragility_models(component_id: str) -> pd.DataFrame:
             LEFT JOIN ned_app_observation_flat e
                    ON e.observation_id = efmb.observation_id
             WHERE c.id = ?
-            GROUP BY fm.fragility_model_id, c.name, fm.comp_detail, fm.material,
+            GROUP BY fm.fragility_model_id, fm.comp_detail, fm.material,
                      fm.size_class, fm.comp_description
             ORDER BY fm.fragility_model_id
             """,
@@ -406,6 +396,7 @@ def get_fragility_model_experiments(fragility_model_id: str) -> pd.DataFrame:
                 e.edp_value             AS "EDP Value",
                 e.ds_rank               AS "DS Rank",
                 e.ds_class              AS "DS Class",
+                e.notes                 AS "Notes",
                 e.reference_id          AS "Reference ID",
                 c.subelement            AS "NISTIR Subelement"
             FROM ned_app_observationfragilitymodelbridge b
@@ -510,6 +501,7 @@ def get_fragility_model_available_experiments(
                 e.edp_value             AS "EDP Value",
                 e.ds_rank               AS "DS Rank",
                 e.ds_class              AS "DS Class",
+                e.notes                 AS "Notes",
                 e.reference_id          AS "Reference ID",
                 c.subelement            AS "NISTIR Subelement"
             FROM ned_app_observation_flat e
@@ -604,36 +596,31 @@ def get_fragility_model_available_experiments_export(
 def get_experiment_fragility_models(experiment_id: str) -> pd.DataFrame:
     """Fragility models informed by an experiment, via the experiment–fragility
     model bridge — the reverse of ``get_fragility_model_experiments()``. Returns
-    the same summary fields (and "Number of Specimens" semantics — every distinct
+    the same summary fields (and "# Specimens" semantics — every distinct
     specimen linked to the model, not just this one) as the component
-    fragility-models table so the row rendering can be reused. A model can be
-    linked to more than one component (see ``get_component_for_fragility_model``),
-    so "Component Type" picks the first, by component id."""
+    fragility-models table so the row rendering can be reused."""
     conn = _connect()
     try:
         return pd.read_sql(
             """
             SELECT
                 fm.fragility_model_id   AS "Fragility Model ID",
-                (
-                    SELECT c.name
-                    FROM ned_app_componentfragilitymodelbridge cb
-                    JOIN ned_app_component c ON c.component_id = cb.component_id
-                    WHERE cb.fragility_model_id = fm.fragility_model_id
-                    ORDER BY c.id
-                    LIMIT 1
-                )                       AS "Component Type",
                 fm.comp_detail          AS "Component Detail",
                 fm.material             AS "Material",
                 fm.size_class           AS "Size Class",
                 fm.comp_description     AS "Component Description",
+                (
+                    SELECT COUNT(DISTINCT fc.ds_rank)
+                    FROM ned_app_fragilitycurve fc
+                    WHERE fc.fragility_model_id = fm.fragility_model_id
+                )                       AS "# Damage States",
                 (
                     SELECT COUNT(DISTINCT e.specimen_id)
                     FROM ned_app_observationfragilitymodelbridge efmb
                     JOIN ned_app_observation_flat e
                       ON e.observation_id = efmb.observation_id
                     WHERE efmb.fragility_model_id = fm.fragility_model_id
-                )                       AS "Number of Specimens"
+                )                       AS "# Specimens"
             FROM ned_app_observationfragilitymodelbridge b
             JOIN ned_app_fragilitymodel fm ON fm.fragility_model_id = b.fragility_model_id
             WHERE b.observation_id = ?
@@ -641,6 +628,78 @@ def get_experiment_fragility_models(experiment_id: str) -> pd.DataFrame:
             """,
             conn,
             params=(experiment_id,),
+        )
+    finally:
+        conn.close()
+
+
+@st.cache_data
+def get_component_specimens(component_id: str) -> pd.DataFrame:
+    """A component's specimens, one row each, for the specimens table."""
+    conn = _connect()
+    try:
+        return pd.read_sql(
+            """
+            SELECT
+                r.author || ', ' || r.year AS "Reference",
+                e.specimen              AS "Specimen",
+                e.location              AS "Location",
+                e.comp_detail           AS "Component Detail",
+                e.material              AS "Material",
+                e.size_class            AS "Size Class",
+                e.comp_description      AS "Component Description",
+                COUNT(*)                AS "# Observations"
+            FROM ned_app_observation_flat e
+            JOIN ned_app_component c ON c.component_id = e.component_id
+            JOIN ned_app_reference r ON r.reference_id = e.reference_id
+            WHERE c.id = ?
+            GROUP BY e.specimen_id
+            ORDER BY e.reference_id, e.specimen, e.specimen_id
+            """,
+            conn,
+            params=(component_id,),
+        )
+    finally:
+        conn.close()
+
+
+@st.cache_data
+def get_component_specimens_export(component_id: str) -> pd.DataFrame:
+    """A component's specimens with every field recorded for them, plus the
+    reference columns needed to build the citation ('author', 'year',
+    'title', 'csl_data')."""
+    conn = _connect()
+    try:
+        return pd.read_sql(
+            """
+            SELECT
+                e.specimen_id               AS "Specimen ID",
+                e.specimen                  AS "Specimen",
+                e.contributor               AS "Contributor",
+                e.location                  AS "Location",
+                e.governing_design_standard AS "Governing Design Standard",
+                e.design_objective          AS "Design Objective",
+                e.comp_detail               AS "Component Detail",
+                e.material                  AS "Material",
+                e.size_class                AS "Size Class",
+                e.comp_description          AS "Component Description",
+                sp.notes                    AS "Notes",
+                COUNT(*)                    AS "# Observations",
+                r.author                    AS "author",
+                r.year                      AS "year",
+                r.title                     AS "title",
+                r.csl_data                  AS "csl_data",
+                r.study_type                AS "Study Type"
+            FROM ned_app_observation_flat e
+            JOIN ned_app_specimen sp ON sp.specimen_id = e.specimen_id
+            JOIN ned_app_component c ON c.component_id = e.component_id
+            JOIN ned_app_reference r ON r.reference_id = e.reference_id
+            WHERE c.id = ?
+            GROUP BY e.specimen_id
+            ORDER BY e.reference_id, e.specimen, e.specimen_id
+            """,
+            conn,
+            params=(component_id,),
         )
     finally:
         conn.close()
@@ -673,6 +732,7 @@ def get_component_experiments(component_id: str) -> pd.DataFrame:
                 e.edp_value             AS "EDP Value",
                 e.ds_rank               AS "DS Rank",
                 e.ds_class              AS "DS Class",
+                e.notes                 AS "Notes",
                 e.reference_id          AS "Reference ID",
                 c.subelement            AS "NISTIR Subelement"
             FROM ned_app_observation_flat e

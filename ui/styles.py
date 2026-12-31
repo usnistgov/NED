@@ -44,12 +44,20 @@ html, body, [data-testid="stAppViewContainer"] {
 [data-testid="stMainBlockContainer"] {
     padding-top: 5rem;
 }
+/* These styles and the scripts in utils.py show nothing, but each would still
+   get a gap of its own above the page title. Scripts are the only thing the
+   app draws with st.iframe. Not `display: none`, so that they surely run. */
+[data-testid="stElementContainer"]:has(> [data-testid="stIFrame"]),
+[data-testid="stElementContainer"]:has([data-testid="stMarkdownContainer"] > style) {
+    position: absolute;
+}
 
 /* ── Main header area ── */
 .ned-header h1 {
     font-size: 1.75rem;
     font-weight: 700;
     color: #1a1a2e;
+    padding-top: 0;
     margin-bottom: 0.15rem;
 }
 .ned-header p {
@@ -176,7 +184,8 @@ div[data-testid="stSelectbox"] > div {
    button. `st.columns()` renders as one flex box per row, so shading the
    row container's own background on hover paints continuously behind the
    inter-column gaps too, with no seam at the column boundaries. The row's
-   actual navigation is still a real st.page_link anchor — kept for the same
+   actual navigation is still a real st.page_link anchor (a st.button in the
+   component list, which opens on the page it is on) — kept for the same
    single-history-entry navigation and scroll-restore reasons as the Back
    links above — just visually hidden (not `display:none`, which would drop
    it from the tab order) and reached by anywhere-in-row clicks via the
@@ -195,7 +204,9 @@ div[data-testid="stSelectbox"] > div {
     cursor: pointer;
 }
 [class*="st-key-row-"]
-    div[data-testid="stElementContainer"]:has(a[data-testid="stPageLink-NavLink"]) {
+    div[data-testid="stElementContainer"]:has(
+        a[data-testid="stPageLink-NavLink"], button
+    ) {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -205,6 +216,48 @@ div[data-testid="stSelectbox"] > div {
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+}
+
+/* ── Component list ── */
+/* The list scrolls in a box of fixed height (components.py), so its header row
+   is pinned to the top of the box and the rows sit closer together than in the
+   full-page tables. */
+.st-key-component-list {
+    gap: 0;
+    padding-top: 0;
+}
+/* Streamlit wraps the header row in a box of its own size, so that box is the
+   one that has to stick. */
+.st-key-component-list > :has(> .st-key-component-list-header) {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.st-key-component-list-header {
+    padding: 0.6rem 0.5rem 0.4rem;
+    background-color: #ffffff;
+    border-bottom: 2px solid #e0e0e0;
+}
+.st-key-component-list [class*="st-key-row-"] {
+    padding: 0.35rem 0.5rem;
+}
+.st-key-component-list .st-key-row-comp-selected,
+.st-key-component-list .st-key-row-comp-selected:hover {
+    background-color: rgba(28, 98, 185, 0.12);
+    box-shadow: inset 3px 0 0 rgb(28, 98, 185);
+}
+
+/* The button of the records being shown, in the blue of the picked row above
+   it rather than Streamlit's red. */
+.st-key-record-buttons button[kind="primary"],
+.st-key-record-buttons button[kind="primary"]:hover {
+    background-color: rgb(28, 98, 185);
+    border-color: rgb(28, 98, 185);
+}
+
+/* Has a script but nothing to show; see follow_browser_url in utils.py. */
+.st-key-browser-url {
+    display: none;
 }
 
 /* ── Component detail attribute grid ── */
