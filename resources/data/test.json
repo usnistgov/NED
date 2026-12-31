@@ -11669,5 +11669,148 @@
         "specimen": "Zhang_StairSlidingJoint-2024|TS",
         "test_order": null,
         "test_type": "Quasi-static Cyclic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.82 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config17._Specimen_37",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.81 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config18._Specimen_38",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.81 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config19._Specimen_39",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.80 g peak floor acceleration",
+        "prior_damage": "Damage from earlier tests that the report does not identify: it states that every bookshelf wall that failed was a specimen previously used for other tests.",
+        "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+        "specimen": "Davies-2011|Config20._Specimen_40",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.81 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config20._Specimen_41",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.80 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config21._Specimen_42",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "The report identifies this test as 43.",
+        "peak_test_amplitude": "0.81 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config20._Specimen_43",
+        "test_order": 1,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "b",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "The report identifies this test as 43b. It is a retest of the repaired wall.",
+        "peak_test_amplitude": "0.80 g peak floor acceleration",
+        "prior_damage": "Damage from test a: screws pulled out from gypsum-to-stud connections, a horizontal crack along a gypsum board joint and damage along the top end of cornerbeads.",
+        "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+        "specimen": "Davies-2011|Config20._Specimen_43",
+        "test_order": 2,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "The report identifies this test as 44.",
+        "peak_test_amplitude": "0.81 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config21._Specimen_44",
+        "test_order": 1,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "b",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "The report identifies this test as 44b. It is a retest of the repaired wall.",
+        "peak_test_amplitude": "0.81 g peak floor acceleration",
+        "prior_damage": "Damage from test a: crushing of gypsum boards around the fence-staple ceiling connectors, damage at the top and bottom ends of cornerbeads and screws pulled out from gypsum-to-stud connections.",
+        "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+        "specimen": "Davies-2011|Config21._Specimen_44",
+        "test_order": 2,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.79 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config19._Specimen_45",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.72 g peak floor acceleration",
+        "prior_damage": "",
+        "prior_damage_repaired": "",
+        "specimen": "Davies-2011|Config21._Specimen_46",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
+    },
+    {
+        "label": "a",
+        "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+        "notes": "",
+        "peak_test_amplitude": "0.78 g peak floor acceleration",
+        "prior_damage": "Damage from earlier tests that the report does not identify: it states that every bookshelf wall that failed was a specimen previously used for other tests.",
+        "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+        "specimen": "Davies-2011|Config19._Specimen_47",
+        "test_order": null,
+        "test_type": "Dynamic, uniaxial"
     }
 ]

@@ -330,8 +330,8 @@
           ]
         ]
       },
-      "note": "Davies, R., Retamales, R., Mosqueda, G., and Filiatrault, A. (2012) Experimental Seismic Evaluation, Model Parameterization, and Effects of Cold-formed Steel-framed Gypsum Partition Walls on the Seismic Performance of an Essential Facility. NEES Nonstructural Technical Report MCEER-11-0005, October 12, 2011.",
-      "publisher": "October 12",
+      "note": "Davies, R., Retamales, R., Mosqueda, G., and Filiatrault, A. (2011) Experimental Seismic Evaluation, Model Parameterization, and Effects of Cold-formed Steel-framed Gypsum Partition Walls on the Seismic Performance of an Essential Facility. NEES Nonstructural Technical Report MCEER-11-0005, October 12, 2011.",
+      "publisher": "MCEER, University at Buffalo, State University of New York",
       "title": "Experimental Seismic Evaluation, Model Parameterization, and Effects of Cold-Formed Steel-Framed Gypsum Partition Walls on the Seismic Performance of an Essential Facility",
       "type": "report"
     }
@@ -1537,6 +1537,7 @@
           "given": "Raffaele"
         }
       ],
+      "container-title": "Earthquake Engineering & Structural Dynamics",
       "issued": {
         "date-parts": [
           [
@@ -55792,6 +55793,292 @@
   }
 },
 {
+  "model": "ned_app.observation",
+  "pk": 2405,
+  "fields": {
+    "observation_id": "Davies-2011|Config17._Specimen_37|a|01",
+    "ds_description": "Minor damage at the top end of cornerbeads and crushing of the corners of the return walls; screws pulled out from wallboard-to-stud connections",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.820000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031900",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 2.50 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config17._Specimen_37|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2406,
+  "fields": {
+    "observation_id": "Davies-2011|Config18._Specimen_38|a|01",
+    "ds_description": "Most screws connecting the top row of gypsum boards to studs pulled out",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031900",
+    "legacy_ds_rank": null,
+    "ds_class": "Inconsequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.73 g; peak specimen acceleration 2.86 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config18._Specimen_38|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2407,
+  "fields": {
+    "observation_id": "Davies-2011|Config19._Specimen_39|a|01",
+    "ds_description": "Bending of boundary studs and damage along the top portion of cornerbeads; screws pulled out from gypsum-to-stud connections; bookshelf connectors needed tightening",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.032200",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 4.11 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config19._Specimen_39|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2408,
+  "fields": {
+    "observation_id": "Davies-2011|Config20._Specimen_40|a|01",
+    "ds_description": "Collapse of wall with attached bookshelf",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.800000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.004300",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.76 g; peak specimen acceleration 2.71 g. The wall collapsed.",
+    "test": "Davies-2011|Config20._Specimen_40|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2409,
+  "fields": {
+    "observation_id": "Davies-2011|Config20._Specimen_41|a|01",
+    "ds_description": "Screws pulled out from gypsum-to-stud connections; horizontal crack along a gypsum board joint; damage along the top end of cornerbeads; bookshelf connectors needed tightening",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031400",
+    "legacy_ds_rank": null,
+    "ds_class": "Inconsequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 2.60 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config20._Specimen_41|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2410,
+  "fields": {
+    "observation_id": "Davies-2011|Config21._Specimen_42|a|01",
+    "ds_description": "Crushing of gypsum boards around the fence-staple ceiling connectors; damage at the top and bottom ends of cornerbeads; screws pulled out from gypsum-to-stud connections",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.800000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031400",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.74 g; peak specimen acceleration 2.06 g. The ceiling connectors survived this demand.",
+    "test": "Davies-2011|Config21._Specimen_42|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2411,
+  "fields": {
+    "observation_id": "Davies-2011|Config20._Specimen_43|a|01",
+    "ds_description": "Screws pulled out from gypsum-to-stud connections; horizontal crack along a gypsum board joint; damage along the top end of cornerbeads; bookshelf connectors needed tightening",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031500",
+    "legacy_ds_rank": null,
+    "ds_class": "Inconsequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 2.04 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config20._Specimen_43|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2412,
+  "fields": {
+    "observation_id": "Davies-2011|Config20._Specimen_43|b|01",
+    "ds_description": "Collapse of wall with attached bookshelf",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.800000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.003600",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.70 g; peak specimen acceleration 1.39 g. The wall collapsed.",
+    "test": "Davies-2011|Config20._Specimen_43|b",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2413,
+  "fields": {
+    "observation_id": "Davies-2011|Config21._Specimen_44|a|01",
+    "ds_description": "Crushing of gypsum boards around the fence-staple ceiling connectors; damage at the top and bottom ends of cornerbeads; screws pulled out from gypsum-to-stud connections",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031500",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.75 g; peak specimen acceleration 1.44 g. The ceiling connectors survived this demand.",
+    "test": "Davies-2011|Config21._Specimen_44|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2414,
+  "fields": {
+    "observation_id": "Davies-2011|Config21._Specimen_44|b|01",
+    "ds_description": "Equivalent ceiling completely detached from the partition wall after failure of the fence-staple connectors",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.810000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031500",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.73 g; peak specimen acceleration 2.00 g. The ceiling connectors failed.",
+    "test": "Davies-2011|Config21._Specimen_44|b",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2415,
+  "fields": {
+    "observation_id": "Davies-2011|Config19._Specimen_45|a|01",
+    "ds_description": "Bending of boundary studs and damage along the top portion of cornerbeads; screws pulled out from gypsum-to-stud connections; bookshelf connectors needed tightening",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.790000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.031600",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.72 g; peak specimen acceleration 1.72 g. The wall survived this demand without collapse.",
+    "test": "Davies-2011|Config19._Specimen_45|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2416,
+  "fields": {
+    "observation_id": "Davies-2011|Config21._Specimen_46|a|01",
+    "ds_description": "Equivalent ceiling completely detached from the partition wall after failure of the fence-staple connectors",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.720000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.002400",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.60 g; peak specimen acceleration 1.73 g. The ceiling connectors failed.",
+    "test": "Davies-2011|Config21._Specimen_46|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
+  "model": "ned_app.observation",
+  "pk": 2417,
+  "fields": {
+    "observation_id": "Davies-2011|Config19._Specimen_47|a|01",
+    "ds_description": "Collapse of wall with attached bookshelf",
+    "legacy_prior_damage": "",
+    "legacy_prior_damage_repaired": "",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g",
+    "edp_value": "0.780000",
+    "alt_edp_metric": "Story Drift Ratio",
+    "alt_edp_unit": "Ratio",
+    "alt_edp_value": "0.003900",
+    "legacy_ds_rank": null,
+    "ds_class": "Consequential",
+    "notes": "Table 4-4: peak spectral acceleration 4.71 g; peak specimen acceleration 2.09 g. The wall collapsed.",
+    "test": "Davies-2011|Config19._Specimen_47|a",
+    "label": "01",
+    "damage_location": ""
+  }
+},
+{
   "model": "ned_app.fragilitymodel",
   "pk": 1,
   "fields": {
@@ -65203,6 +65490,60 @@
     "source": "FEMA P-58",
     "edp_metric": "Story Drift Ratio",
     "edp_unit": "Ratio"
+  }
+},
+{
+  "model": "ned_app.fragilitymodel",
+  "pk": 524,
+  "fields": {
+    "fragility_model_id": "Pali-2018|all_specimens",
+    "reference": "Pali-2018",
+    "model_id": "all_specimens",
+    "p58_fragility": "",
+    "comp_detail": "",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "comp_description": "All specimens: type 1 and type 2 indoor partition walls, with fixed and sliding connections, pooled into one group",
+    "contributor": "NIST",
+    "source": "Literature",
+    "edp_metric": "Story Drift Ratio",
+    "edp_unit": "Ratio"
+  }
+},
+{
+  "model": "ned_app.fragilitymodel",
+  "pk": 525,
+  "fields": {
+    "fragility_model_id": "Davies-2011|0",
+    "reference": "Davies-2011",
+    "model_id": "0",
+    "p58_fragility": "",
+    "comp_detail": "",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "comp_description": "All specimen data: Specimens 1-10, 17-28 and 31-36, tested in-plane quasi-statically; the in-plane dynamic Specimens 11-16 and 29-30 are excluded",
+    "contributor": "NIST",
+    "source": "Literature",
+    "edp_metric": "Story Drift Ratio",
+    "edp_unit": "Ratio"
+  }
+},
+{
+  "model": "ned_app.fragilitymodel",
+  "pk": 526,
+  "fields": {
+    "fragility_model_id": "Davies-2011|0_accel",
+    "reference": "Davies-2011",
+    "model_id": "0_accel",
+    "p58_fragility": "",
+    "comp_detail": "Full height - Slip track",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "comp_description": "All acceleration sensitive walls tested out-of-plane: Specimens 37-47 (13 tests, including the refurbished retests of Specimens 43 and 44)",
+    "contributor": "NIST",
+    "source": "Literature",
+    "edp_metric": "Peak Floor Acceleration, horizontal",
+    "edp_unit": "g"
   }
 },
 {
@@ -76638,6 +76979,5630 @@
   }
 },
 {
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1430,
+  "fields": {
+    "observation": "Davies-2011|Config17._Specimen_37|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1431,
+  "fields": {
+    "observation": "Davies-2011|Config18._Specimen_38|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1432,
+  "fields": {
+    "observation": "Davies-2011|Config19._Specimen_39|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1433,
+  "fields": {
+    "observation": "Davies-2011|Config20._Specimen_40|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1434,
+  "fields": {
+    "observation": "Davies-2011|Config20._Specimen_41|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1435,
+  "fields": {
+    "observation": "Davies-2011|Config21._Specimen_42|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1436,
+  "fields": {
+    "observation": "Davies-2011|Config20._Specimen_43|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1437,
+  "fields": {
+    "observation": "Davies-2011|Config20._Specimen_43|b|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1438,
+  "fields": {
+    "observation": "Davies-2011|Config21._Specimen_44|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1439,
+  "fields": {
+    "observation": "Davies-2011|Config21._Specimen_44|b|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1440,
+  "fields": {
+    "observation": "Davies-2011|Config19._Specimen_45|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1441,
+  "fields": {
+    "observation": "Davies-2011|Config21._Specimen_46|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1442,
+  "fields": {
+    "observation": "Davies-2011|Config19._Specimen_47|a|01",
+    "fragility_model": "Davies-2011|0_accel"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1443,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|06",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1444,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|01",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1445,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|02",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1446,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|03",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1447,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|04",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1448,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|05",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1449,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|03",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1450,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|04",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1451,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|02",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1452,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|06",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1453,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|01",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1454,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|05",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1455,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|02",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1456,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|05",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1457,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|01",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1458,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|04",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1459,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|03",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1460,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|03",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1461,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|06",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1462,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|01",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1463,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|02",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1464,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|04",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1465,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|05",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1466,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|05",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1467,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|01",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1468,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|02",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1469,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|03",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1470,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|04",
+    "fragility_model": "Davies-2011|1a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1471,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|07",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1472,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|01",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1473,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|04",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1474,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|02",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1475,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|03",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1476,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|05",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1477,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|06",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1478,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|02",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1479,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|04",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1480,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|05",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1481,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|06",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1482,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|01",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1483,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|03",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1484,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|02",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1485,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|04",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1486,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|05",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1487,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|06",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1488,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|01",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1489,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|03",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1490,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|02",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1491,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|03",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1492,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|06",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1493,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|01",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1494,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|04",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1495,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|05",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1496,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|07",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1497,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|08",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1498,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|01",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1499,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|02",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1500,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|03",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1501,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|04",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1502,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|05",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1503,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|06",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1504,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|07",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1505,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|08",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1506,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|09",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1507,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|01",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1508,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|02",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1509,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|03",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1510,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|04",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1511,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|05",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1512,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|06",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1513,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|07",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1514,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|02",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1515,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|03",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1516,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|04",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1517,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|05",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1518,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|06",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1519,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|01",
+    "fragility_model": "Davies-2011|1b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1520,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1521,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1522,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1523,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1524,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1525,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1526,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1527,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1528,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1529,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1530,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1531,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1532,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1533,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1534,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1535,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1536,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1537,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|07",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1538,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1539,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1540,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1541,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1542,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1543,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1544,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1545,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1546,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1547,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1548,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1549,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1550,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1551,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1552,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1553,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1554,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1555,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1556,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1557,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1558,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1559,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1560,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1561,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1562,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|07",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1563,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|08",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1564,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1565,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1566,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1567,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1568,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1569,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1570,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|07",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1571,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|08",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1572,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|09",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1573,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1574,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1575,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1576,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1577,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1578,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1579,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|07",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1580,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1581,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1582,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1583,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1584,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1585,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1586,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1587,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|06",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1588,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1589,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1590,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1591,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1592,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|05",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1593,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|01",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1594,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|02",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1595,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|03",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1596,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|04",
+    "fragility_model": "Davies-2011|1c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1597,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|04",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1598,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|05",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1599,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|06",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1600,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|07",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1601,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|01",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1602,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|02",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1603,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|01",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1604,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|02",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1605,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|03",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1606,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|04",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1607,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|04",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1608,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|05",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1609,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|03",
+    "fragility_model": "Davies-2011|2a"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1610,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|05",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1611,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|07",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1612,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|08",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1613,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|02",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1614,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|03",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1615,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|04",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1616,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|06",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1617,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|09",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1618,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|01",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1619,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|01",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1620,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|02",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1621,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|04",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1622,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|05",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1623,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|06",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1624,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|07",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1625,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|08",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1626,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|09",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1627,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|10",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1628,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|03",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1629,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|06",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1630,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|09",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1631,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|03",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1632,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|04",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1633,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|08",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1634,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|01",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1635,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|05",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1636,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|07",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1637,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|02",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1638,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|01",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1639,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|03",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1640,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|05",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1641,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|06",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1642,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|04",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1643,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|08",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1644,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|02",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1645,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|07",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1646,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|05",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1647,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|10",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1648,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|03",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1649,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|02",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1650,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|06",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1651,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|01",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1652,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|04",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1653,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|07",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1654,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|08",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1655,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|09",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1656,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|09",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1657,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|02",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1658,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|04",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1659,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|05",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1660,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|06",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1661,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|08",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1662,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|01",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1663,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|03",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1664,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|07",
+    "fragility_model": "Davies-2011|2b"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1665,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1666,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|05",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1667,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|06",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1668,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|07",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1669,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1670,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1671,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1672,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1673,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1674,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1675,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1676,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1677,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|05",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1678,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1679,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1680,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1681,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|05",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1682,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|07",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1683,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|08",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1684,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1685,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1686,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1687,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|06",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1688,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|09",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1689,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1690,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1691,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1692,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1693,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|05",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1694,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|06",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1695,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|07",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1696,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|08",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1697,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|09",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1698,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|10",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1699,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1700,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|06",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1701,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|09",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1702,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1703,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1704,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|08",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1705,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1706,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|05",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1707,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|07",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1708,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1709,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1710,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1711,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|05",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1712,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|06",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1713,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1714,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|08",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1715,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1716,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|07",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1717,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|05",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1718,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|10",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1719,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1720,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1721,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|06",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1722,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1723,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1724,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|07",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1725,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|08",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1726,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|09",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1727,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|09",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1728,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|02",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1729,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|04",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1730,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|05",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1731,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|06",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1732,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|08",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1733,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|01",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1734,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|03",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1735,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|07",
+    "fragility_model": "Davies-2011|2c"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1736,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_17|a|01",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1737,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_17|a|02",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1738,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_17|a|03",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1739,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_17|a|04",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1740,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_18|a|01",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1741,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_18|a|02",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1742,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_18|a|03",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1743,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_18|a|04",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1744,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|01",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1745,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|02",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1746,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|03",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1747,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|04",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1748,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|05",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1749,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|06",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1750,
+  "fields": {
+    "observation": "Davies-2011|Config22._Specimen_48|a|01",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1751,
+  "fields": {
+    "observation": "Davies-2011|Config22._Specimen_48|a|02",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1752,
+  "fields": {
+    "observation": "Davies-2011|Config22._Specimen_49|a|02",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1753,
+  "fields": {
+    "observation": "Davies-2011|Config22._Specimen_49|a|01",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1754,
+  "fields": {
+    "observation": "Davies-2011|Config22._Specimen_50|a|01",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1755,
+  "fields": {
+    "observation": "Davies-2011|Config22._Specimen_50|a|02",
+    "fragility_model": "Davies-2011|3"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1756,
+  "fields": {
+    "observation": "Davies-2011|Config13._Specimen_33|a|01",
+    "fragility_model": "Davies-2011|4"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1757,
+  "fields": {
+    "observation": "Davies-2011|Config13._Specimen_33|a|02",
+    "fragility_model": "Davies-2011|4"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1758,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|07",
+    "fragility_model": "Davies-2011|4"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1759,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|01",
+    "fragility_model": "Davies-2011|4"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1760,
+  "fields": {
+    "observation": "Davies-2011|Config15._Specimen_35|a|01",
+    "fragility_model": "Davies-2011|4"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1761,
+  "fields": {
+    "observation": "Davies-2011|Config16._Specimen_36|a|01",
+    "fragility_model": "Davies-2011|4"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1762,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1763,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1764,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1765,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1766,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1767,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_1|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1768,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1769,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1770,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1771,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1772,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1773,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_2|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1774,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1775,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1776,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1777,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1778,
+  "fields": {
+    "observation": "Davies-2011|Config1._Specimen_3|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1779,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1780,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1781,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1782,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1783,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1784,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1785,
+  "fields": {
+    "observation": "Davies-2011|Config2._Specimen_4|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1786,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1787,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1788,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1789,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1790,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1791,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_5|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1792,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1793,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1794,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1795,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1796,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1797,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_6|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1798,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1799,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1800,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1801,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1802,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1803,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1804,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1805,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_7|a|08",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1806,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1807,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1808,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1809,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1810,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1811,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1812,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1813,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|08",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1814,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_8|a|09",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1815,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1816,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1817,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1818,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1819,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1820,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1821,
+  "fields": {
+    "observation": "Davies-2011|Config4._Specimen_9|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1822,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1823,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1824,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1825,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1826,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1827,
+  "fields": {
+    "observation": "Davies-2011|Config3._Specimen_10|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1828,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_17|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1829,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_17|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1830,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_17|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1831,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_17|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1832,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_18|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1833,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_18|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1834,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_18|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1835,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_18|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1836,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1837,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1838,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1839,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1840,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1841,
+  "fields": {
+    "observation": "Davies-2011|Config7._Specimen_19|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1842,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1843,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1844,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1845,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1846,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1847,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1848,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_20|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1849,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1850,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1851,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1852,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_21|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1853,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1854,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1855,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1856,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1857,
+  "fields": {
+    "observation": "Davies-2011|Config8._Specimen_22|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1858,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1859,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1860,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|08",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1861,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1862,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1863,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1864,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1865,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|09",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1866,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_23|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1867,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1868,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1869,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1870,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1871,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1872,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1873,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|08",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1874,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|09",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1875,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|10",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1876,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_24|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1877,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1878,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|09",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1879,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1880,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1881,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|08",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1882,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1883,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1884,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1885,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_25|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1886,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1887,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1888,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1889,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1890,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1891,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|08",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1892,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1893,
+  "fields": {
+    "observation": "Davies-2011|Config9._Specimen_26|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1894,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1895,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|10",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1896,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1897,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1898,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1899,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1900,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1901,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1902,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|08",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1903,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_27|a|09",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1904,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|09",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1905,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1906,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1907,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1908,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1909,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|08",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1910,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1911,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1912,
+  "fields": {
+    "observation": "Davies-2011|Config10._Specimen_28|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1913,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1914,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1915,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1916,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1917,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1918,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_31|1|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1919,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1920,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1921,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1922,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1923,
+  "fields": {
+    "observation": "Davies-2011|Config12._Specimen_32|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1924,
+  "fields": {
+    "observation": "Davies-2011|Config13._Specimen_33|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1925,
+  "fields": {
+    "observation": "Davies-2011|Config13._Specimen_33|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1926,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|07",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1927,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1928,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1929,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1930,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1931,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1932,
+  "fields": {
+    "observation": "Davies-2011|Config14._Specimen_34|a|06",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1933,
+  "fields": {
+    "observation": "Davies-2011|Config15._Specimen_35|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1934,
+  "fields": {
+    "observation": "Davies-2011|Config16._Specimen_36|a|01",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1935,
+  "fields": {
+    "observation": "Davies-2011|Config16._Specimen_36|a|02",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1936,
+  "fields": {
+    "observation": "Davies-2011|Config16._Specimen_36|a|03",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1937,
+  "fields": {
+    "observation": "Davies-2011|Config16._Specimen_36|a|04",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1938,
+  "fields": {
+    "observation": "Davies-2011|Config16._Specimen_36|a|05",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1939,
+  "fields": {
+    "observation": "Pali-2018|1|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1940,
+  "fields": {
+    "observation": "Pali-2018|1|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1941,
+  "fields": {
+    "observation": "Pali-2018|1|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1942,
+  "fields": {
+    "observation": "Pali-2018|1|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1943,
+  "fields": {
+    "observation": "Pali-2018|1|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1944,
+  "fields": {
+    "observation": "Pali-2018|1|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1945,
+  "fields": {
+    "observation": "Pali-2018|1|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1946,
+  "fields": {
+    "observation": "Pali-2018|1|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1947,
+  "fields": {
+    "observation": "Pali-2018|1|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1948,
+  "fields": {
+    "observation": "Pali-2018|1|a|10",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1949,
+  "fields": {
+    "observation": "Pali-2018|1|a|11",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1950,
+  "fields": {
+    "observation": "Pali-2018|2|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1951,
+  "fields": {
+    "observation": "Pali-2018|2|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1952,
+  "fields": {
+    "observation": "Pali-2018|2|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1953,
+  "fields": {
+    "observation": "Pali-2018|2|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1954,
+  "fields": {
+    "observation": "Pali-2018|2|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1955,
+  "fields": {
+    "observation": "Pali-2018|2|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1956,
+  "fields": {
+    "observation": "Pali-2018|2|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1957,
+  "fields": {
+    "observation": "Pali-2018|2|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1958,
+  "fields": {
+    "observation": "Pali-2018|2|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1959,
+  "fields": {
+    "observation": "Pali-2018|2|a|10",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1960,
+  "fields": {
+    "observation": "Pali-2018|3|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1961,
+  "fields": {
+    "observation": "Pali-2018|3|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1962,
+  "fields": {
+    "observation": "Pali-2018|3|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1963,
+  "fields": {
+    "observation": "Pali-2018|3|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1964,
+  "fields": {
+    "observation": "Pali-2018|3|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1965,
+  "fields": {
+    "observation": "Pali-2018|3|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1966,
+  "fields": {
+    "observation": "Pali-2018|3|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1967,
+  "fields": {
+    "observation": "Pali-2018|3|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1968,
+  "fields": {
+    "observation": "Pali-2018|3|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1969,
+  "fields": {
+    "observation": "Pali-2018|3|a|10",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1970,
+  "fields": {
+    "observation": "Pali-2018|4|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1971,
+  "fields": {
+    "observation": "Pali-2018|4|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1972,
+  "fields": {
+    "observation": "Pali-2018|4|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1973,
+  "fields": {
+    "observation": "Pali-2018|4|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1974,
+  "fields": {
+    "observation": "Pali-2018|4|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1975,
+  "fields": {
+    "observation": "Pali-2018|4|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1976,
+  "fields": {
+    "observation": "Pali-2018|4|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1977,
+  "fields": {
+    "observation": "Pali-2018|4|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1978,
+  "fields": {
+    "observation": "Pali-2018|4|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1979,
+  "fields": {
+    "observation": "Pali-2018|5|a|01",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1980,
+  "fields": {
+    "observation": "Pali-2018|5|a|02",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1981,
+  "fields": {
+    "observation": "Pali-2018|5|a|03",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1982,
+  "fields": {
+    "observation": "Pali-2018|5|a|04",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1983,
+  "fields": {
+    "observation": "Pali-2018|5|a|05",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1984,
+  "fields": {
+    "observation": "Pali-2018|5|a|06",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1985,
+  "fields": {
+    "observation": "Pali-2018|5|a|07",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1986,
+  "fields": {
+    "observation": "Pali-2018|5|a|08",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1987,
+  "fields": {
+    "observation": "Pali-2018|5|a|09",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1988,
+  "fields": {
+    "observation": "Pali-2018|5|a|10",
+    "fragility_model": "Pali-2018|type1_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1989,
+  "fields": {
+    "observation": "Pali-2018|6|a|01",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1990,
+  "fields": {
+    "observation": "Pali-2018|6|a|02",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1991,
+  "fields": {
+    "observation": "Pali-2018|6|a|03",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1992,
+  "fields": {
+    "observation": "Pali-2018|6|a|04",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1993,
+  "fields": {
+    "observation": "Pali-2018|6|a|05",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1994,
+  "fields": {
+    "observation": "Pali-2018|6|a|06",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1995,
+  "fields": {
+    "observation": "Pali-2018|6|a|07",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1996,
+  "fields": {
+    "observation": "Pali-2018|7|a|01",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1997,
+  "fields": {
+    "observation": "Pali-2018|7|a|02",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1998,
+  "fields": {
+    "observation": "Pali-2018|7|a|03",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 1999,
+  "fields": {
+    "observation": "Pali-2018|7|a|04",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2000,
+  "fields": {
+    "observation": "Pali-2018|7|a|05",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2001,
+  "fields": {
+    "observation": "Pali-2018|8|a|01",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2002,
+  "fields": {
+    "observation": "Pali-2018|8|a|02",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2003,
+  "fields": {
+    "observation": "Pali-2018|8|a|03",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2004,
+  "fields": {
+    "observation": "Pali-2018|8|a|04",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2005,
+  "fields": {
+    "observation": "Pali-2018|8|a|05",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2006,
+  "fields": {
+    "observation": "Pali-2018|8|a|06",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2007,
+  "fields": {
+    "observation": "Pali-2018|8|a|07",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2008,
+  "fields": {
+    "observation": "Pali-2018|8|a|08",
+    "fragility_model": "Pali-2018|type1_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2009,
+  "fields": {
+    "observation": "Pali-2018|9|a|01",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2010,
+  "fields": {
+    "observation": "Pali-2018|9|a|02",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2011,
+  "fields": {
+    "observation": "Pali-2018|9|a|03",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2012,
+  "fields": {
+    "observation": "Pali-2018|9|a|04",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2013,
+  "fields": {
+    "observation": "Pali-2018|9|a|05",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2014,
+  "fields": {
+    "observation": "Pali-2018|9|a|06",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2015,
+  "fields": {
+    "observation": "Pali-2018|9|a|07",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2016,
+  "fields": {
+    "observation": "Pali-2018|10|a|01",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2017,
+  "fields": {
+    "observation": "Pali-2018|10|a|02",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2018,
+  "fields": {
+    "observation": "Pali-2018|10|a|03",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2019,
+  "fields": {
+    "observation": "Pali-2018|10|a|04",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2020,
+  "fields": {
+    "observation": "Pali-2018|10|a|05",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2021,
+  "fields": {
+    "observation": "Pali-2018|10|a|06",
+    "fragility_model": "Pali-2018|type2_fixed"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2022,
+  "fields": {
+    "observation": "Pali-2018|11|a|01",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2023,
+  "fields": {
+    "observation": "Pali-2018|11|a|02",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2024,
+  "fields": {
+    "observation": "Pali-2018|11|a|03",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2025,
+  "fields": {
+    "observation": "Pali-2018|11|a|04",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2026,
+  "fields": {
+    "observation": "Pali-2018|11|a|05",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2027,
+  "fields": {
+    "observation": "Pali-2018|11|a|06",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2028,
+  "fields": {
+    "observation": "Pali-2018|11|a|07",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2029,
+  "fields": {
+    "observation": "Pali-2018|12|a|01",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2030,
+  "fields": {
+    "observation": "Pali-2018|12|a|02",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2031,
+  "fields": {
+    "observation": "Pali-2018|12|a|03",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2032,
+  "fields": {
+    "observation": "Pali-2018|12|a|04",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2033,
+  "fields": {
+    "observation": "Pali-2018|12|a|05",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2034,
+  "fields": {
+    "observation": "Pali-2018|12|a|06",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2035,
+  "fields": {
+    "observation": "Pali-2018|12|a|07",
+    "fragility_model": "Pali-2018|type2_sliding"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2036,
+  "fields": {
+    "observation": "Pali-2018|1|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2037,
+  "fields": {
+    "observation": "Pali-2018|1|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2038,
+  "fields": {
+    "observation": "Pali-2018|1|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2039,
+  "fields": {
+    "observation": "Pali-2018|1|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2040,
+  "fields": {
+    "observation": "Pali-2018|1|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2041,
+  "fields": {
+    "observation": "Pali-2018|1|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2042,
+  "fields": {
+    "observation": "Pali-2018|1|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2043,
+  "fields": {
+    "observation": "Pali-2018|1|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2044,
+  "fields": {
+    "observation": "Pali-2018|1|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2045,
+  "fields": {
+    "observation": "Pali-2018|1|a|10",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2046,
+  "fields": {
+    "observation": "Pali-2018|1|a|11",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2047,
+  "fields": {
+    "observation": "Pali-2018|2|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2048,
+  "fields": {
+    "observation": "Pali-2018|2|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2049,
+  "fields": {
+    "observation": "Pali-2018|2|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2050,
+  "fields": {
+    "observation": "Pali-2018|2|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2051,
+  "fields": {
+    "observation": "Pali-2018|2|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2052,
+  "fields": {
+    "observation": "Pali-2018|2|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2053,
+  "fields": {
+    "observation": "Pali-2018|2|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2054,
+  "fields": {
+    "observation": "Pali-2018|2|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2055,
+  "fields": {
+    "observation": "Pali-2018|2|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2056,
+  "fields": {
+    "observation": "Pali-2018|2|a|10",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2057,
+  "fields": {
+    "observation": "Pali-2018|3|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2058,
+  "fields": {
+    "observation": "Pali-2018|3|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2059,
+  "fields": {
+    "observation": "Pali-2018|3|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2060,
+  "fields": {
+    "observation": "Pali-2018|3|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2061,
+  "fields": {
+    "observation": "Pali-2018|3|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2062,
+  "fields": {
+    "observation": "Pali-2018|3|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2063,
+  "fields": {
+    "observation": "Pali-2018|3|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2064,
+  "fields": {
+    "observation": "Pali-2018|3|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2065,
+  "fields": {
+    "observation": "Pali-2018|3|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2066,
+  "fields": {
+    "observation": "Pali-2018|3|a|10",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2067,
+  "fields": {
+    "observation": "Pali-2018|4|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2068,
+  "fields": {
+    "observation": "Pali-2018|4|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2069,
+  "fields": {
+    "observation": "Pali-2018|4|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2070,
+  "fields": {
+    "observation": "Pali-2018|4|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2071,
+  "fields": {
+    "observation": "Pali-2018|4|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2072,
+  "fields": {
+    "observation": "Pali-2018|4|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2073,
+  "fields": {
+    "observation": "Pali-2018|4|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2074,
+  "fields": {
+    "observation": "Pali-2018|4|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2075,
+  "fields": {
+    "observation": "Pali-2018|4|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2076,
+  "fields": {
+    "observation": "Pali-2018|5|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2077,
+  "fields": {
+    "observation": "Pali-2018|5|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2078,
+  "fields": {
+    "observation": "Pali-2018|5|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2079,
+  "fields": {
+    "observation": "Pali-2018|5|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2080,
+  "fields": {
+    "observation": "Pali-2018|5|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2081,
+  "fields": {
+    "observation": "Pali-2018|5|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2082,
+  "fields": {
+    "observation": "Pali-2018|5|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2083,
+  "fields": {
+    "observation": "Pali-2018|5|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2084,
+  "fields": {
+    "observation": "Pali-2018|5|a|09",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2085,
+  "fields": {
+    "observation": "Pali-2018|5|a|10",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2086,
+  "fields": {
+    "observation": "Pali-2018|6|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2087,
+  "fields": {
+    "observation": "Pali-2018|6|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2088,
+  "fields": {
+    "observation": "Pali-2018|6|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2089,
+  "fields": {
+    "observation": "Pali-2018|6|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2090,
+  "fields": {
+    "observation": "Pali-2018|6|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2091,
+  "fields": {
+    "observation": "Pali-2018|6|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2092,
+  "fields": {
+    "observation": "Pali-2018|6|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2093,
+  "fields": {
+    "observation": "Pali-2018|7|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2094,
+  "fields": {
+    "observation": "Pali-2018|7|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2095,
+  "fields": {
+    "observation": "Pali-2018|7|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2096,
+  "fields": {
+    "observation": "Pali-2018|7|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2097,
+  "fields": {
+    "observation": "Pali-2018|7|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2098,
+  "fields": {
+    "observation": "Pali-2018|8|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2099,
+  "fields": {
+    "observation": "Pali-2018|8|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2100,
+  "fields": {
+    "observation": "Pali-2018|8|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2101,
+  "fields": {
+    "observation": "Pali-2018|8|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2102,
+  "fields": {
+    "observation": "Pali-2018|8|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2103,
+  "fields": {
+    "observation": "Pali-2018|8|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2104,
+  "fields": {
+    "observation": "Pali-2018|8|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2105,
+  "fields": {
+    "observation": "Pali-2018|8|a|08",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2106,
+  "fields": {
+    "observation": "Pali-2018|9|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2107,
+  "fields": {
+    "observation": "Pali-2018|9|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2108,
+  "fields": {
+    "observation": "Pali-2018|9|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2109,
+  "fields": {
+    "observation": "Pali-2018|9|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2110,
+  "fields": {
+    "observation": "Pali-2018|9|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2111,
+  "fields": {
+    "observation": "Pali-2018|9|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2112,
+  "fields": {
+    "observation": "Pali-2018|9|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2113,
+  "fields": {
+    "observation": "Pali-2018|10|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2114,
+  "fields": {
+    "observation": "Pali-2018|10|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2115,
+  "fields": {
+    "observation": "Pali-2018|10|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2116,
+  "fields": {
+    "observation": "Pali-2018|10|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2117,
+  "fields": {
+    "observation": "Pali-2018|10|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2118,
+  "fields": {
+    "observation": "Pali-2018|10|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2119,
+  "fields": {
+    "observation": "Pali-2018|11|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2120,
+  "fields": {
+    "observation": "Pali-2018|11|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2121,
+  "fields": {
+    "observation": "Pali-2018|11|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2122,
+  "fields": {
+    "observation": "Pali-2018|11|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2123,
+  "fields": {
+    "observation": "Pali-2018|11|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2124,
+  "fields": {
+    "observation": "Pali-2018|11|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2125,
+  "fields": {
+    "observation": "Pali-2018|11|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2126,
+  "fields": {
+    "observation": "Pali-2018|12|a|01",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2127,
+  "fields": {
+    "observation": "Pali-2018|12|a|02",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2128,
+  "fields": {
+    "observation": "Pali-2018|12|a|03",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2129,
+  "fields": {
+    "observation": "Pali-2018|12|a|04",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2130,
+  "fields": {
+    "observation": "Pali-2018|12|a|05",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2131,
+  "fields": {
+    "observation": "Pali-2018|12|a|06",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.observationfragilitymodelbridge",
+  "pk": 2132,
+  "fields": {
+    "observation": "Pali-2018|12|a|07",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
   "model": "ned_app.componentfragilitymodelbridge",
   "pk": 1,
   "fields": {
@@ -80819,6 +86784,142 @@
   "fields": {
     "component": "C.10.2.1.A",
     "fragility_model": "FEMA_P58-2018|door2"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 524,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.011a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 525,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.011b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 526,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.012a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 527,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.012b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 528,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.013a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 529,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.013b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 530,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.014a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 531,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.014b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 532,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.021a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 533,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.022a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 534,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.023a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 535,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.023b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 536,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.024a"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 537,
+  "fields": {
+    "component": "D.20.2.1.A",
+    "fragility_model": "FEMA_P58-2018|D2021.024b"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 538,
+  "fields": {
+    "component": "C.10.1.1.A",
+    "fragility_model": "Pali-2018|all_specimens"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 539,
+  "fields": {
+    "component": "C.10.1.1.A",
+    "fragility_model": "Davies-2011|0"
+  }
+},
+{
+  "model": "ned_app.componentfragilitymodelbridge",
+  "pk": 540,
+  "fields": {
+    "component": "C.10.1.1.A",
+    "fragility_model": "Davies-2011|0_accel"
   }
 },
 {
@@ -94969,7 +101070,7 @@
     "basis": "Experiment",
     "num_observations": null,
     "ds_rank": 3,
-    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel?to?frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0149",
     "beta": "0.290",
     "probability": "1.00"
@@ -95011,7 +101112,7 @@
     "basis": "Experiment",
     "num_observations": null,
     "ds_rank": 3,
-    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel?to?frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0210",
     "beta": "0.250",
     "probability": "1.00"
@@ -95053,7 +101154,7 @@
     "basis": "Experiment",
     "num_observations": null,
     "ds_rank": 3,
-    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel?to?frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0144",
     "beta": "0.390",
     "probability": "1.00"
@@ -95095,7 +101196,7 @@
     "basis": "Experiment",
     "num_observations": null,
     "ds_rank": 3,
-    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel?to?frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
     "median": "0.0120",
     "beta": "0.290",
     "probability": "1.00"
@@ -95153,7 +101254,7 @@
     "ds_rank": 1,
     "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
     "median": "0.0027",
-    "beta": "0.450",
+    "beta": "0.440",
     "probability": "1.00"
   }
 },
@@ -95167,7 +101268,7 @@
     "ds_rank": 2,
     "ds_description": "Crushing of wall corners, out-of-plane bending and cracking of gypsum wallboards at wall intersections, bending of boundary studs, buckling of diagonal braces (partial height walls)",
     "median": "0.0061",
-    "beta": "0.420",
+    "beta": "0.410",
     "probability": "1.00"
   }
 },
@@ -95180,7 +101281,7 @@
     "num_observations": null,
     "ds_rank": 3,
     "ds_description": "Tears in steel tracks through slab fasteners, track flanges bent at wall intersections, hinges forming in studs, partition wall collapse",
-    "median": "0.0120",
+    "median": "0.0118",
     "beta": "0.590",
     "probability": "1.00"
   }
@@ -95195,7 +101296,7 @@
     "ds_rank": 1,
     "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
     "median": "0.0027",
-    "beta": "0.440",
+    "beta": "0.430",
     "probability": "1.00"
   }
 },
@@ -95236,7 +101337,7 @@
     "num_observations": null,
     "ds_rank": 1,
     "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
-    "median": "0.0037",
+    "median": "0.0036",
     "beta": "0.550",
     "probability": "1.00"
   }
@@ -95251,7 +101352,7 @@
     "ds_rank": 2,
     "ds_description": "Crushing of wall corners, out-of-plane bending and cracking of gypsum wallboards at wall intersections, bending of boundary studs, buckling of diagonal braces (partial height walls)",
     "median": "0.0079",
-    "beta": "0.350",
+    "beta": "0.340",
     "probability": "1.00"
   }
 },
@@ -95728,6 +101829,118 @@
     "ds_description": "Damage is produced to the door lock and/or hinges",
     "median": "0.0056",
     "beta": "0.400",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1066,
+  "fields": {
+    "fragility_model": "Pali-2018|all_specimens",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 1,
+    "ds_description": "Drop of gypsum dust, Detachment of joint tape, Crack in joints, Detachment between indoor partition walls and surrounding structural elements (<5 mm).",
+    "median": "0.0057",
+    "beta": "0.640",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1067,
+  "fields": {
+    "fragility_model": "Pali-2018|all_specimens",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 2,
+    "ds_description": "Detachment between indoor partition walls and surrounding structural elements (>5 mm), Crack in panels, Corner crushing of panels, Local plastic deformations of studs, Rupture of panel portions (<50 cm2), Collapse of panel-to-frame fixings (<5%), Collapse of dowels (<5%).",
+    "median": "0.0120",
+    "beta": "0.320",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1068,
+  "fields": {
+    "fragility_model": "Pali-2018|all_specimens",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 3,
+    "ds_description": "Rupture of panel portions (>50 cm2), Collapse of panel-to-frame fixings (>5%), Collapse of dowels (>5%), Detachment between indoor partition walls and outdoor facade walls, Out-of-plane collapse of panels,  Wall out-of-plane collapse.",
+    "median": "0.0171",
+    "beta": "0.320",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1069,
+  "fields": {
+    "fragility_model": "Davies-2011|0",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 1,
+    "ds_description": "Cracks along cornerbeads, and joint paper tape; screws pulled out from gypsum",
+    "median": "0.0035",
+    "beta": "0.560",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1070,
+  "fields": {
+    "fragility_model": "Davies-2011|0",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 2,
+    "ds_description": "Crushing of wall corners, out-of-plane bending and cracking of gypsum wallboards at wall intersections, bending of boundary studs, buckling of diagonal braces (partial height walls)",
+    "median": "0.0069",
+    "beta": "0.390",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1071,
+  "fields": {
+    "fragility_model": "Davies-2011|0",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 3,
+    "ds_description": "Tears in steel tracks through slab fasteners, track flanges bent at wall intersections, hinges forming in studs, partition wall collapse",
+    "median": "0.0104",
+    "beta": "0.550",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1072,
+  "fields": {
+    "fragility_model": "Davies-2011|0_accel",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 2,
+    "ds_description": "Failure of the fence staples connecting the equivalent weight of the unbraced rigid ceiling to the partition wall",
+    "median": "0.7000",
+    "beta": "0.250",
+    "probability": "1.00"
+  }
+},
+{
+  "model": "ned_app.fragilitycurve",
+  "pk": 1073,
+  "fields": {
+    "fragility_model": "Davies-2011|0_accel",
+    "basis": "Experiment",
+    "num_observations": null,
+    "ds_rank": 3,
+    "ds_description": "Collapse of wall with attached bookshelf",
+    "median": "0.8000",
+    "beta": "0.250",
     "probability": "1.00"
   }
 },
@@ -116457,6 +122670,237 @@
   }
 },
 {
+  "model": "ned_app.specimen",
+  "pk": 904,
+  "fields": {
+    "specimen_id": "Davies-2011|Config17._Specimen_37",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config17._Specimen_37",
+    "name": "Config17. Specimen 37",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Unloaded wall with return walls\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. No attached mass",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 905,
+  "fields": {
+    "specimen_id": "Davies-2011|Config18._Specimen_38",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config18._Specimen_38",
+    "name": "Config18. Specimen 38",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Unloaded wall without return walls\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. No attached mass",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 906,
+  "fields": {
+    "specimen_id": "Davies-2011|Config19._Specimen_39",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config19._Specimen_39",
+    "name": "Config19. Specimen 39",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 907,
+  "fields": {
+    "specimen_id": "Davies-2011|Config20._Specimen_40",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config20._Specimen_40",
+    "name": "Config20. Specimen 40",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall without return walls and with an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 908,
+  "fields": {
+    "specimen_id": "Davies-2011|Config20._Specimen_41",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config20._Specimen_41",
+    "name": "Config20. Specimen 41",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall without return walls and with an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 909,
+  "fields": {
+    "specimen_id": "Davies-2011|Config21._Specimen_42",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config21._Specimen_42",
+    "name": "Config21. Specimen 42",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and the equivalent weight of a rigid ceiling attached 8 ft above the bottom of the wall\n2. Out-of-plane, dynamic\n3. Studs connected to bottom track, not to top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Ceiling molding angles connected to the gypsum boards with 1-1/4 in. galvanized fence staples at 24 in. on center",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 910,
+  "fields": {
+    "specimen_id": "Davies-2011|Config20._Specimen_43",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config20._Specimen_43",
+    "name": "Config20. Specimen 43",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall without return walls and with an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 911,
+  "fields": {
+    "specimen_id": "Davies-2011|Config21._Specimen_44",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config21._Specimen_44",
+    "name": "Config21. Specimen 44",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and the equivalent weight of a rigid ceiling attached 8 ft above the bottom of the wall\n2. Out-of-plane, dynamic\n3. Studs connected to bottom track, not to top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Ceiling molding angles connected to the gypsum boards with 1-1/4 in. galvanized fence staples at 24 in. on center",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 912,
+  "fields": {
+    "specimen_id": "Davies-2011|Config19._Specimen_45",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config19._Specimen_45",
+    "name": "Config19. Specimen 45",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 913,
+  "fields": {
+    "specimen_id": "Davies-2011|Config21._Specimen_46",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config21._Specimen_46",
+    "name": "Config21. Specimen 46",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and the equivalent weight of a rigid ceiling attached 8 ft above the bottom of the wall\n2. Out-of-plane, dynamic\n3. Studs connected to bottom track, not to top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Ceiling molding angles connected to the gypsum boards with 1-1/4 in. galvanized fence staples at 24 in. on center",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.specimen",
+  "pk": 914,
+  "fields": {
+    "specimen_id": "Davies-2011|Config19._Specimen_47",
+    "program": "Davies-2011",
+    "facility": "UB_SEESL",
+    "reference": null,
+    "label": "Config19._Specimen_47",
+    "name": "Config19. Specimen 47",
+    "contributor": "NIST",
+    "component": "C.10.1.1.A",
+    "comp_detail": "Full height - Sliding",
+    "material": "Cold-formed steel stud with gypsum sheathing",
+    "size_class": "",
+    "governing_design_standard": "",
+    "design_objective": "",
+    "comp_description": "1. Wall with return walls and an attached bookshelf (510 lb)\n2. Out-of-plane, dynamic\n3. Studs not connected to bottom or top track\n4. Gypsum wallboard connected to bottom track, not to top track (slip track)\n5. 350S125-18 studs\n6. Bookshelf attached to the wall",
+    "notes": ""
+  }
+},
+{
   "model": "ned_app.test",
   "pk": 1,
   "fields": {
@@ -133429,6 +139873,214 @@
     "peak_test_amplitude": "PIDR = 4.0%",
     "prior_damage": "",
     "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1062,
+  "fields": {
+    "test_id": "Davies-2011|Config17._Specimen_37|a",
+    "specimen": "Davies-2011|Config17._Specimen_37",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.82 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1063,
+  "fields": {
+    "test_id": "Davies-2011|Config18._Specimen_38|a",
+    "specimen": "Davies-2011|Config18._Specimen_38",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1064,
+  "fields": {
+    "test_id": "Davies-2011|Config19._Specimen_39|a",
+    "specimen": "Davies-2011|Config19._Specimen_39",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1065,
+  "fields": {
+    "test_id": "Davies-2011|Config20._Specimen_40|a",
+    "specimen": "Davies-2011|Config20._Specimen_40",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.80 g peak floor acceleration",
+    "prior_damage": "Damage from earlier tests that the report does not identify: it states that every bookshelf wall that failed was a specimen previously used for other tests.",
+    "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1066,
+  "fields": {
+    "test_id": "Davies-2011|Config20._Specimen_41|a",
+    "specimen": "Davies-2011|Config20._Specimen_41",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1067,
+  "fields": {
+    "test_id": "Davies-2011|Config21._Specimen_42|a",
+    "specimen": "Davies-2011|Config21._Specimen_42",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.80 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1068,
+  "fields": {
+    "test_id": "Davies-2011|Config20._Specimen_43|a",
+    "specimen": "Davies-2011|Config20._Specimen_43",
+    "label": "a",
+    "test_order": 1,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "The report identifies this test as 43."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1069,
+  "fields": {
+    "test_id": "Davies-2011|Config20._Specimen_43|b",
+    "specimen": "Davies-2011|Config20._Specimen_43",
+    "label": "b",
+    "test_order": 2,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.80 g peak floor acceleration",
+    "prior_damage": "Damage from test a: screws pulled out from gypsum-to-stud connections, a horizontal crack along a gypsum board joint and damage along the top end of cornerbeads.",
+    "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+    "notes": "The report identifies this test as 43b. It is a retest of the repaired wall."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1070,
+  "fields": {
+    "test_id": "Davies-2011|Config21._Specimen_44|a",
+    "specimen": "Davies-2011|Config21._Specimen_44",
+    "label": "a",
+    "test_order": 1,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": "The report identifies this test as 44."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1071,
+  "fields": {
+    "test_id": "Davies-2011|Config21._Specimen_44|b",
+    "specimen": "Davies-2011|Config21._Specimen_44",
+    "label": "b",
+    "test_order": 2,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.81 g peak floor acceleration",
+    "prior_damage": "Damage from test a: crushing of gypsum boards around the fence-staple ceiling connectors, damage at the top and bottom ends of cornerbeads and screws pulled out from gypsum-to-stud connections.",
+    "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
+    "notes": "The report identifies this test as 44b. It is a retest of the repaired wall."
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1072,
+  "fields": {
+    "test_id": "Davies-2011|Config19._Specimen_45|a",
+    "specimen": "Davies-2011|Config19._Specimen_45",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.79 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1073,
+  "fields": {
+    "test_id": "Davies-2011|Config21._Specimen_46|a",
+    "specimen": "Davies-2011|Config21._Specimen_46",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.72 g peak floor acceleration",
+    "prior_damage": "",
+    "prior_damage_repaired": "",
+    "notes": ""
+  }
+},
+{
+  "model": "ned_app.test",
+  "pk": 1074,
+  "fields": {
+    "test_id": "Davies-2011|Config19._Specimen_47|a",
+    "specimen": "Davies-2011|Config19._Specimen_47",
+    "label": "a",
+    "test_order": null,
+    "test_type": "Dynamic, uniaxial",
+    "loading_protocol": "UB-NCS dynamic fragility testing protocol, applied out-of-plane: bottom and top platform displacement histories that match a target floor response spectrum and a maximum interstory drift, for a generic site with SDS = 1g and SD1 = 0.6g, a nonstructural system at roof level and a maximum drift of 3%. The protocol sweeps frequencies between 0.2 and 5 Hz.",
+    "peak_test_amplitude": "0.78 g peak floor acceleration",
+    "prior_damage": "Damage from earlier tests that the report does not identify: it states that every bookshelf wall that failed was a specimen previously used for other tests.",
+    "prior_damage_repaired": "Yes. All visible damage was repaired (including replacement of nails in track-to-slab connections, damaged studs, pulled-out screws, and joint paper tape and mud) before the wall was tested again.",
     "notes": ""
   }
 }
