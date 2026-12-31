@@ -10,13 +10,13 @@ _FM_COLUMN_WIDTHS = {
     'Material': 1.3,
     'Size Class': 1.3,
     'Component Description': 2.6,
-    'Number of Tests': 1.3,
+    'Number of Specimens': 1.3,
 }
 _FM_HEADER_HELP = {
     'Component Detail': FIELD_HELP['comp_detail'],
     'Material': FIELD_HELP['material'],
     'Size Class': FIELD_HELP['size_class'],
-    'Number of Tests': FIELD_HELP['number_of_tests'],
+    'Number of Specimens': FIELD_HELP['model_specimens'],
 }
 
 
@@ -45,7 +45,7 @@ def render_fragility_models_table(
         headers.append('Material')
     if _has_values(df_fm['Size Class']):
         headers.append('Size Class')
-    headers += ['Component Description', 'Number of Tests']
+    headers += ['Component Description', 'Number of Specimens']
     widths = [_FM_COLUMN_WIDTHS[h] for h in headers]
 
     h = st.columns(widths)
@@ -83,7 +83,7 @@ def render_fragility_models_table(
                 values.append(esc(fmrow['Size Class']))
             values += [
                 clamp_cell(fmrow['Component Description']),
-                esc(fmrow['Number of Tests']),
+                esc(fmrow['Number of Specimens']),
             ]
 
             for ci, val in zip(c, values):

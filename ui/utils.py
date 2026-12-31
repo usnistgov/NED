@@ -341,9 +341,17 @@ FIELD_HELP = {
         'inclusive. Use a probability of 1 for purely sequential damage '
         'states.'
     ),
-    'number_of_tests': (
-        'Total number of distinct experiments this fragility model is based '
-        'on, from the fragility model–experiment bridge table.'
+    'component_specimens': (
+        'Number of specimens of this component tested. A specimen is one '
+        'physical installation, and can be tested more than once.'
+    ),
+    'component_observations': (
+        'Number of observations of damage recorded for those specimens. One '
+        'test can record several, e.g., one for each damage state reached.'
+    ),
+    'model_specimens': (
+        'Number of specimens whose observations are linked to this fragility '
+        'model. 0 means that no experimental data has been linked to it yet.'
     ),
 }
 

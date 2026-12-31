@@ -10,7 +10,8 @@ An interactive data explorer for seismic fragility and consequence modeling of n
 | Data type | Count | Description |
 |---|---|---|
 | Components | 71 | Nonstructural building component types classified by NISTIR taxonomy |
-| Experiments | 2,393+ | Individual experimental test observations with damage state classifications |
+| Specimens | 900+ | Tested installations of a component, each with one or more tests |
+| Observations | 2,400+ | Individual experimental test observations with damage state classifications |
 | Fragility Models | 511 | Lognormal fragility models with curve parameters (median, beta) per damage state |
 | Fragility Curves | 1,008 | Individual damage-state curves within fragility models |
 | References | 63 | Research publications and studies |
@@ -50,7 +51,7 @@ Always override the defaults before deploying to a shared environment. See [DEPL
 
 ### About NED
 
-Project overview with aggregate statistics (total experiments, fragility models, etc.) and a description of the database architecture.
+Project overview with aggregate statistics (total specimens, observations and fragility models) and a description of the database architecture.
 
 ### Component database
 
@@ -60,7 +61,7 @@ Browse all 71 component types. Components follow a four-level NISTIR taxonomy:
 
 For example: *Mechanical, Electrical, Plumbing → Fire Protection → Sprinkler Systems → Horizontal Piping*
 
-Users can filter by Major Group and Group using dropdowns, or search by component ID, name, or element classification. Each component links to a detail page showing its associated fragility models and experimental data, both downloadable as CSV.
+Users can filter by Major Group and Group using dropdowns, or search by component ID, name, or element classification. The table counts each component's tested specimens, their observations and its fragility models. Each component links to a detail page showing its associated fragility models and experimental data, both downloadable as CSV.
 
 ### Fragility Model Detail
 

@@ -198,6 +198,30 @@ def test_component_deep_link_renders_component_detail(app_db):
     assert any('Component View' in m.value for m in at.markdown)
 
 
+@pytest.mark.parametrize(
+    ('ds_class', 'expected'),
+    [
+        ('All DS Classes', '**3 observations from 1 specimen**'),
+        ('Consequential', '**1 observation from 1 specimen**'),
+    ],
+)
+def test_component_page_says_how_many_specimens_were_tested(
+    app_db, ds_class, expected
+):
+    """B2012's three observations are of one specimen, tested twice. The count
+    is of the rows the filters leave, not of every row.
+
+    The filter is set before the only run: a second one would render the
+    default page (see the module docstring)."""
+    at = AppTest.from_file(str(_APP_PATH))
+    at.query_params['component'] = 'B2012'
+    at.session_state['B2012_ds_filter'] = ds_class
+    at.run(timeout=_RUN_TIMEOUT)
+
+    assert not at.exception
+    assert expected in [m.value for m in at.markdown]
+
+
 def test_legacy_redirect_fires_once_per_session(app_db):
     """A bare `?fragility_model=`/`?experiment=`/`?component=` URL with no
     page path resolves to the default (Home) page, which should forward to

@@ -1,10 +1,10 @@
 import streamlit as st
 
-from db import get_components
+from db import get_database_totals
 
 
 def render() -> None:
-    df_home = get_components()
+    totals = get_database_totals()
 
     # A horizontal container rather than columns: columns split the row into
     # fixed fractions, which strands a wide gap between the logo and the title.
@@ -30,9 +30,10 @@ def render() -> None:
         """
     )
 
-    m1, m2, _ = st.columns([1, 1, 4])
-    m1.metric('Experiments', f'{int(df_home["# Tests"].sum()):,}')
-    m2.metric('Fragility Models', f'{int(df_home["# Fragility Models"].sum()):,}')
+    m1, m2, m3, _ = st.columns([1, 1, 1, 3])
+    m1.metric('Specimens Tested', f'{totals["specimens"]:,}')
+    m2.metric('Observations', f'{totals["observations"]:,}')
+    m3.metric('Fragility Models', f'{totals["fragility_models"]:,}')
 
     st.markdown('---')
 

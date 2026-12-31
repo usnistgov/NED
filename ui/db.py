@@ -43,7 +43,8 @@ SELECT
     c.element                               AS "Element",
     c.subelement                            AS "Subelement",
     c.name                                  AS "Name",
-    COUNT(DISTINCT e.observation_id)        AS "# Tests",
+    COUNT(DISTINCT e.specimen_id)           AS "# Specimens",
+    COUNT(DISTINCT e.observation_id)        AS "# Observations",
     COUNT(DISTINCT b.fragility_model_id)    AS "# Fragility Models"
 FROM ned_app_component c
 LEFT JOIN ned_app_observation_flat e
@@ -87,6 +88,25 @@ def get_components() -> pd.DataFrame:
         conn.close()
 
     return _shape_components_df(df)
+
+
+@st.cache_data
+def get_database_totals() -> dict[str, int]:
+    """How many specimens, observations and fragility models the database has.
+
+    Counted from the tables, not by adding up ``get_components()``: a fragility
+    model linked to several components would be counted once for each."""
+    conn = _connect()
+    try:
+        row = conn.execute("""
+            SELECT
+                (SELECT COUNT(*) FROM ned_app_specimen),
+                (SELECT COUNT(*) FROM ned_app_observation),
+                (SELECT COUNT(*) FROM ned_app_fragilitymodel)
+        """).fetchone()
+    finally:
+        conn.close()
+    return dict(zip(('specimens', 'observations', 'fragility_models'), row))
 
 
 def get_major_groups() -> list[str]:
@@ -163,12 +183,14 @@ def get_component_fragility_models(component_id: str) -> pd.DataFrame:
                 fm.material             AS "Material",
                 fm.size_class           AS "Size Class",
                 fm.comp_description     AS "Component Description",
-                COUNT(DISTINCT efmb.observation_id) AS "Number of Tests"
+                COUNT(DISTINCT e.specimen_id) AS "Number of Specimens"
             FROM ned_app_componentfragilitymodelbridge b
             JOIN ned_app_fragilitymodel fm ON fm.fragility_model_id = b.fragility_model_id
             JOIN ned_app_component c ON c.component_id = b.component_id
             LEFT JOIN ned_app_observationfragilitymodelbridge efmb
                    ON efmb.fragility_model_id = fm.fragility_model_id
+            LEFT JOIN ned_app_observation_flat e
+                   ON e.observation_id = efmb.observation_id
             WHERE c.id = ?
             GROUP BY fm.fragility_model_id, c.name, fm.comp_detail, fm.material,
                      fm.size_class, fm.comp_description
@@ -365,6 +387,8 @@ def get_fragility_model_experiments(fragility_model_id: str) -> pd.DataFrame:
             """
             SELECT
                 e.observation_id        AS "experiment_id",
+                e.specimen_id           AS "specimen_id",
+                e.specimen              AS "Specimen",
                 r.author || ', ' || r.year AS "Source",
                 COALESCE(
                     json_extract(r.csl_data, '$.DOI'),
@@ -467,6 +491,8 @@ def get_fragility_model_available_experiments(
             """
             SELECT
                 e.observation_id        AS "experiment_id",
+                e.specimen_id           AS "specimen_id",
+                e.specimen              AS "Specimen",
                 r.author || ', ' || r.year AS "Source",
                 COALESCE(
                     json_extract(r.csl_data, '$.DOI'),
@@ -578,8 +604,8 @@ def get_fragility_model_available_experiments_export(
 def get_experiment_fragility_models(experiment_id: str) -> pd.DataFrame:
     """Fragility models informed by an experiment, via the experiment–fragility
     model bridge — the reverse of ``get_fragility_model_experiments()``. Returns
-    the same summary fields (and "Number of Tests" semantics — total distinct
-    experiments linked to the model, not just this one) as the component
+    the same summary fields (and "Number of Specimens" semantics — every distinct
+    specimen linked to the model, not just this one) as the component
     fragility-models table so the row rendering can be reused. A model can be
     linked to more than one component (see ``get_component_for_fragility_model``),
     so "Component Type" picks the first, by component id."""
@@ -602,10 +628,12 @@ def get_experiment_fragility_models(experiment_id: str) -> pd.DataFrame:
                 fm.size_class           AS "Size Class",
                 fm.comp_description     AS "Component Description",
                 (
-                    SELECT COUNT(DISTINCT efmb.observation_id)
+                    SELECT COUNT(DISTINCT e.specimen_id)
                     FROM ned_app_observationfragilitymodelbridge efmb
+                    JOIN ned_app_observation_flat e
+                      ON e.observation_id = efmb.observation_id
                     WHERE efmb.fragility_model_id = fm.fragility_model_id
-                )                       AS "Number of Tests"
+                )                       AS "Number of Specimens"
             FROM ned_app_observationfragilitymodelbridge b
             JOIN ned_app_fragilitymodel fm ON fm.fragility_model_id = b.fragility_model_id
             WHERE b.observation_id = ?
@@ -626,6 +654,8 @@ def get_component_experiments(component_id: str) -> pd.DataFrame:
             """
             SELECT
                 e.observation_id        AS "experiment_id",
+                e.specimen_id           AS "specimen_id",
+                e.specimen              AS "Specimen",
                 r.author || ', ' || r.year AS "Source",
                 COALESCE(
                     json_extract(r.csl_data, '$.DOI'),

@@ -59,10 +59,14 @@ def _template_db_path(tmp_path_factory) -> Path:
       Smith-2020|S1|1|01 informs fragility model Smith-2020|M1 (both bridge
       tables). A second experiment on it, Smith-2020|S3|1|01, is not linked to
       the model, so there is an "available but unused" one to query for;
-    - D4011, a component with 2 experiments and 2 fragility models. The
-      components query LEFT JOINs both in one statement, so SQLite forms their
-      cross-product (4 rows) and only COUNT(DISTINCT ...) turns it back into 2.
-      A component with 1 of each cannot show this, since 1 x 1 = 1;
+    - B2012, a component with 1 specimen, 2 tests of it and 3 observations, so
+      that a count of the wrong record gives a different number;
+    - D4011, a component with 2 specimens, 3 observations and 2 fragility
+      models. The components query LEFT JOINs observations and models in one
+      statement, so SQLite forms their cross-product (6 rows) and only
+      COUNT(DISTINCT ...) turns it back. A component with 1 of each cannot show
+      this, since 1 x 1 = 1. One model is linked to 2 observations of the same
+      specimen, and the other to none;
     - B3011, a component with no experiments and no fragility models;
     - a reference with a URL in place of a DOI (Jones-2021).
 

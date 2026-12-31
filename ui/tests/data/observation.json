@@ -20,6 +20,24 @@
         "test": "Jones-2021|S2|1"
     },
     {
+        "ds_class": "Inconsequential",
+        "ds_description": "Gasket displaced",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 0.9,
+        "label": "01",
+        "test": "Jones-2021|S2|2"
+    },
+    {
+        "ds_class": "Consequential",
+        "ds_description": "Glass cracked",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 1.4,
+        "label": "02",
+        "test": "Jones-2021|S2|2"
+    },
+    {
         "ds_class": "No damage",
         "ds_description": "No visible damage",
         "edp_metric": "Story Drift Ratio",
@@ -37,6 +55,15 @@
         "edp_value": 0.8,
         "label": "01",
         "legacy_ds_rank": 1,
+        "test": "Lee-2022|S1|1"
+    },
+    {
+        "ds_class": "Consequential",
+        "ds_description": "Pipe fractured",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 1.5,
+        "label": "02",
         "test": "Lee-2022|S1|1"
     },
     {

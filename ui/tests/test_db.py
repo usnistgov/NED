@@ -70,24 +70,49 @@ class TestGetComponents:
         df = db_module.get_components()
         assert sorted(df['ID'].tolist()) == ['B2011', 'B2012', 'B3011', 'D4011']
 
-    def test_test_and_fragility_model_counts(self, db_module):
+    def test_specimen_observation_and_fragility_model_counts(self, db_module):
         df = db_module.get_components().set_index('ID')
-        # B2011 has two experiments (Smith-2020|S1|1|01, Smith-2020|S3|1|01)
-        # and one fragility model, linked through both bridge tables.
-        assert df.loc['B2011', '# Tests'] == 2
+        # B2011 has two specimens with one observation each, and one fragility
+        # model.
+        assert df.loc['B2011', '# Specimens'] == 2
+        assert df.loc['B2011', '# Observations'] == 2
         assert df.loc['B2011', '# Fragility Models'] == 1
-        # B3011 has neither.
-        assert df.loc['B3011', '# Tests'] == 0
+        # B3011 has none.
+        assert df.loc['B3011', '# Specimens'] == 0
+        assert df.loc['B3011', '# Observations'] == 0
         assert df.loc['B3011', '# Fragility Models'] == 0
 
+    def test_a_specimen_tested_twice_counts_once(self, db_module):
+        # B2012's one specimen has 2 tests and 3 observations, so counting the
+        # wrong record gives a different number.
+        df = db_module.get_components().set_index('ID')
+        assert df.loc['B2012', '# Specimens'] == 1
+        assert df.loc['B2012', '# Observations'] == 3
+
+    def test_specimens_that_share_a_name_are_counted_apart(
+        self, db_module, fixture_db_path
+    ):
+        # Papers reuse names such as "S1", so the count must go by id.
+        conn = sqlite3.connect(fixture_db_path)
+        try:
+            conn.execute(
+                "UPDATE ned_app_specimen SET name = 'S1' "
+                "WHERE specimen_id = 'Smith-2020|S3'"
+            )
+            conn.commit()
+        finally:
+            conn.close()
+        df = db_module.get_components().set_index('ID')
+        assert df.loc['B2011', '# Specimens'] == 2
+
     def test_counts_deduplicate_the_join_cross_product(self, db_module):
-        """D4011 has 2 experiments and 2 fragility models, which the two
-        LEFT JOINs in _COMPONENTS_QUERY expand into 4 rows before the
-        aggregate runs. Both counts must report 2, not 4 -- dropping either
-        COUNT(DISTINCT ...) yields 4 here.
+        """D4011 has 2 specimens, 3 observations and 2 fragility models, which
+        the two LEFT JOINs in _COMPONENTS_QUERY expand into 6 rows before the
+        aggregate runs. Dropping any of the COUNT(DISTINCT ...) yields 6 here.
         """
         df = db_module.get_components().set_index('ID')
-        assert df.loc['D4011', '# Tests'] == 2
+        assert df.loc['D4011', '# Specimens'] == 2
+        assert df.loc['D4011', '# Observations'] == 3
         assert df.loc['D4011', '# Fragility Models'] == 2
 
     def test_group_letter_prefix_applied_through_full_query(self, db_module):
@@ -120,6 +145,28 @@ class TestGetComponents:
         assert connect_count == 1
 
         pd.testing.assert_frame_equal(first, second)
+
+
+class TestGetDatabaseTotals:
+    def test_counts_each_record_once(self, db_module, fixture_db_path):
+        # A second component for Smith-2020|M1. Adding up the components' counts
+        # would now report 4 fragility models.
+        conn = sqlite3.connect(fixture_db_path)
+        try:
+            conn.execute(
+                'INSERT INTO ned_app_componentfragilitymodelbridge '
+                "(component_id, fragility_model_id) VALUES ('B.20.1.2', "
+                "'Smith-2020|M1')"
+            )
+            conn.commit()
+        finally:
+            conn.close()
+        assert db_module.get_components()['# Fragility Models'].sum() == 4
+        assert db_module.get_database_totals() == {
+            'specimens': 5,
+            'observations': 8,
+            'fragility_models': 3,
+        }
 
 
 class TestGetMajorGroups:
@@ -162,9 +209,12 @@ class TestGetComponentFragilityModels:
         assert df['Fragility Model ID'].tolist() == ['Smith-2020|M1']
         assert df.iloc[0]['Component Type'] == 'Curtain Wall'
 
-    def test_number_of_tests_counts_linked_experiments(self, db_module):
-        df = db_module.get_component_fragility_models('B2011')
-        assert df.iloc[0]['Number of Tests'] == 1
+    def test_number_of_specimens_counts_linked_specimens_once(self, db_module):
+        # Lee-2022|M1 is linked to two observations of one specimen, and
+        # Lee-2022|M2 to none.
+        df = db_module.get_component_fragility_models('D4011')
+        counts = df.set_index('Fragility Model ID')['Number of Specimens']
+        assert counts.to_dict() == {'Lee-2022|M1': 1, 'Lee-2022|M2': 0}
 
     def test_component_without_models_returns_empty(self, db_module):
         df = db_module.get_component_fragility_models('B3011')
@@ -248,9 +298,10 @@ class TestGetExperimentFragilityModels:
         assert df['Fragility Model ID'].tolist() == ['Smith-2020|M1']
         assert df.iloc[0]['Component Type'] == 'Curtain Wall'
 
-    def test_number_of_tests_counts_linked_experiments(self, db_module):
-        df = db_module.get_experiment_fragility_models('Smith-2020|S1|1|01')
-        assert df.iloc[0]['Number of Tests'] == 1
+    def test_number_of_specimens_counts_linked_specimens_once(self, db_module):
+        df = db_module.get_experiment_fragility_models('Lee-2022|S1|1|01')
+        assert df['Fragility Model ID'].tolist() == ['Lee-2022|M1']
+        assert df.iloc[0]['Number of Specimens'] == 1
 
     def test_experiment_without_models_returns_empty(self, db_module):
         df = db_module.get_experiment_fragility_models('Jones-2021|S2|1|01')

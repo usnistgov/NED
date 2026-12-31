@@ -36,6 +36,7 @@ def _expected_row(observation):
     return {
         'observation_id': observation.observation_id,
         'reference_id': specimen.effective_reference_id,
+        'specimen_id': specimen.specimen_id,
         'specimen': specimen.name or specimen.label,
         'specimen_inspection_sequence': (
             '' if test.test_order is None else str(test.test_order)

@@ -4,6 +4,7 @@ CREATE TEMP VIEW IF NOT EXISTS ned_app_observation_flat AS
 SELECT
     o.observation_id                              AS observation_id,
     COALESCE(sp.reference_id, pr.reference_id)    AS reference_id,
+    sp.specimen_id                                AS specimen_id,
     COALESCE(NULLIF(sp.name, ''), sp.label)       AS specimen,
     COALESCE(CAST(t.test_order AS TEXT), '')      AS specimen_inspection_sequence,
     sp.contributor                                AS contributor,

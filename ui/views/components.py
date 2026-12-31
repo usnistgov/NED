@@ -35,16 +35,22 @@ _GROUP_FILTER_HELP = (
     'it, or pick a specific group indented beneath it.'
 )
 
-_WIDTHS = [1, 2, 2.3, 3.1, 1, 1.6]
+_WIDTHS = [1, 2, 2.1, 2.7, 1.2, 1.6, 1.5]
 _HEADERS = [
     'ID',
     'Group',
     'Subelement',
     'Component',
-    '# Tests',
+    '# Specimens',
+    '# Observations',
     '# Fragility Models',
 ]
-_COLUMN_HELP = {'Group': FIELD_HELP['group'], 'Subelement': FIELD_HELP['subelement']}
+_COLUMN_HELP = {
+    'Group': FIELD_HELP['group'],
+    'Subelement': FIELD_HELP['subelement'],
+    '# Specimens': FIELD_HELP['component_specimens'],
+    '# Observations': FIELD_HELP['component_observations'],
+}
 
 # Session-state key the current Group/Search filters are mirrored into,
 # alongside the URL, so the "Back to Components" link on the detail page can
@@ -134,8 +140,9 @@ def _render_table(df: pd.DataFrame, pages: dict) -> None:
             _cell(c[1], esc(row['Group']))
             _cell(c[2], esc(row['Subelement']))
             _cell(c[3], esc(row['Name']))
-            _cell(c[4], int(row['# Tests']))
-            _cell(c[5], int(row['# Fragility Models']))
+            _cell(c[4], int(row['# Specimens']))
+            _cell(c[5], int(row['# Observations']))
+            _cell(c[6], int(row['# Fragility Models']))
 
 
 def _filter_by_search(df: pd.DataFrame, search: str) -> pd.DataFrame:

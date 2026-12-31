@@ -19,11 +19,11 @@ from utils import (
 # to paint in the browser, so long tables are paginated.
 _PAGE_SIZE = 50
 
-_EXP_WIDTHS = [1.5, 1.2, 1.5, 1.5, 2, 1.5, 1, 1.2]
+_EXP_WIDTHS = [1.5, 1.5, 1.2, 1.5, 2, 1.5, 1, 1.2]
 _EXP_HEADERS = [
     'Reference',
+    'Specimen',
     'Location',
-    'Component Type',
     'Component Detail',
     'Component Description',
     'EDP Metric',
@@ -60,6 +60,17 @@ def with_reference(df: pd.DataFrame) -> pd.DataFrame:
     return df.drop(columns=['author', 'year', 'title', 'csl_data'])
 
 
+def observation_summary(df: pd.DataFrame) -> str:
+    """How many observations (rows) ``df`` has, and from how many specimens.
+
+    Specimens are counted by id, since papers reuse names such as "S1"."""
+    n_obs, n_spec = len(df), df['specimen_id'].nunique()
+    return (
+        f'{n_obs:,} observation{"" if n_obs == 1 else "s"} from '
+        f'{n_spec:,} specimen{"" if n_spec == 1 else "s"}'
+    )
+
+
 def render_experiments_table(
     df_exp: pd.DataFrame,
     df_export: pd.DataFrame,
@@ -69,8 +80,9 @@ def render_experiments_table(
     key_prefix: str = '',
     page_id: str = '',
 ) -> None:
-    """Render the experiments summary table (header row, one clickable row
-    per experiment, and a CSV download of ``df_export``).
+    """Render the experiments summary table (a count of the observations and
+    specimens, a header row, one clickable row per observation, and a CSV
+    download of ``df_export``).
     Shared by the component detail and fragility model views; ``key_prefix``
     keeps widget keys unique across pages, and ``page_id`` (the component or
     fragility model id) keeps filter/pagination state from leaking when the
@@ -100,6 +112,8 @@ def render_experiments_table(
     n = len(df_exp)
     if n == 0:
         st.info('No experiments match the selected filters.')
+    else:
+        st.markdown(f'**{observation_summary(df_exp)}**')
 
     paginated = n > _PAGE_SIZE
     if paginated:
@@ -145,8 +159,8 @@ def render_experiments_table(
                 c,
                 [
                     esc(erow['Source']),
+                    esc(erow['Specimen']),
                     esc(erow['Location']),
-                    esc(erow['Component Type']),
                     esc(erow['Component Detail']),
                     clamp_cell(erow['Component Description']),
                     esc(erow['EDP Metric']),
@@ -165,9 +179,9 @@ def render_experiments_table(
             'Page', min_value=1, max_value=n_pages, key=page_key
         )
         c_info.caption(
-            f'Showing experiments {start + 1}–{stop} of {n} '
+            f'Showing observations {start + 1}–{stop} of {n} '
             f'(page {page} of {n_pages}). The CSV download includes all '
-            'experiments.'
+            'observations.'
         )
 
     st.download_button(
