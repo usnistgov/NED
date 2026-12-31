@@ -8,7 +8,7 @@ class Migration(migrations.Migration):
 
     operations = [
         # Help text only; no schema change. The rule spans rows, so it is
-        # enforced by json_guards.test_order_problems and import_observation.
+        # enforced by json_guards.missing_order_problems and import_observation.
         migrations.AlterField(
             model_name='test',
             name='test_order',

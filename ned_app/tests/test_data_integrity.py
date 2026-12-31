@@ -11,8 +11,10 @@ from django.test import SimpleTestCase, TestCase, TransactionTestCase, tag
 
 from ned_app.json_guards import (
     DERIVE_ID,
+    EDP_UPPER_BOUNDS,
     check_data_dir,
     derived_id_problems,
+    edp_bound_problems,
     label_problems,
     missing_order_problems,
     orphan_problems,
@@ -65,8 +67,9 @@ class DataIntegrityTests(TransactionTestCase):
         Seed synthetic Facility/Program/Specimen/Test rows and link an observation.
 
         The converted data never has a labelled program or a specimen with its
-        own reference, so these rows cover those cases. They use references
-        with no program yet, so the unlabelled program doesn't clash.
+        own reference, so these rows cover those cases, along with a test
+        whose order is blank. They use references with no program yet, so the
+        unlabelled program doesn't clash.
         """
         reference, other_reference = Reference.objects.filter(
             program__isnull=True
@@ -86,7 +89,7 @@ class DataIntegrityTests(TransactionTestCase):
             component=component,
             comp_description='Synthetic specimen',
         )
-        Specimen.objects.create(
+        only_tested_once = Specimen.objects.create(
             program=labelled_program,
             facility=facility,
             reference=other_reference,
@@ -103,6 +106,13 @@ class DataIntegrityTests(TransactionTestCase):
         Test.objects.create(
             specimen=specimen,
             label='T2',
+            test_order=2,
+            test_type='Dynamic, uniaxial',
+        )
+        # Only a specimen's single test may leave its order blank.
+        Test.objects.create(
+            specimen=only_tested_once,
+            label='a',
             test_type='Dynamic, uniaxial',
         )
         # Relabelling re-derives the observation_id, so pick an observation
@@ -276,7 +286,8 @@ class CanonicalHierarchyDataTests(SimpleTestCase):
     derived id, so the guards catch an id that can't be built, a case-only
     duplicate and a dangling parent before ingest does. Two references deriving
     the same id would otherwise merge silently on ingest. The guards themselves
-    are unit-tested in HierarchyGuardTests and OrphanGuardTests.
+    are unit-tested in HierarchyGuardTests, OrphanGuardTests and
+    EdpBoundGuardTests.
     """
 
     def test_canonical_data_passes_the_json_guards(self):
@@ -284,8 +295,10 @@ class CanonicalHierarchyDataTests(SimpleTestCase):
         self.assertEqual(
             problems,
             [],
-            'resources/data/ fails the JSON guards (fix the data, or add a '
-            'reference_label for a duplicate reference id):\n' + '\n'.join(problems),
+            'resources/data/ fails the JSON guards. Fix the records named below '
+            '(for two references with the same id, give one a reference_label; '
+            'for a missing test_order, see the README, "Label rules"):\n'
+            + '\n'.join(problems),
         )
 
     def test_canonical_data_has_no_orphans(self):
@@ -296,6 +309,17 @@ class CanonicalHierarchyDataTests(SimpleTestCase):
             [],
             'resources/data/ holds rows with no children (add the children, or '
             'remove the unused row):\n' + '\n'.join(problems),
+        )
+
+    def test_canonical_data_has_no_edp_value_above_its_unit_bound(self):
+        # A drift entered in percent under the Ratio unit is 100x too large.
+        problems = edp_bound_problems('resources/data')
+        self.assertEqual(
+            problems,
+            [],
+            'resources/data/ holds EDP values above their unit bound (most '
+            'often a percent stored as a ratio; if a value is genuine, raise '
+            'its bound in EDP_UPPER_BOUNDS):\n' + '\n'.join(problems),
         )
 
 
@@ -329,6 +353,18 @@ class HierarchyGuardTests(SimpleTestCase):
     def test_bad_label_is_reported(self):
         tests = [{'specimen': 'P1|S1', 'label': 'T 1'}]
         self.assertEqual(len(label_problems(tests)), 1)
+
+    def test_a_label_that_is_not_text_is_reported(self):
+        for label in (None, 7):
+            with self.subTest(label=label):
+                records = [{'label': label}]
+                self.assertEqual(
+                    label_problems(records),
+                    [f'record 0: label {label!r} is not text'],
+                )
+                problems = derived_id_problems(records, DERIVE_ID['facility'])
+                self.assertEqual(len(problems), 1)
+                self.assertIn('cannot be derived', problems[0])
 
     def test_blank_label_is_reported_unless_allowed(self):
         records = [{'label': ''}]
@@ -436,6 +472,16 @@ class HierarchyGuardTests(SimpleTestCase):
         )
         self.assertEqual(self._check(self._data_dir_files(tests)), [expected])
 
+    def test_check_data_dir_reports_a_facility_label_that_is_not_text(self):
+        for label in (None, 7):
+            with self.subTest(label=label):
+                files = self._data_dir_files([])
+                files['facility.json'].append({'label': label})
+                problems = self._check(files)
+                self.assertIn(
+                    f'facility.json: record 1: label {label!r} is not text', problems
+                )
+
     def test_check_data_dir_names_the_file(self):
         files = self._data_dir_files([{'specimen': 'smith-2020|S1', 'label': 'T1'}])
         self.assertEqual(
@@ -517,6 +563,88 @@ class OrphanGuardTests(SimpleTestCase):
     def test_underivable_records_are_skipped(self):
         # derived_id_problems reports them; the orphan check mustn't crash.
         self.assertEqual(self._orphans({'facility.json': [{'name': 'X'}]}), [])
+
+
+class EdpBoundGuardTests(SimpleTestCase):
+    """Unit tests for edp_bound_problems, on small data directories."""
+
+    def _problems(self, files):
+        with tempfile.TemporaryDirectory() as data_dir:
+            for name, records in files.items():
+                with open(os.path.join(data_dir, name), 'w') as f:
+                    json.dump(records, f)
+            return edp_bound_problems(data_dir)
+
+    def _files(self, median=0.0037, edp_value=0.0037, alt_edp_value=None):
+        return {
+            'fragility_model.json': [
+                {'reference': 'Smith-2020', 'model_id': 'm1', 'edp_unit': 'Ratio'},
+                {'reference': 'Smith-2020', 'model_id': 'm2', 'edp_unit': 'g'},
+            ],
+            'fragility_curve.json': [
+                {'fragility_model': 'Smith-2020|m1', 'ds_rank': 1, 'median': median},
+                {'fragility_model': 'Smith-2020|m2', 'ds_rank': 1, 'median': 2.5},
+            ],
+            'observation.json': [
+                {
+                    'test': 'Smith-2020|S1|T1',
+                    'label': '01',
+                    'edp_unit': 'Ratio',
+                    'edp_value': edp_value,
+                    'alt_edp_unit': 'Ratio',
+                    'alt_edp_value': alt_edp_value,
+                },
+                {
+                    'test': 'Smith-2020|S1|T1',
+                    'label': '02',
+                    'edp_unit': 'g',
+                    'edp_value': 3.0,
+                    'alt_edp_unit': '',
+                    'alt_edp_value': None,
+                },
+            ],
+        }
+
+    def test_clean_data_passes(self):
+        # Values in units with no bound are not checked, however large.
+        self.assertEqual(self._problems(self._files()), [])
+
+    def test_ratio_bound_is_0_20(self):
+        self.assertEqual(EDP_UPPER_BOUNDS['Ratio'], 0.20)
+
+    def test_value_at_the_bound_passes(self):
+        files = self._files(median=0.20, edp_value=0.20, alt_edp_value=0.20)
+        self.assertEqual(self._problems(files), [])
+
+    def test_percent_curve_median_is_reported(self):
+        # Pali-2018 type1_fixed DS1 as first stored: 0.37 (%) for 0.0037.
+        self.assertEqual(
+            self._problems(self._files(median=0.37)),
+            [
+                (
+                    'fragility_curve.json: record 0: Smith-2020|m1 DS1 median '
+                    '0.37 is above the Ratio bound 0.2'
+                )
+            ],
+        )
+
+    def test_percent_observation_values_are_reported(self):
+        self.assertEqual(
+            self._problems(self._files(edp_value=0.37, alt_edp_value=1.05)),
+            [
+                (
+                    'observation.json: record 0: Smith-2020|S1|T1|01: '
+                    'edp_value 0.37 is above the Ratio bound 0.2'
+                ),
+                (
+                    'observation.json: record 0: Smith-2020|S1|T1|01: '
+                    'alt_edp_value 1.05 is above the Ratio bound 0.2'
+                ),
+            ],
+        )
+
+    def test_missing_files_hold_no_problems(self):
+        self.assertEqual(self._problems({}), [])
 
 
 class CanonicalJsonFormatTests(SimpleTestCase):

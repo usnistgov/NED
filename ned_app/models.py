@@ -363,13 +363,13 @@ class Observation(models.Model):
     legacy_prior_damage = models.TextField(
         _('prior damage'),
         blank=True,
-        help_text='Description of any prior damage that was noted during a previous test of this specimen. Should also describe if and how the specimen was repaired prior to this test. Empty if no prior damage was noted.',
+        help_text="Deprecated; new data goes in the test's prior_damage. Description of any prior damage that was noted during a previous test of this specimen. Should also describe if and how the specimen was repaired prior to this test. Empty if no prior damage was noted.",
     )
     legacy_prior_damage_repaired = models.TextField(
         _('is prior damage repaired'),
         max_length=255,
         blank=True,
-        help_text='TRUE if prior damage was noted and repaired prior to this test. FALSE if prior damage was noted and not repaired. Or, a general description of the previous damage that was repaired.',
+        help_text="Deprecated; new data goes in the test's prior_damage_repaired. TRUE if prior damage was noted and repaired prior to this test. FALSE if prior damage was noted and not repaired. Or, a general description of the previous damage that was repaired.",
     )
     edp_metric = models.CharField(
         _('edp metric'),
@@ -419,7 +419,7 @@ class Observation(models.Model):
         _('damage state rank'),
         blank=True,
         null=True,
-        help_text='Integer rank ordering this observed damage with other damage observed in the same specimen.',
+        help_text='Deprecated; the label now sets the order. Integer rank ordering this observed damage with other damage observed in the same specimen.',
     )
     ds_class = models.CharField(
         _('damage state class'),
@@ -1183,6 +1183,7 @@ class Test(models.Model):
         _('test order'),
         null=True,
         blank=True,
+        validators=[MinValueValidator(1)],
         help_text="The test's place in the specimen's test order, as the reference numbers it. Required when the specimen has more than one test; otherwise blank if not recorded.",
     )
     test_type = models.CharField(

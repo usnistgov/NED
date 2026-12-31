@@ -23,7 +23,7 @@ from ned_app.management.import_utils import (
 from ned_app.serialization.file_and_path_utiles import DATA_DIR
 from ned_app.validators import suggest_label, validate_label
 
-# Required in the header and non-blank on every row.
+# Non-blank on every row.
 IDENTITY_COLUMNS = ['reference', 'facility', 'specimen', 'test', 'observation']
 
 # CSV column -> record key, per level. A parent's columns must agree across
@@ -64,7 +64,7 @@ OBSERVATION_COLUMNS = [
     'notes',
 ]
 
-# The template's columns, in its order.
+# The template's columns, in its order. The header must hold exactly these.
 TEMPLATE_COLUMNS = [
     'reference',
     'program',
@@ -85,6 +85,16 @@ FILES = ['facility', 'program', 'specimen', 'test', 'observation']
 def _clean(value):
     """Strip a cell and normalize its line endings; a missing cell is blank."""
     return (value or '').replace('\r\n', '\n').replace('\r', '\n').strip()
+
+
+def _is_blank(row):
+    """Whether every cell of a CSV row is blank, extra cells included."""
+    # DictReader keeps the cells beyond the header as a list.
+    return not any(
+        _clean(cell)
+        for value in row.values()
+        for cell in (value if isinstance(value, list) else [value])
+    )
 
 
 def _stored(value):
@@ -167,28 +177,18 @@ class Command(BaseCommand):
                 'and try again.'
             )
 
-        missing = [c for c in IDENTITY_COLUMNS if c not in columns]
-        if missing:
-            raise CommandError(f'Missing required column(s): {", ".join(missing)}.')
+        self._check_header(columns)
 
-        if not raw_rows:
-            self.stdout.write('No data rows found in CSV file.')
-            return
-
-        unknown = find_unknown_columns(columns, TEMPLATE_COLUMNS)
-        if unknown:
-            self.stdout.write(
-                self.style.WARNING(
-                    f'Warning: unrecognized column(s) in CSV header: {unknown}.\n'
-                    'These columns will be ignored. Check for typos against the '
-                    'template.'
-                )
-            )
-
+        # Excel can save empty rows below the data; skipping them keeps the
+        # other rows' numbers.
         rows = [
             (num, {c: _clean(row.get(c)) for c in TEMPLATE_COLUMNS})
             for num, row in enumerate(raw_rows, start=2)
+            if not _is_blank(row)
         ]
+        if not rows:
+            self.stdout.write('No data rows found in CSV file.')
+            return
 
         # ------------------------------------------------------------------
         # Resolve each level against the data directory's JSON, top down.
@@ -235,6 +235,9 @@ class Command(BaseCommand):
             return
 
         write_json_files(files, data_dir=data_dir)
+        self.stdout.write('New observation ids, for linking to fragility models:')
+        for record in self.new['observation']:
+            self.stdout.write(f'  {DERIVE_ID["observation"](record)}')
         for record in self.new['facility']:
             self.stdout.write(
                 self.style.WARNING(
@@ -249,6 +252,32 @@ class Command(BaseCommand):
                 f'result first.\n{FIXTURE_STEPS}'
             )
         )
+
+    def _check_header(self, columns):
+        """
+        Refuse a header that isn't the template's, in any column order.
+
+        A misspelled or missing column would otherwise read as blank on every
+        row, and ingest accepts a blank in most of them, edp_value included.
+        """
+        problems = []
+        missing = [c for c in TEMPLATE_COLUMNS if c not in columns]
+        if missing:
+            problems.append(f'missing column(s): {", ".join(missing)}')
+        unknown = find_unknown_columns(columns, TEMPLATE_COLUMNS)
+        if unknown:
+            problems.append(f'unrecognized column(s): {", ".join(unknown)}')
+        repeated = [c for c in TEMPLATE_COLUMNS if columns.count(c) > 1]
+        if repeated:
+            problems.append(f'repeated column(s): {", ".join(repeated)}')
+        if problems:
+            raise CommandError(
+                "The CSV header does not match the template's:\n"
+                + ''.join(f'  - {problem}\n' for problem in problems)
+                + 'Every template column must be there once, spelled as in '
+                'resources/import_templates/observation_template.csv. Leave the '
+                'cells of an optional column blank rather than removing it.'
+            )
 
     # -- errors -----------------------------------------------------------
 
@@ -630,7 +659,8 @@ class Command(BaseCommand):
                         f'{specimen_id!r} has no test_order, and a specimen '
                         'with several tests needs one on each. This command '
                         'never changes a stored test, so set its order in '
-                        'test.json first',
+                        'test.json first. If the paper gives no basis for an '
+                        'order, raise it before importing',
                     )
 
     def _build_observations(self, rows, test_of):
@@ -745,7 +775,9 @@ class Command(BaseCommand):
 
         if failed:
             raise CommandError(
-                'Dry run failed: see the errors above. No changes were written.'
+                'Dry run failed: see the errors above. No changes were written. '
+                f'Fix the CSV, or the files in {data_dir}; the scratch copy that '
+                'the errors name is gone.'
             )
         self.stdout.write(
             self.style.SUCCESS(

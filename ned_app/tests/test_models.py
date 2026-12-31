@@ -709,6 +709,19 @@ class SpecimenAndTestModelTest(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             self.make_test('x', test_order=7)
 
+    def test_test_order_starts_at_one(self):
+        Test(
+            specimen=self.specimen,
+            label='1',
+            test_order=1,
+            test_type='Dynamic, uniaxial',
+        ).clean_fields(exclude=['test_id', 'test_type'])
+        with self.assertRaises(ValidationError) as cm:
+            Test(specimen=self.specimen, label='0', test_order=0).clean_fields(
+                exclude=['test_id', 'test_type']
+            )
+        self.assertEqual(list(cm.exception.message_dict), ['test_order'])
+
     def test_two_null_test_orders_are_accepted(self):
         self.make_test('a')
         self.make_test('b')

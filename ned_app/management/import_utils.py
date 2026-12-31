@@ -120,8 +120,8 @@ def build_pk_set(records, pk_fields):
     """
     pk_set = set()
     for rec in records:
-        # A record holding only a _comment is a note (ingest would reject it);
-        # one with data is a real record.
+        # A record holding only a _comment is a note, which ingest skips; one
+        # with data is a real record.
         if set(rec) == {'_comment'}:
             continue
         pk_tuple = tuple(str(rec.get(f, '') or '') for f in pk_fields)

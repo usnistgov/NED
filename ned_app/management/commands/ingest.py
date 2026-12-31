@@ -5,6 +5,7 @@ from django.core.exceptions import ValidationError
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
+from ned_app.json_guards import missing_order_problems
 from ned_app.models import (
     Component,
     ComponentFragilityModelBridge,
@@ -174,6 +175,9 @@ class Command(BaseCommand):
                 'lookup_deriver': lambda item: {
                     'test_id': f'{item["specimen"]}|{item["label"]}'
                 },
+                # Needs all of a specimen's tests, so the serializer, which
+                # sees one record at a time, can't check it.
+                'file_check': missing_order_problems,
             },
             {
                 'model': FragilityModel,
@@ -195,9 +199,6 @@ class Command(BaseCommand):
                 'lookup_deriver': lambda item: {
                     'observation_id': f'{item["test"]}|{item["label"]}'
                 },
-                # Old-shape keys (e.g. ds_rank, now legacy_ds_rank) would
-                # otherwise be dropped silently, losing their values.
-                'reject_unknown_keys': True,
             },
             {
                 'model': ObservationFragilityModelBridge,
@@ -221,8 +222,11 @@ class Command(BaseCommand):
                 data_file=config['file'],
                 lookup_field=config['lookup_field'],
                 lookup_deriver=config.get('lookup_deriver'),
-                reject_unknown_keys=config.get('reject_unknown_keys', False),
+                file_check=config.get('file_check'),
             )
+        total_failed += self._report_unread_files({
+            config['file'] for config in processing_config
+        })
 
         if total_failed:
             raise CommandError(
@@ -235,6 +239,35 @@ class Command(BaseCommand):
             self.style.SUCCESS('\nAll data ingestion tasks completed successfully.')
         )
 
+    def _report_unread_files(self, known_files):
+        """
+        Report JSON files in the data directory that no step reads.
+
+        Their records would otherwise be missing from the database without
+        notice, e.g. an experiment.json kept while resolving a merge conflict.
+
+        Args:
+            known_files (set[str]): The file names this command reads.
+
+        Returns:
+            int: The number of unread files.
+        """
+        data_dir = self.data_dir or build_json_data_file_path('')
+        if not os.path.isdir(data_dir):
+            return 0
+        unread = sorted(
+            name
+            for name in os.listdir(data_dir)
+            if name.endswith('.json') and name not in known_files
+        )
+        for name in unread:
+            self.stderr.write(
+                f'Error: {name} is not one of the data files, so none of its '
+                'records were read. Remove it, or move its records to the file '
+                'they belong in.'
+            )
+        return len(unread)
+
     def _process_data_file(
         self,
         model_class,
@@ -242,7 +275,7 @@ class Command(BaseCommand):
         data_file,
         lookup_field,
         lookup_deriver=None,
-        reject_unknown_keys=False,
+        file_check=None,
     ):
         """
         Process a JSON data file for a given model.
@@ -255,8 +288,10 @@ class Command(BaseCommand):
             serializer_class: The serializer class for validation and saving.
             data_file (str): The name of the JSON file to process.
             lookup_field (list): List of field names used to identify existing records.
-            reject_unknown_keys (bool): Fail any record with a key that is not
-                one of the serializer's fields (``_comment`` is allowed).
+            lookup_deriver (callable | None): Builds the lookup from a record
+                whose id is derived rather than stored.
+            file_check (callable | None): Checks a rule that spans the file's
+                records; returns one line per problem, each counted as a failure.
 
         Returns:
             int: The number of failures (unreadable file or invalid records).
@@ -284,6 +319,9 @@ class Command(BaseCommand):
             self.stderr.write(f'Error: Invalid JSON in {data_filepath}: {ex}')
             return 1
 
+        # A record holding only a _comment is a note, not data.
+        data = [item for item in data if set(item) != {'_comment'}]
+
         known_keys = {*serializer_class.Meta.fields, '_comment'}
         for item in data:
             lookup_params = None
@@ -305,13 +343,15 @@ class Command(BaseCommand):
                         field: item.get(field) for field in lookup_field
                     }
                     have_lookup = all(field in item for field in lookup_field)
-                if reject_unknown_keys:
-                    unknown = sorted(set(item) - known_keys)
-                    if unknown:
-                        raise ValueError(
-                            f'unknown key(s) {", ".join(map(repr, unknown))}: not '
-                            f'{model_name} fields (renamed or moved to another table?)'
-                        )
+                # The serializers ignore a key they don't know, so a misspelled
+                # or old one would lose its value without an error.
+                unknown = sorted(set(item) - known_keys)
+                if unknown:
+                    raise ValueError(
+                        f'unknown key(s) {", ".join(map(repr, unknown))}: not '
+                        f'{model_name} fields (misspelled, renamed or moved to '
+                        'another table?)'
+                    )
                 instance = None
 
                 if have_lookup:
@@ -350,6 +390,10 @@ class Command(BaseCommand):
                 self.stderr.write(f'Error processing {model_name} [{record_label}]:')
                 for line in _format_errors(ex):
                     self.stderr.write(f'    - {line}')
+
+        for problem in file_check(data) if file_check else []:
+            failed_count += 1
+            self.stderr.write(f'Error in {data_file}: {problem}')
 
         self.stdout.write(
             self.style.SUCCESS(
