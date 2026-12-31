@@ -319,10 +319,10 @@ class TestObservationFlatView:
         assert selected
         assert selected <= columns, sorted(selected - columns)
 
-    def test_connect_fails_on_a_database_from_before_the_cutover(
+    def test_connect_fails_on_a_database_with_the_old_columns(
         self, db_module, fixture_db_path
     ):
-        # Before the cutover the column was ds_rank. SQLite accepts the view
+        # legacy_ds_rank used to be ds_rank. SQLite accepts the view
         # anyway, so only _connect()'s probe turns this into an error.
         conn = sqlite3.connect(fixture_db_path)
         try:

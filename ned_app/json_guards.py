@@ -4,8 +4,9 @@ JSON-level guards on a data directory (resources/data/ by default).
 Derived ids are not stored in the JSON, and every child file stores its
 parent's derived id, so these checks catch an id that can't be built, a
 case-only duplicate and a dangling parent before ingest does. They also hold
-the one rule that spans rows: every test of a specimen with several tests
-has a test_order.
+the one rule that spans rows, which ingest runs too: every test of a specimen
+with several tests has a test_order. Separate guards report unused rows and EDP values too large
+for their unit.
 """
 
 import json
@@ -16,13 +17,21 @@ from django.core.exceptions import ValidationError
 from ned_app.models import derive_reference_id
 from ned_app.validators import validate_label
 
+
+def _facility_id(record):
+    """A facility's label is its id, so unlike the joined ids it must be text."""
+    if not isinstance(record['label'], str):
+        raise TypeError(f'label {record["label"]!r} is not text')
+    return record['label']
+
+
 # How each file's derived id is rebuilt from a record, as ingest derives it
 # for its lookup.
 DERIVE_ID = {
     'reference': lambda r: derive_reference_id(
         r.get('reference_label', '') or '', r['csl_data']
     ),
-    'facility': lambda r: r['label'],
+    'facility': _facility_id,
     'program': lambda r: r.get('label') or r['reference'],
     'specimen': lambda r: f'{r["program"]}|{r["label"]}',
     'test': lambda r: f'{r["specimen"]}|{r["label"]}',
@@ -89,6 +98,9 @@ def label_problems(records, allow_blank=False):
     for index, record in enumerate(records):
         label = record.get('label', '')
         if allow_blank and not label:
+            continue
+        if not isinstance(label, str):
+            problems.append(f'record {index}: label {label!r} is not text')
             continue
         try:
             validate_label(label)
@@ -183,8 +195,8 @@ def _load(path, name):
     if not os.path.exists(file_path):
         return []
     with open(file_path, 'r', encoding='utf-8') as f:
-        # Ignore the _comment key, as ingest does; a record that is only a
-        # comment is a note (ingest would reject it).
+        # Ignore the _comment key, and skip a record that is only a comment
+        # (a note), as ingest does.
         records = [
             {k: v for k, v in r.items() if k != '_comment'} for r in json.load(f)
         ]
@@ -274,5 +286,69 @@ def orphan_problems(path):
             if derived not in used:
                 problems.append(
                     f'{name}.json: record {index}: {derived} has no {child}'
+                )
+    return problems
+
+
+# Largest plausible value per EDP unit; the largest genuine Ratio is 0.16
+# (FEMA P-58 B2023.051-053). To exceed a bound, verify the value against its
+# source, then raise the bound with a comment naming the record.
+EDP_UPPER_BOUNDS = {'Ratio': 0.20}
+
+
+def edp_bound_problems(path):
+    """
+    Report fragility medians and observation EDP values above their unit's bound.
+
+    A curve takes its unit from its fragility model's edp_unit. An observation
+    is checked on edp_value against edp_unit and on alt_edp_value against
+    alt_edp_unit. Kept out of check_data_dir, as orphan_problems is: it judges
+    the values, not the structure.
+
+    Args:
+        path (str): The directory holding the JSON files.
+
+    Returns:
+        list[str]: One line per value above its bound, prefixed with its file;
+            empty when every value is within bounds.
+    """
+    units = {}
+    for record in _load(path, 'fragility_model'):
+        try:
+            units[f'{record["reference"]}|{record["model_id"]}'] = record['edp_unit']
+        except KeyError:
+            # Ingest rejects a model without these keys.
+            continue
+
+    problems = []
+    for index, curve in enumerate(_load(path, 'fragility_curve')):
+        model = curve.get('fragility_model')
+        unit = units.get(model)
+        bound = EDP_UPPER_BOUNDS.get(unit)
+        median = curve.get('median')
+        if bound is not None and median is not None and median > bound:
+            problems.append(
+                f'fragility_curve.json: record {index}: {model} DS'
+                f'{curve.get("ds_rank")} median {median} is above the {unit} '
+                f'bound {bound}'
+            )
+
+    for index, observation in enumerate(_load(path, 'observation')):
+        try:
+            name = f'record {index}: {DERIVE_ID["observation"](observation)}'
+        except (KeyError, IndexError, TypeError):
+            # derived_id_problems reports it.
+            name = f'record {index}'
+        for unit_key, value_key in (
+            ('edp_unit', 'edp_value'),
+            ('alt_edp_unit', 'alt_edp_value'),
+        ):
+            unit = observation.get(unit_key)
+            bound = EDP_UPPER_BOUNDS.get(unit)
+            value = observation.get(value_key)
+            if bound is not None and value is not None and value > bound:
+                problems.append(
+                    f'observation.json: {name}: {value_key} {value} is above '
+                    f'the {unit} bound {bound}'
                 )
     return problems

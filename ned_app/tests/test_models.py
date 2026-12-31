@@ -709,6 +709,19 @@ class SpecimenAndTestModelTest(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             self.make_test('x', test_order=7)
 
+    def test_test_order_starts_at_one(self):
+        Test(
+            specimen=self.specimen,
+            label='1',
+            test_order=1,
+            test_type='Dynamic, uniaxial',
+        ).clean_fields(exclude=['test_id', 'test_type'])
+        with self.assertRaises(ValidationError) as cm:
+            Test(specimen=self.specimen, label='0', test_order=0).clean_fields(
+                exclude=['test_id', 'test_type']
+            )
+        self.assertEqual(list(cm.exception.message_dict), ['test_order'])
+
     def test_two_null_test_orders_are_accepted(self):
         self.make_test('a')
         self.make_test('b')
@@ -716,6 +729,21 @@ class SpecimenAndTestModelTest(TestCase):
 
     def test_effective_reference_falls_back_to_program(self):
         self.assertEqual(self.specimen.effective_reference_id, 'Smith-2020')
+
+    def test_effective_reference_is_the_specimens_own_if_set(self):
+        self.specimen.reference = Reference.objects.create(
+            reference_id='Jones-2021',
+            csl_data={
+                'type': 'article-journal',
+                'title': 'A report on one specimen',
+                'author': [{'family': 'Jones', 'given': 'Ann'}],
+                'issued': {'date-parts': [[2021]]},
+            },
+        )
+        self.specimen.save()
+        specimen = Specimen.objects.get(pk=self.specimen.pk)
+        self.assertEqual(specimen.effective_reference_id, 'Jones-2021')
+        self.assertEqual(specimen.program.reference_id, 'Smith-2020')
 
 
 class DamagedByEarlierTestTest(TestCase):
@@ -787,6 +815,12 @@ class DamagedByEarlierTestTest(TestCase):
         self.assertIs(
             self.make_test('2', test_order=2).damaged_by_earlier_test, False
         )
+
+    def test_false_when_only_the_test_itself_holds_observations(self):
+        self.make_test('1', test_order=1)
+        second = self.make_test('2', test_order=2)
+        self.observe(second)
+        self.assertIs(second.damaged_by_earlier_test, False)
 
     def test_none_when_the_order_is_not_recorded(self):
         ordered = self.make_test('1', test_order=1)
