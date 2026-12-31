@@ -44,12 +44,20 @@ html, body, [data-testid="stAppViewContainer"] {
 [data-testid="stMainBlockContainer"] {
     padding-top: 5rem;
 }
+/* These styles and the scripts in utils.py show nothing, but each would still
+   get a gap of its own above the page title. Scripts are the only thing the
+   app draws with st.iframe. Not `display: none`, so that they surely run. */
+[data-testid="stElementContainer"]:has(> [data-testid="stIFrame"]),
+[data-testid="stElementContainer"]:has([data-testid="stMarkdownContainer"] > style) {
+    position: absolute;
+}
 
 /* ── Main header area ── */
 .ned-header h1 {
     font-size: 1.75rem;
     font-weight: 700;
     color: #1a1a2e;
+    padding-top: 0;
     margin-bottom: 0.15rem;
 }
 .ned-header p {
@@ -171,12 +179,12 @@ div[data-testid="stSelectbox"] > div {
 
 /* ── Clickable table rows ── */
 /* Each data row is wrapped in a container keyed "row-*" (components.py,
-   experiments_table.py, fragility_models_table.py) so the whole row acts as
-   a single click target for its detail page, replacing a separate "View"
-   button. `st.columns()` renders as one flex box per row, so shading the
+   record_table.py) so the whole row acts as a single click target for its
+   detail page, replacing a separate "View" button. `st.columns()` renders as one flex box per row, so shading the
    row container's own background on hover paints continuously behind the
    inter-column gaps too, with no seam at the column boundaries. The row's
-   actual navigation is still a real st.page_link anchor — kept for the same
+   actual navigation is still a real st.page_link anchor (a st.button in the
+   component list, which opens on the page it is on) — kept for the same
    single-history-entry navigation and scroll-restore reasons as the Back
    links above — just visually hidden (not `display:none`, which would drop
    it from the tab order) and reached by anywhere-in-row clicks via the
@@ -195,7 +203,9 @@ div[data-testid="stSelectbox"] > div {
     cursor: pointer;
 }
 [class*="st-key-row-"]
-    div[data-testid="stElementContainer"]:has(a[data-testid="stPageLink-NavLink"]) {
+    div[data-testid="stElementContainer"]:has(
+        a[data-testid="stPageLink-NavLink"], button
+    ) {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -205,6 +215,97 @@ div[data-testid="stSelectbox"] > div {
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+}
+
+/* ── Record tables (record_table.py) ── */
+/* The header labels are buttons that sort, and look like the headers of the
+   component list until the pointer is on them. */
+[class*="_table-header"] {
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 0.4rem;
+}
+[class*="_table-header"] button {
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    text-align: inherit;
+    vertical-align: top;
+}
+[class*="_table-header"] button p {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: inherit;
+    white-space: normal;
+}
+/* The info icon, which upper case would turn into another character, and the
+   arrow of the column that the table is sorted by. */
+[class*="_table-header"] button p span {
+    font-size: 0.75rem;
+    font-weight: 400;
+    text-transform: none;
+}
+[class*="_table-header"] button:hover p {
+    color: rgb(28, 98, 185);
+}
+.ned-cell {
+    display: block;
+    font-size: 0.88rem;
+    line-height: 1.45;
+}
+/* With many columns in a narrow window, a long word gets a hyphen where it has
+   to break. */
+.ned-cell,
+[class*="_table-header"] button p {
+    hyphens: auto;
+}
+/* The active filters. */
+[class*="_filter-chips"] button[kind="secondary"] {
+    min-height: 0;
+    padding: 0.1rem 0.7rem;
+    border-radius: 1rem;
+    border-color: rgba(28, 98, 185, 0.35);
+    background-color: rgba(28, 98, 185, 0.08);
+}
+[class*="_filter-chips"] button[kind="secondary"] :is(p, span) {
+    font-size: 0.85rem;
+    color: rgb(28, 98, 185);
+}
+
+/* ── Component list ── */
+/* The list scrolls in a box of fixed height (components.py), so its header row
+   is pinned to the top of the box and the rows sit closer together than in the
+   full-page tables. */
+.st-key-component-list {
+    gap: 0;
+    padding-top: 0;
+}
+/* Streamlit wraps the header row in a box of its own size, so that box is the
+   one that has to stick. */
+.st-key-component-list > :has(> .st-key-component-list-header) {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.st-key-component-list-header {
+    padding: 0.6rem 0.5rem 0.4rem;
+    background-color: #ffffff;
+    border-bottom: 2px solid #e0e0e0;
+}
+.st-key-component-list [class*="st-key-row-"] {
+    padding: 0.35rem 0.5rem;
+}
+.st-key-component-list .st-key-row-comp-selected,
+.st-key-component-list .st-key-row-comp-selected:hover {
+    background-color: rgba(28, 98, 185, 0.12);
+    box-shadow: inset 3px 0 0 rgb(28, 98, 185);
+}
+
+/* Has a script but nothing to show; see follow_browser_url in utils.py. */
+.st-key-browser-url {
+    display: none;
 }
 
 /* ── Component detail attribute grid ── */

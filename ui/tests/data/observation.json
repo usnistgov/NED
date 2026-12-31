@@ -1,0 +1,80 @@
+[
+    {
+        "ds_class": "Consequential",
+        "ds_description": "Cracking observed",
+        "edp_metric": "Story Drift Ratio",
+        "edp_unit": "Ratio",
+        "edp_value": 0.02,
+        "label": "01",
+        "legacy_ds_rank": 1,
+        "notes": "Damage taken from Table 2",
+        "test": "Smith-2020|S1|1"
+    },
+    {
+        "ds_class": "No damage",
+        "ds_description": "No visible damage",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 0.5,
+        "label": "01",
+        "legacy_ds_rank": 1,
+        "test": "Jones-2021|S2|1"
+    },
+    {
+        "ds_class": "Inconsequential",
+        "ds_description": "Gasket displaced",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 0.9,
+        "label": "01",
+        "test": "Jones-2021|S2|2"
+    },
+    {
+        "ds_class": "Consequential",
+        "ds_description": "Glass cracked",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 1.4,
+        "label": "02",
+        "test": "Jones-2021|S2|2"
+    },
+    {
+        "ds_class": "No damage",
+        "ds_description": "No visible damage",
+        "edp_metric": "Story Drift Ratio",
+        "edp_unit": "Ratio",
+        "edp_value": 0.01,
+        "label": "01",
+        "legacy_ds_rank": 1,
+        "test": "Smith-2020|S3|1"
+    },
+    {
+        "ds_class": "Consequential",
+        "ds_description": "Joint leakage",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 0.8,
+        "label": "01",
+        "legacy_ds_rank": 1,
+        "test": "Lee-2022|S1|1"
+    },
+    {
+        "ds_class": "Consequential",
+        "ds_description": "Pipe fractured",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 1.5,
+        "label": "02",
+        "test": "Lee-2022|S1|1"
+    },
+    {
+        "ds_class": "Consequential",
+        "ds_description": "Brace buckling",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "edp_value": 1.2,
+        "label": "01",
+        "legacy_ds_rank": 2,
+        "test": "Lee-2022|S2|1"
+    }
+]

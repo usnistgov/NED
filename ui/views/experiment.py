@@ -9,6 +9,8 @@ from db import (
     get_reference,
 )
 from utils import FIELD_HELP, attr, build_citation, fmt
+from views.components import link_back_params
+from views.experiments_table import with_reference
 from views.fragility_models_table import render_fragility_models_table
 
 
@@ -20,7 +22,7 @@ def render(pages: dict) -> None:
 
     # Deep-link backfill, same as the fragility model view: a URL with only
     # `?experiment=` (no `component`) needs the owning component looked up
-    # before "Back to Component" is drawn. Only write st.query_params when
+    # before the link back is drawn. Only write st.query_params when
     # it's actually missing — see the matching comment in fragility_model.py
     # for why re-asserting an unchanged value on every rerun is harmful.
     component_id = st.query_params.get('component', '') or st.session_state.get(
@@ -34,9 +36,9 @@ def render(pages: dict) -> None:
         st.session_state['selected_component_id'] = component_id
 
     st.page_link(
-        pages['component_detail'],
+        pages['components'],
         label='← Back to Component',
-        query_params={'component': component_id},
+        query_params=link_back_params(component_id, show='observations'),
     )
 
     df_exp_detail = get_experiment_detail(experiment_id)
@@ -139,4 +141,9 @@ def render(pages: dict) -> None:
     if df_fm.empty:
         st.info('No fragility models currently cite this experiment.')
     else:
-        render_fragility_models_table(df_fm, pages, component_id=component_id)
+        render_fragility_models_table(
+            with_reference(df_fm),
+            pages,
+            table_id=f'exp_{experiment_id}',
+            component_id=component_id,
+        )

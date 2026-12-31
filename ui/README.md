@@ -10,7 +10,8 @@ An interactive data explorer for seismic fragility and consequence modeling of n
 | Data type | Count | Description |
 |---|---|---|
 | Components | 71 | Nonstructural building component types classified by NISTIR taxonomy |
-| Experiments | 2,393+ | Individual experimental test observations with damage state classifications |
+| Specimens | 900+ | Tested installations of a component, each with one or more tests |
+| Observations | 2,400+ | Individual experimental test observations with damage state classifications |
 | Fragility Models | 511 | Lognormal fragility models with curve parameters (median, beta) per damage state |
 | Fragility Curves | 1,008 | Individual damage-state curves within fragility models |
 | References | 63 | Research publications and studies |
@@ -48,19 +49,31 @@ Always override the defaults before deploying to a shared environment. See [DEPL
 
 ## App pages
 
-### About NED
-
-Project overview with aggregate statistics (total experiments, fragility models, etc.) and a description of the database architecture.
-
 ### Component database
 
-Browse all 71 component types. Components follow a four-level NISTIR taxonomy:
+The page the app opens on. Pick a component in the list at the top, and its records appear below on the same page. Three buttons choose which records to show: **Specimens**, **Observations** or **Fragility Models**. A button is greyed out when the component has no records of that kind.
+
+A record has more fields than fit across the page, so each table shows a few of them to start with:
+
+- **Sort** by clicking a column's header. Click again for the opposite order, and once more for the original order.
+- **Filter** by any field, whether or not it has a column. The active filters are listed above the table, and clicking one removes it. The menu leaves out fields that are the same for every record in the table.
+- **Columns** chooses which fields are shown, up to nine at a time. The choice applies to every table of that kind, so it stays when you pick another component. The menu leaves out fields that are blank for every record in the table.
+
+The CSV download has every field of the rows that the filters leave. For fragility models, it has one row per damage state.
+
+The tables on the Fragility Model Detail and Experiment Detail pages can be sorted, filtered and given other columns in the same way.
+
+Components follow a four-level NISTIR taxonomy:
 
 **Major Group → Group → Element → Subelement**
 
 For example: *Mechanical, Electrical, Plumbing → Fire Protection → Sprinkler Systems → Horizontal Piping*
 
-Users can filter by Major Group and Group using dropdowns, or search by component ID, name, or element classification. Each component links to a detail page showing its associated fragility models and experimental data, both downloadable as CSV.
+The list can be filtered by Major Group or Group, or searched by component ID, name, or element classification. It shows how many specimens, observations and fragility models each component has. Components with no records yet are listed too.
+
+### Compare Fragilities
+
+Plots two fragility models together and lists their attributes and damage states side by side.
 
 ### Fragility Model Detail
 
@@ -74,30 +87,34 @@ Shows all metadata for an individual test observation: specimen identifier, test
 
 Renders the human-readable data dictionary (`assets/data_dictionary.md`): a field-by-field description of the main database tables, including definitions, accepted data types, bounds, and the exact values allowed in choice fields.
 
+### About NED
+
+Project overview with aggregate statistics (total specimens, observations and fragility models) and a description of the database architecture.
+
 ## Deep linking
 
 Each page has its own URL path, so links can be bookmarked and shared directly:
 
 | URL pattern | Page |
 |---|---|
-| `/component?component=<id>` | Component detail |
+| `/?component=<id>` | A component's records |
+| `/?component=<id>&show=<records>` | The same, showing its `specimens`, `observations` or `fragility-models` |
 | `/fragility-model?fragility_model=<id>` | Fragility model detail |
 | `/experiment?experiment=<id>` | Experiment detail |
 
-Older bare-root links (e.g. `?component=<id>` with no path) still work — they redirect to
-the matching page above automatically.
+Older links still work. A bare-root `?fragility_model=<id>` or `?experiment=<id>` redirects to
+the matching page above, and `/component?component=<id>` opens the same page as `/?component=<id>`.
 
 ## Testing
 
 `ui/tests/` covers the parts of the UI that don't require a running browser: pure
 helper functions (`utils.py`, `auth.py::_load_credentials`, the component-search
 synonym expansion in `views/components.py`) and the SQLite query functions in
-`db.py`, run against a small hand-seeded fixture database built fresh in-memory
-for each test (no real `db.sqlite3` needed). `test_navigation.py` adds
-`AppTest`-based routing smoke tests on top of that — deep links, the legacy
-root-URL redirect, and the default page. `AppTest` can't press the browser's
-Back button or click the top nav bar, so those still need a browser-driven
-check; see the notes at the top of that file.
+`db.py`, run against a small test database (no real `db.sqlite3` needed).
+`test_navigation.py` adds `AppTest`-based routing smoke tests on top of that —
+deep links, the legacy root-URL redirect, and the default page. `AppTest` can't
+press the browser's Back button or click the top nav bar, so those still need a
+browser-driven check; see the notes at the top of that file.
 
 **Install and run:**
 
@@ -110,6 +127,13 @@ Run from the NED repository root (not from inside `ui/`), because `ui/tests/conf
 puts `ui/` on `sys.path` itself so the tests can use the same flat imports
 (`from db import ...`) that `ui/`'s own modules use. This is also what CI runs
 (`ui_test` job in `.github/workflows/ci.yml`).
+
+**The test database** is built once per test session by the real
+`manage.py migrate` and `manage.py ingest`, from the records in
+`ui/tests/data/`, and each test gets its own copy. Its tables therefore
+always match `ned_app/models.py`. To give the tests a new record, add it to those
+files in the format of `resources/data/`; an optional field can be left out.
+`_template_db_path` in `ui/tests/conftest.py` lists what the records cover.
 
 ## Database schema
 
@@ -147,7 +171,6 @@ All data lives in a single SQLite file. The app is strictly read-only.
 ├── views/                      # One module per page
 │   ├── home.py
 │   ├── components.py
-│   ├── component_detail.py
 │   ├── fragility_model.py
 │   ├── experiment.py
 │   └── data_dictionary.py

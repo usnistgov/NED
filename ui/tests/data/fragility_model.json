@@ -1,0 +1,23 @@
+[
+    {
+        "comp_description": "Wall panel fragility",
+        "edp_metric": "Story Drift Ratio",
+        "edp_unit": "Ratio",
+        "model_id": "M1",
+        "reference": "Smith-2020"
+    },
+    {
+        "comp_description": "Riser pipe fragility",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "model_id": "M1",
+        "reference": "Lee-2022"
+    },
+    {
+        "comp_description": "Riser bracing fragility",
+        "edp_metric": "Peak Floor Acceleration, horizontal",
+        "edp_unit": "g",
+        "model_id": "M2",
+        "reference": "Lee-2022"
+    }
+]

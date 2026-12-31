@@ -68,32 +68,57 @@ class TestShapeComponentsDf:
 class TestGetComponents:
     def test_returns_one_row_per_component(self, db_module):
         df = db_module.get_components()
-        assert sorted(df['ID'].tolist()) == ['B2011', 'B2012', 'B3010', 'D2010']
+        assert sorted(df['ID'].tolist()) == ['B2011', 'B2012', 'B3011', 'D4011']
 
-    def test_test_and_fragility_model_counts(self, db_module):
+    def test_specimen_observation_and_fragility_model_counts(self, db_module):
         df = db_module.get_components().set_index('ID')
-        # B2011 has two experiments (Smith-2020|S1|1|01, Smith-2020|S3|1|01)
-        # and one fragility model, linked through both bridge tables.
-        assert df.loc['B2011', '# Tests'] == 2
+        # B2011 has two specimens with one observation each, and one fragility
+        # model.
+        assert df.loc['B2011', '# Specimens'] == 2
+        assert df.loc['B2011', '# Observations'] == 2
         assert df.loc['B2011', '# Fragility Models'] == 1
-        # B3010 has neither.
-        assert df.loc['B3010', '# Tests'] == 0
-        assert df.loc['B3010', '# Fragility Models'] == 0
+        # B3011 has none.
+        assert df.loc['B3011', '# Specimens'] == 0
+        assert df.loc['B3011', '# Observations'] == 0
+        assert df.loc['B3011', '# Fragility Models'] == 0
+
+    def test_a_specimen_tested_twice_counts_once(self, db_module):
+        # B2012's one specimen has 2 tests and 3 observations, so counting the
+        # wrong record gives a different number.
+        df = db_module.get_components().set_index('ID')
+        assert df.loc['B2012', '# Specimens'] == 1
+        assert df.loc['B2012', '# Observations'] == 3
+
+    def test_specimens_that_share_a_name_are_counted_apart(
+        self, db_module, fixture_db_path
+    ):
+        # Papers reuse names such as "S1", so the count must go by id.
+        conn = sqlite3.connect(fixture_db_path)
+        try:
+            conn.execute(
+                "UPDATE ned_app_specimen SET name = 'S1' "
+                "WHERE specimen_id = 'Smith-2020|S3'"
+            )
+            conn.commit()
+        finally:
+            conn.close()
+        df = db_module.get_components().set_index('ID')
+        assert df.loc['B2011', '# Specimens'] == 2
 
     def test_counts_deduplicate_the_join_cross_product(self, db_module):
-        """D2010 has 2 experiments and 2 fragility models, which the two
-        LEFT JOINs in _COMPONENTS_QUERY expand into 4 rows before the
-        aggregate runs. Both counts must report 2, not 4 -- dropping either
-        COUNT(DISTINCT ...) yields 4 here.
+        """D4011 has 2 specimens, 3 observations and 2 fragility models, which
+        the two LEFT JOINs in _COMPONENTS_QUERY expand into 6 rows before the
+        aggregate runs. Dropping any of the COUNT(DISTINCT ...) yields 6 here.
         """
         df = db_module.get_components().set_index('ID')
-        assert df.loc['D2010', '# Tests'] == 2
-        assert df.loc['D2010', '# Fragility Models'] == 2
+        assert df.loc['D4011', '# Specimens'] == 2
+        assert df.loc['D4011', '# Observations'] == 3
+        assert df.loc['D4011', '# Fragility Models'] == 2
 
     def test_group_letter_prefix_applied_through_full_query(self, db_module):
         df = db_module.get_components().set_index('ID')
         assert df.loc['B2011', 'Group'] == 'B20 - Exterior Enclosure'
-        assert df.loc['B3010', 'Group'] == 'B30 - Roofing'
+        assert df.loc['B3011', 'Group'] == 'B30 - Roofing'
 
     def test_result_is_cached_across_calls(self, db_module, monkeypatch):
         """The second call must be served from cache without re-querying.
@@ -122,9 +147,31 @@ class TestGetComponents:
         pd.testing.assert_frame_equal(first, second)
 
 
+class TestGetDatabaseTotals:
+    def test_counts_each_record_once(self, db_module, fixture_db_path):
+        # A second component for Smith-2020|M1. Adding up the components' counts
+        # would now report 4 fragility models.
+        conn = sqlite3.connect(fixture_db_path)
+        try:
+            conn.execute(
+                'INSERT INTO ned_app_componentfragilitymodelbridge '
+                "(component_id, fragility_model_id) VALUES ('B.20.1.2', "
+                "'Smith-2020|M1')"
+            )
+            conn.commit()
+        finally:
+            conn.close()
+        assert db_module.get_components()['# Fragility Models'].sum() == 4
+        assert db_module.get_database_totals() == {
+            'specimens': 5,
+            'observations': 8,
+            'fragility_models': 3,
+        }
+
+
 class TestGetMajorGroups:
     def test_returns_sorted_unique_major_groups(self, db_module):
-        assert db_module.get_major_groups() == ['B - SHELL', 'D - SERVICES']
+        assert db_module.get_major_groups() == ['B - Shell', 'D - Services']
 
 
 class TestGetGroups:
@@ -133,41 +180,37 @@ class TestGetGroups:
         assert groups == [
             'B20 - Exterior Enclosure',
             'B30 - Roofing',
-            'D20 - Plumbing',
+            'D40 - Fire Protection',
         ]
 
     def test_filtered_by_major_group(self, db_module):
-        groups = db_module.get_groups('B - SHELL')
+        groups = db_module.get_groups('B - Shell')
         assert groups == ['B20 - Exterior Enclosure', 'B30 - Roofing']
 
     def test_all_groups_sentinel_returns_everything(self, db_module):
         assert db_module.get_groups('All groups') == db_module.get_groups()
 
 
-class TestGetComponentDetail:
-    def test_returns_single_row_for_id(self, db_module):
-        df = db_module.get_component_detail('B2011')
-        assert len(df) == 1
-        assert df.iloc[0]['name'] == 'Curtain Wall'
-        assert df.iloc[0]['component_id'] == 'B.20.1.1'
-
-    def test_unknown_id_returns_empty(self, db_module):
-        df = db_module.get_component_detail('nope')
-        assert df.empty
-
-
 class TestGetComponentFragilityModels:
-    def test_returns_linked_models_with_component_type(self, db_module):
+    def test_returns_linked_models(self, db_module):
         df = db_module.get_component_fragility_models('B2011')
         assert df['Fragility Model ID'].tolist() == ['Smith-2020|M1']
-        assert df.iloc[0]['Component Type'] == 'Curtain Wall'
 
-    def test_number_of_tests_counts_linked_experiments(self, db_module):
-        df = db_module.get_component_fragility_models('B2011')
-        assert df.iloc[0]['Number of Tests'] == 1
+    def test_number_of_damage_states_counts_the_curves(self, db_module):
+        # The models' linked observations must not multiply the count.
+        df = db_module.get_component_fragility_models('D4011')
+        counts = df.set_index('Fragility Model ID')['# Damage States']
+        assert counts.to_dict() == {'Lee-2022|M1': 2, 'Lee-2022|M2': 0}
+
+    def test_number_of_specimens_counts_linked_specimens_once(self, db_module):
+        # Lee-2022|M1 is linked to two observations of one specimen, and
+        # Lee-2022|M2 to none.
+        df = db_module.get_component_fragility_models('D4011')
+        counts = df.set_index('Fragility Model ID')['# Specimens']
+        assert counts.to_dict() == {'Lee-2022|M1': 1, 'Lee-2022|M2': 0}
 
     def test_component_without_models_returns_empty(self, db_module):
-        df = db_module.get_component_fragility_models('B3010')
+        df = db_module.get_component_fragility_models('B3011')
         assert df.empty
 
 
@@ -180,7 +223,7 @@ class TestGetFragilityModels:
             'Smith-2020|M1',
         ]
         assert df.loc['Smith-2020|M1', 'comp_id'] == 'B2011'
-        assert df.loc['Lee-2022|M1', 'comp_id'] == 'D2010'
+        assert df.loc['Lee-2022|M1', 'comp_id'] == 'D4011'
 
 
 class TestGetReference:
@@ -211,65 +254,68 @@ class TestGetFragilityCurves:
 class TestGetFragilityModelExperiments:
     def test_returns_experiments_linked_via_bridge(self, db_module):
         df = db_module.get_fragility_model_experiments('Smith-2020|M1')
-        assert df['experiment_id'].tolist() == ['Smith-2020|S1|1|01']
-        assert df.iloc[0]['Source'] == 'Smith, 2020'
+        assert df['Experiment ID'].tolist() == ['Smith-2020|S1|1|01']
 
 
 class TestGetFragilityModelAvailableExperiments:
     def test_returns_same_component_experiments_not_linked(self, db_module):
         df = db_module.get_fragility_model_available_experiments('Smith-2020|M1')
-        assert df['experiment_id'].tolist() == ['Smith-2020|S3|1|01']
-        assert df.iloc[0]['Source'] == 'Smith, 2020'
+        assert df['Experiment ID'].tolist() == ['Smith-2020|S3|1|01']
 
     def test_excludes_experiments_on_other_components(self, db_module):
         df = db_module.get_fragility_model_available_experiments('Smith-2020|M1')
-        assert 'Jones-2021|S2|1|01' not in df['experiment_id'].tolist()
+        assert 'Jones-2021|S2|1|01' not in df['Experiment ID'].tolist()
 
     def test_excludes_experiment_already_linked_to_the_model(self, db_module):
         df = db_module.get_fragility_model_available_experiments('Smith-2020|M1')
-        assert 'Smith-2020|S1|1|01' not in df['experiment_id'].tolist()
-
-
-class TestGetFragilityModelAvailableExperimentsExport:
-    def test_includes_citation_fields(self, db_module):
-        df = db_module.get_fragility_model_available_experiments_export(
-            'Smith-2020|M1'
-        )
-        assert df['Experiment ID'].tolist() == ['Smith-2020|S3|1|01']
-        row = df.iloc[0]
-        assert row['author'] == 'Smith'
-        assert row['year'] == 2020
-        assert row['Specimen'] == 'S3'
+        assert 'Smith-2020|S1|1|01' not in df['Experiment ID'].tolist()
 
 
 class TestGetExperimentFragilityModels:
     def test_reverse_lookup_from_experiment(self, db_module):
         df = db_module.get_experiment_fragility_models('Smith-2020|S1|1|01')
         assert df['Fragility Model ID'].tolist() == ['Smith-2020|M1']
-        assert df.iloc[0]['Component Type'] == 'Curtain Wall'
 
-    def test_number_of_tests_counts_linked_experiments(self, db_module):
-        df = db_module.get_experiment_fragility_models('Smith-2020|S1|1|01')
-        assert df.iloc[0]['Number of Tests'] == 1
+    def test_counts_specimens_and_damage_states_once(self, db_module):
+        df = db_module.get_experiment_fragility_models('Lee-2022|S1|1|01')
+        assert df['Fragility Model ID'].tolist() == ['Lee-2022|M1']
+        assert df.iloc[0]['# Specimens'] == 1
+        assert df.iloc[0]['# Damage States'] == 2
 
     def test_experiment_without_models_returns_empty(self, db_module):
         df = db_module.get_experiment_fragility_models('Jones-2021|S2|1|01')
         assert df.empty
 
 
+class TestGetComponentSpecimens:
+    def test_one_row_per_specimen_with_its_observations_counted(self, db_module):
+        # B2012's one specimen was tested twice and has three observations.
+        df = db_module.get_component_specimens('B2012')
+        assert df[['Specimen', '# Observations']].values.tolist() == [['S2', 3]]
+
+    def test_agrees_with_the_counts_in_the_component_list(self, db_module):
+        for _, row in db_module.get_components().iterrows():
+            df = db_module.get_component_specimens(row['ID'])
+            assert len(df) == row['# Specimens']
+            assert df['# Observations'].sum() == row['# Observations']
+
+    def test_includes_citation_fields(self, db_module):
+        df = db_module.get_component_specimens('B2011')
+        assert {'author', 'year', 'title', 'csl_data'} <= set(df.columns)
+        assert df['Specimen ID'].is_unique
+
+
 class TestGetComponentExperiments:
     def test_returns_experiments_for_component(self, db_module):
         df = db_module.get_component_experiments('B2011')
-        assert df['experiment_id'].tolist() == [
+        assert df['Experiment ID'].tolist() == [
             'Smith-2020|S1|1|01',
             'Smith-2020|S3|1|01',
         ]
-        assert df.iloc[0]['NISTIR Subelement'] == '1 - Curtain Walls'
+        assert df.iloc[0]['Notes'] == 'Damage taken from Table 2'
 
-
-class TestGetComponentExperimentsExport:
     def test_includes_citation_fields(self, db_module):
-        df = db_module.get_component_experiments_export('B2011')
+        df = db_module.get_component_experiments('B2011')
         row = df.iloc[0]
         assert row['author'] == 'Smith'
         assert row['year'] == 2020
@@ -319,10 +365,10 @@ class TestObservationFlatView:
         assert selected
         assert selected <= columns, sorted(selected - columns)
 
-    def test_connect_fails_on_a_database_from_before_the_cutover(
+    def test_connect_fails_on_a_database_with_the_old_columns(
         self, db_module, fixture_db_path
     ):
-        # Before the cutover the column was ds_rank. SQLite accepts the view
+        # legacy_ds_rank used to be ds_rank. SQLite accepts the view
         # anyway, so only _connect()'s probe turns this into an error.
         conn = sqlite3.connect(fixture_db_path)
         try:

@@ -1,2 +1,4 @@
 [theme]
 base = "light"
+# The blue of the picked row in the component list (styles.py).
+primaryColor = "#1c62b9"

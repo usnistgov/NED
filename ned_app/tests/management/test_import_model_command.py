@@ -101,6 +101,23 @@ class ImportModelCommandTests(TransactionTestCase):
         # No 'id' is carried into the stored CSL data.
         self.assertNotIn('id', ref.csl_data)
 
+    def test_reference_without_a_label_exports_unchanged(self):
+        # The template ships with a blank reference_label.
+        call_command(
+            'import_model',
+            model='Reference',
+            input_file=_template('reference_template.csv'),
+            stdout=StringIO(),
+        )
+        imported = self._read_json('reference.json')
+        self.assertNotIn('reference_label', imported[0])
+
+        call_command('ingest', stdout=StringIO(), stderr=StringIO())
+        export_dir = os.path.join(self.temp_dir, 'export')
+        call_command('export_data', output_dir=export_dir, stdout=StringIO())
+        with open(os.path.join(export_dir, 'reference.json'), encoding='utf-8') as f:
+            self.assertEqual(json.load(f), imported)
+
     def test_reference_label_drives_derived_id(self):
         # An optional reference_label overrides the surname token in the id.
         header = (
@@ -121,17 +138,32 @@ class ImportModelCommandTests(TransactionTestCase):
             Reference.objects.filter(reference_id='FEMA_P58-2020').exists()
         )
 
-    def test_observation_import_is_rejected(self):
-        # Observations are imported with import_observation instead.
-        with self.assertRaises(CommandError) as cm:
+    def test_a_model_with_its_own_importer_is_rejected_naming_it(self):
+        for model, template, command in (
+            ('Observation', 'observation_template.csv', 'import_observation'),
+            ('Specimen', 'observation_template.csv', 'import_observation'),
+            ('FragilityModel', 'fragility_import_template.csv', 'import_fragility'),
+        ):
+            with (
+                self.subTest(model=model),
+                self.assertRaisesMessage(CommandError, f'manage.py {command}'),
+            ):
+                call_command(
+                    'import_model',
+                    model=model,
+                    input_file=_template(template),
+                    stdout=StringIO(),
+                )
+        self.assertEqual(os.listdir(self.temp_dir), [])
+
+    def test_a_model_without_an_importer_is_rejected(self):
+        with self.assertRaisesMessage(CommandError, 'does not support CSV import'):
             call_command(
                 'import_model',
-                model='Observation',
-                input_file=_template('observation_template.csv'),
+                model='Component',
+                input_file=_template('reference_template.csv'),
                 stdout=StringIO(),
             )
-        self.assertIn('does not support CSV import', str(cm.exception))
-        self.assertFalse(os.path.exists(self._json_path('observation.json')))
 
     def test_bridge_template_converts_to_expected_record(self):
         # The bridge uses the generic conversion path; verify the appended

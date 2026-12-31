@@ -5,10 +5,13 @@ import streamlit as st
 
 import auth
 import styles
-from utils import enable_row_click_navigation, restore_scroll_on_page_change
+from utils import (
+    enable_row_click_navigation,
+    follow_browser_url,
+    restore_scroll_on_page_change,
+)
 from views import (
     compare_fragilities,
-    component_detail,
     components,
     data_dictionary,
     experiment,
@@ -55,10 +58,6 @@ def _components() -> None:
     components.render(PAGES)
 
 
-def _component_detail() -> None:
-    component_detail.render(PAGES)
-
-
 def _fragility_model() -> None:
     fragility_model.render(PAGES)
 
@@ -88,9 +87,12 @@ data_dictionary_page = st.Page(
     title='Data dictionary',
     url_path='data-dictionary',
 )
-component_detail_page = st.Page(
-    _component_detail,
-    title='Component Detail',
+# Components used to have a page of their own. Older shared links to it open the
+# same page as above, with that component picked. They are not redirected there:
+# Back would then lead to the redirect again.
+old_component_page = st.Page(
+    _components,
+    title='Component database',
     url_path='component',
     visibility='hidden',
 )
@@ -112,7 +114,6 @@ PAGES.update({
     'components': components_page,
     'compare': compare_page,
     'data_dictionary': data_dictionary_page,
-    'component_detail': component_detail_page,
     'fragility_model': fragility_model_page,
     'experiment': experiment_page,
 })
@@ -132,7 +133,7 @@ nav = st.navigation(
         compare_page,
         data_dictionary_page,
         home_page,
-        component_detail_page,
+        old_component_page,
         fragility_model_page,
         experiment_page,
     ],
@@ -146,12 +147,13 @@ if not _authenticated:
 st.logo(_NAV_LOGO_PATH, size='large')
 
 # ── Legacy root-URL redirect ─────────────────────────────────────────────────
-# Old shared links point at the bare root with just a `?component=`,
-# `?fragility_model=`, or `?experiment=` query param and no page path, which
-# resolves to the default page. Forward them to the matching detail page, once
-# per session — the guard keeps this from re-firing (and overriding the user's
-# own Back navigation) every time a rerun happens to land back on the default
-# page with one of these params still in the URL.
+# Old shared links point at the bare root with just a `?fragility_model=` or
+# `?experiment=` query param and no page path, which resolves to the default
+# page. Forward them to the matching detail page, once per session — the guard
+# keeps this from re-firing (and overriding the user's own Back navigation)
+# every time a rerun happens to land back on the default page with one of these
+# params still in the URL. A `?component=` link needs no forwarding: the default
+# page opens that component itself.
 if nav is components_page and not st.session_state.get('_legacy_redirect_done'):
     st.session_state['_legacy_redirect_done'] = True
     qp = st.query_params
@@ -166,12 +168,11 @@ if nav is components_page and not st.session_state.get('_legacy_redirect_done'):
         if 'component' in qp:
             params['component'] = qp['component']
         target = (fragility_model_page, params)
-    elif 'component' in qp:
-        target = (component_detail_page, {'component': qp['component']})
     if target is not None:
         target_page, target_params = target
         st.switch_page(target_page, query_params=target_params)
 
+follow_browser_url(nav.url_path)
 enable_row_click_navigation()
 restore_scroll_on_page_change(nav.url_path)
 

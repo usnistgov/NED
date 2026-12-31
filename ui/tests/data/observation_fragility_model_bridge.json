@@ -1,0 +1,14 @@
+[
+    {
+        "fragility_model": "Smith-2020|M1",
+        "observation": "Smith-2020|S1|1|01"
+    },
+    {
+        "fragility_model": "Lee-2022|M1",
+        "observation": "Lee-2022|S1|1|01"
+    },
+    {
+        "fragility_model": "Lee-2022|M1",
+        "observation": "Lee-2022|S1|1|02"
+    }
+]

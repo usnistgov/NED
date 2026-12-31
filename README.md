@@ -102,9 +102,16 @@ All observations of damage in the database are assigned into one of the three af
 A specimen is one physical installation of one component, and a test is one loading run of it. When a reference loads the same installation again, decide whether the result is a new specimen or another test of the same specimen. This is a judgment call, guided by these cases:
 -	**A physical change that alters the specimen's target performance or installation makes a new specimen**, for example adding bracing to an unbraced component, or removing it. Give the new specimen its own label, and say in its `notes` which specimen it was changed from.
 -	**A repair that restores the specimen to its state before it was first damaged, without changing its target performance or installation, makes a new test of the same specimen.** Record the damage carried into the test in `prior_damage` and the repair in `prior_damage_repaired`.
+-	**A test that follows damage nobody repaired is also a new test of the same specimen**, for example the next, stronger motion of a test series. Record the damage carried into it in `prior_damage`, and that it was not repaired in `prior_damage_repaired`.
 -	**A change to the test setup is a variation of the test, not a new specimen**, for example the loading condition, an axial load, the position of a movable object in the building, or the location of an elevator cab and counterweight. Record the variation in the test's label, `loading_protocol` or `notes`.
 
-Several tests of one specimen each need a `test_order` (see the `test_order` rule under [Label rules](#label-rules)). Where a case fits none of these, choose the closest reading and explain the choice in the notes.
+Several tests of one specimen each need a `test_order` (see the `test_order` rule under [Label rules](#label-rules)).
+
+Two cases concern the reference rather than the specimen:
+-	**One specimen of a program is documented by its own report.** Keep it in the program and set its `reference` in `specimen.json`, which overrides the program's. A paper that reports its own test campaign gets its own program instead.
+-	**Two papers report the same tests.** Keep both sets of records, each under its own reference, and give the matching specimens the same label. Say in the `notes` of each which records it matches and where the values differ, so that nobody counts the tests twice.
+
+Where a case fits none of these, choose the closest reading and explain the choice in the notes.
 
 ## Setting up the environment
 NED manages its Python environment with [uv](https://docs.astral.sh/uv/). Install it once, with no admin rights required:
@@ -302,7 +309,7 @@ python manage.py import_observation --input_file my_observations.csv
 | `--dry_run` | No | Import into a scratch copy of the data directory, then run `migrate` and `ingest` into a scratch database and the JSON integrity checks over the copy. Reports every problem and writes nothing. It rebuilds the whole database, so it takes minutes |
 | `--data_dir` | No | The JSON data directory to import into (default: `resources/data/`) |
 
-**What is checked, and where.** The command itself checks identity and consistency: the identity columns, the labels, that the rows naming a record agree, and that no id is taken. Choice values, required fields and the component are checked by `ingest`, which is what `--dry_run` runs on the scratch copy, so the dry run applies the same checks `ingest` will apply after a real import (you still regenerate the fixture afterwards: see the [working order](#working-order)). **Always run the dry run first.** Every problem the command finds is reported with its row and column, and both values where two disagree, and nothing is written until all of them are fixed. A disagreement is never resolved by majority vote or by taking the first row.
+**What is checked, and where.** The command itself checks identity and consistency: the header, the identity columns, the labels, that the rows naming a record agree, and that no id is taken. Choice values, required fields and the component are checked by `ingest`, which is what `--dry_run` runs on the scratch copy, so the dry run applies the same checks `ingest` will apply after a real import (you still regenerate the fixture afterwards: see the [working order](#working-order)). **Always run the dry run first.** Every problem the command finds is reported with its row and column, and both values where two disagree, and nothing is written until all of them are fixed. A disagreement is never resolved by majority vote or by taking the first row.
 
 #### Template columns
 
@@ -326,7 +333,9 @@ Start from `resources/import_templates/observation_template.csv`. Rows that desc
 | `observation` | Observation | Yes | The observation's label. Observations sort by it as text: see [Label rules](#label-rules) |
 | `damage_location`, `ds_description`, `ds_class`, `edp_metric`, `edp_unit`, `edp_value`, `alt_edp_metric`, `alt_edp_unit`, `alt_edp_value`, `notes` | Observation | `ds_description`, `ds_class`, `edp_metric`, `edp_unit`, `edp_value` | `edp_value` may be blank only when it is genuinely unavailable |
 
-The **identity columns**, `reference`, `facility`, `specimen`, `test` and `observation`, must be in the header and filled in on every row. Rows are grouped by them: the rows with the same `reference` and `program` belong to one program, the rows with the same `specimen` label in that program to one specimen, the rows with the same `test` label in that specimen to one test, and every row is one observation.
+**Every template column must be in the header**, once and spelled as in the template, in any order. A missing, misspelled, repeated or extra column is an error, because its values would otherwise be lost without notice. To leave an optional column out, keep it and leave its cells blank.
+
+The **identity columns**, `reference`, `facility`, `specimen`, `test` and `observation`, must also be filled in on every row. Rows are grouped by them: the rows with the same `reference` and `program` belong to one program, the rows with the same `specimen` label in that program to one specimen, the rows with the same `test` label in that specimen to one test, and every row is one observation.
 
 Whether a reloading of the same installation is a new specimen or another test of it is explained under [New Specimen or New Test](#new-specimen-or-new-test).
 
@@ -340,8 +349,8 @@ The `facility`, `program`, `specimen`, `test` and `observation` columns are **la
 - **Case is kept but not significant.** `S6` and `s6` are the same label, so they can't both exist under one parent. A label that differs from a stored one only in case (`ucsd_lab` for a stored `UCSD_Lab`) is an error naming both spellings; use the stored one.
 - **Uniqueness:** a facility label and a program label are unique across the whole database (a facility has no parent, and a program label replaces the reference id outright, so it can't equal another program's id). A specimen label is unique within its program, a test label within its specimen, and an observation label within its test.
 - **The `reference_label` rule:** a reference's optional `reference_label` is a token in its derived `reference_id`, with stricter rules than the labels here: 1 to 100 letters, digits and underscores only (no hyphens, since the hyphen comes before the year, and no dots or spaces), no leading or trailing underscore, and not a bare number such as a year. The labels here may use `.` and `-`, and may be a bare number (test `1`).
-- **Test labels carry no order.** Name the test as the paper does (`Test_14`, `B-1`). The order goes in `test_order`.
-- **Observation labels sort as text**, and a test's observations are shown in label order, so `10` sorts before `2`. Zero-pad numbers (`01`, `02`), or better, use a prefix (`obs01`, `obs02`): Excel strips the leading zeros from a bare number such as `01`. The command warns when a test's observation labels have numbers of different widths.
+- **Test labels carry no order.** Name the test as the paper does (`Test_14`, `B-1`). The order goes in `test_order`. A test labelled `1` with a blank `test_order`, as a few in the data are, is not known to be its specimen's first.
+- **Observation labels sort as text**, and a test's observations are shown in label order, so `10` sorts before `2`. Zero-pad numbers (`01`, `02`), or better, use a prefix (`obs01`, `obs02`): Excel strips the leading zeros from a bare number such as `01`. Excel also rewrites other labels that look like numbers or dates, and the result can still be a valid label that the command accepts: `1.10` becomes `1.1`, and `1-2` becomes `2-Jan`. Format the label columns as Text before you type in them. The command warns when a test's observation labels have numbers of different widths.
 - **The `test_order` rule:** the paper's test number, copied exactly, gaps included (tests 7–13 stay 7–13), as a positive whole number unique within the specimen. If the paper's identifiers aren't whole numbers (`3a`, `3b`), put them in the `test` label, give whole numbers that keep their order here, and say so in `test_notes`. Leave it blank if the paper gives no basis for an order, rather than writing `1`: NED may hold only some of a specimen's tests, so an invented order can be wrong.
   - **Required when a specimen has more than one test**, on every one of its tests, because the order decides whether earlier damage was present. The command reports a missing order, including on a stored test: to add a second test to a specimen whose stored test has no order, set that order in `test.json` first (the command never changes a stored test). If a paper reports several tests of one specimen and gives no basis for their order, raise it before importing.
 
@@ -361,7 +370,7 @@ A CSV can add tests to an existing specimen, or observations to an existing test
 1. **References first,** with `import_model --model Reference` (see [Using the `import_model` Command](#using-the-import_model-command)). If your specimens use a component type NED doesn't have yet, add it to `component.json` by hand; there is no component importer.
 2. **Observations,** with `import_observation`: run it with `--dry_run`, fix what it reports, then run it without.
 3. **Fragility models,** if you have any, with `import_fragility`.
-4. **Observation–fragility links,** with `import_model --model ObservationFragilityModelBridge`. They need each observation's `observation_id`, which you can build from your CSV: the `program_id`, then the specimen, test and observation labels, joined with `|` (e.g. `Smith-2020|W1|1|obs01`).
+4. **Observation–fragility links,** with `import_model --model ObservationFragilityModelBridge`. They need each observation's `observation_id`. `import_observation` lists the new ones, and you can also build them from your CSV: the `program_id`, then the specimen, test and observation labels, joined with `|` (e.g. `Smith-2020|W1|1|obs01`).
 5. **Validate and regenerate the fixture.** After a real import into `resources/data/`, the command prints the steps: build a fresh database, regenerate the fixture, run the tests, and commit the data and the fixture together (see [Validate Locally](#3-validate-locally-recommended)). If you like, also rerun `python scripts/list_field_values.py` to refresh the list of existing specimen values, and commit it with them.
 
 #### Trying the example
@@ -568,6 +577,8 @@ rm -f db.sqlite3
 python manage.py migrate
 python manage.py ingest
 ```
+`ingest` stops with an error if any record fails, if a record holds a key that is not one of its fields (often a misspelling), if a specimen with several tests has one without a `test_order`, or if the data directory holds a JSON file it does not read.
+
 Start from a fresh database, not one you have been ingesting into: the fixture below is dumped from it, and only a fresh build keeps the fixture's keys and order stable, so its diff shows just your changes. On Windows, deleting `db.sqlite3` fails while the Streamlit UI has it open, so stop the UI first (in PowerShell, delete it with `Remove-Item db.sqlite3`).
 
 **Regenerate the fixture snapshot:**
@@ -638,6 +649,7 @@ python manage.py rename_identity reference   Smith-2020 [--reference_label Smith
 *   `--csl_json` replaces the citation with the one CSL-JSON object in the file. It is validated as `ingest` validates it, and any `id` in it is dropped. `--reference_label` and `--csl_json` can be combined.
 *   `--merge_into` (facilities only) repoints the facility's specimens to the target and deletes it. It refuses if the facility has a non-blank `name`, `location` or `notes` that differs from the target's; `--force` discards them, and the command prints what it discards.
 *   **Renaming an observation changes its display order**, since observations are shown in label order.
+*   **A rename on one branch and new records on another can merge without a git conflict**, leaving records that name the old id. CI reports them as missing parents. Merge `main` into your branch before renaming, and rebuild the database after merging.
 *   Old ids don't follow a rename: `resources/archive/observation_id_map.json` (old `exp…` ids, as of the observation split) and deep links published with an old id still name it.
 
 ### How to Modify the Database Structure
@@ -686,7 +698,7 @@ cp db_before.sqlite3 db.sqlite3
 python manage.py migrate
 ```
 
-> **Do not rebuild the database with `ingest` at this point.** `ingest` would read `resources/data/*.json`, which still uses the *old* schema. The serializers silently ignore keys they no longer recognize, and any field that is `blank=True` is not required — so on a rename, `ingest` reports **0 failures** while dropping every value in the renamed field, and Step 5 then exports the emptied column over your source data. Migrating the populated database you saved in Step 1 is what carries the values across.
+> **Do not rebuild the database with `ingest` at this point.** `ingest` would read `resources/data/*.json`, which still uses the *old* schema, and it rejects every record with a key the serializers no longer have. Don't get around that by deleting the key from the JSON: a field that is `blank=True` is not required, so `ingest` would then report **0 failures** with every value of the field gone, and Step 5 would export the emptied column over your source data. Migrating the populated database you saved in Step 1 is what carries the values across.
 
 #### Step 5: Export Updated Canonical Data
 Export the migrated database to generate the updated canonical JSON files, then regenerate the fixture from a **fresh** build of those files, not from the migrated database:
@@ -705,9 +717,10 @@ python manage.py test ned_app.tests.test_data_integrity.DataIntegrityTests.test_
 ```
 
 #### Step 7: Update and Run Unit Tests
-Review and update existing unit tests to match the new schema, and add tests for any new models, serializers, or commands. Ensure the full test suite passes:
+Review and update existing unit tests to match the new schema, and add tests for any new models, serializers, or commands. The UI tests ingest their own records, so update `ui/tests/data/` too if you renamed, removed or required a field. Ensure both test suites pass:
 ```bash
 python manage.py test ned_app.tests
+python -m pytest ui/tests -q
 ```
 
 #### Step 8: Finalize and Commit
@@ -869,7 +882,7 @@ python manage.py test ned_app.tests.test_models.ReferenceModelTest.test_save_pop
 These tests are essential for maintaining data quality and ensuring that the `ingest` and `export_data` commands work correctly together.
 
 #### 5. UI Tests with Pytest
-The Streamlit front end (`ui/`) has its own test suite in `ui/tests/`, separate from the Django `ned_app.tests` suite above. It covers `ui/`'s pure helper functions and its SQLite query layer (`db.py`) against a small hand-seeded fixture database built fresh for each test — no real `db.sqlite3` or Django app required to run it. See [ui/README.md](ui/README.md#testing) for what it covers and its known gaps.
+The Streamlit front end (`ui/`) has its own test suite in `ui/tests/`, separate from the Django `ned_app.tests` suite above. It covers `ui/`'s pure helper functions and its SQLite query layer (`db.py`) against a small test database that `migrate` and `ingest` build from the records in `ui/tests/data/` — no real `db.sqlite3` required to run it. See [ui/README.md](ui/README.md#testing) for what it covers and its known gaps.
 
 **To run locally (from the repository root):**
 ```bash

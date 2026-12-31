@@ -1,93 +1,67 @@
+from collections.abc import Callable
+
 import pandas as pd
-import streamlit as st
 
-from utils import FIELD_HELP, clamp_cell, esc, fmt, header_span
+from utils import FIELD_HELP
+from views.record_table import Field, RecordType, render_record_table
 
-_FM_COLUMN_WIDTHS = {
-    'Fragility Model ID': 2.5,
-    'Component Type': 1.8,
-    'Component Detail': 1.8,
-    'Material': 1.3,
-    'Size Class': 1.3,
-    'Component Description': 2.6,
-    'Number of Tests': 1.3,
-}
-_FM_HEADER_HELP = {
-    'Component Detail': FIELD_HELP['comp_detail'],
-    'Material': FIELD_HELP['material'],
-    'Size Class': FIELD_HELP['size_class'],
-    'Number of Tests': FIELD_HELP['number_of_tests'],
-}
-
-
-def _has_values(series: pd.Series) -> bool:
-    """Whether at least one entry in ``series`` has a real (non-blank) value,
-    using the same notion of "blank" as the rest of the table (``fmt()``
-    turns ``None``/``NaN``/empty strings into '—')."""
-    return series.apply(fmt).ne('—').any()
+_FRAGILITY_MODELS = RecordType(
+    'fragility model',
+    'fragility models',
+    (
+        Field('Fragility Model ID', 2.3),
+        Field('Reference', 2.2, filter_by='Reference ID'),
+        Field('P-58 Fragility', 1.5),
+        Field('Component Detail', 1.7, FIELD_HELP['comp_detail'], default=True),
+        Field('Material', 1.4, FIELD_HELP['material'], default=True),
+        Field('Size Class', 1.35, FIELD_HELP['size_class'], default=True),
+        Field('Component Description', 2.8, default=True),
+        Field('EDP Metric', 1.5),
+        Field('EDP Unit', 1),
+        Field('Source', 1.4),
+        Field('Contributor', 1.7),
+        Field('Study Type', 1.4),
+        Field(
+            '# Damage States',
+            1.2,
+            FIELD_HELP['model_damage_states'],
+            default=True,
+        ),
+        Field(
+            '# Specimens',
+            1.4,
+            FIELD_HELP['model_specimens'],
+            default=True,
+            number=True,
+        ),
+    ),
+    first_filter='Component Detail',
+)
 
 
 def render_fragility_models_table(
-    df_fm: pd.DataFrame,
+    df: pd.DataFrame,
     pages: dict,
+    table_id: str,
     component_id: str = '',
-    key_prefix: str = '',
+    export: Callable[[pd.DataFrame], pd.DataFrame] | None = None,
+    file_name: str = '',
 ) -> None:
-    """Render the Fragility Models summary table (header row, one clickable
-    row per model). Shared by the Component and Experiment detail
-    views, which both list the fragility models linked to their record.
-    Material and Size Class are subcategory fields that are often left blank
-    on a given model, so each is only shown as a column when at least one row
-    of ``df_fm`` actually has a value — an all-blank column would otherwise
-    take up table width on every page for nothing."""
-    headers = ['Fragility Model ID', 'Component Type', 'Component Detail']
-    if _has_values(df_fm['Material']):
-        headers.append('Material')
-    if _has_values(df_fm['Size Class']):
-        headers.append('Size Class')
-    headers += ['Component Description', 'Number of Tests']
-    widths = [_FM_COLUMN_WIDTHS[h] for h in headers]
+    """Render one row per fragility model, which opens the model's page.
+    ``component_id``, when known, goes along in the link, so that page needn't
+    look it up. See ``render_record_table`` for the rest."""
 
-    h = st.columns(widths)
-    for col, label in zip(h, headers):
-        col.markdown(
-            header_span(label, _FM_HEADER_HELP.get(label)),
-            unsafe_allow_html=True,
-        )
-    st.markdown(
-        "<hr style='margin:0.25rem 0 0.1rem;border:none;border-top:2px solid #e0e0e0;'>",
-        unsafe_allow_html=True,
+    def link(model: pd.Series) -> tuple:
+        query_params = {'fragility_model': model['Fragility Model ID']}
+        if component_id:
+            query_params['component'] = component_id
+        return pages['fragility_model'], query_params
+
+    render_record_table(
+        _FRAGILITY_MODELS,
+        df,
+        table_id,
+        link=link,
+        export=export,
+        file_name=file_name,
     )
-
-    for i, (_, fmrow) in enumerate(df_fm.iterrows()):
-        with st.container(key=f'row-fm-{key_prefix}{i}'):
-            c = st.columns(widths)
-            query_params = {'fragility_model': fmrow['Fragility Model ID']}
-            if component_id:
-                query_params['component'] = component_id
-            # The row's navigation link rides along in the first data
-            # column — styles.py takes it out of flow, so it costs the cell
-            # neither width nor spacing.
-            with c[0]:
-                st.page_link(
-                    pages['fragility_model'], label='View', query_params=query_params
-                )
-            values = [
-                esc(fmrow['Fragility Model ID']),
-                esc(fmrow['Component Type']),
-                esc(fmrow['Component Detail']),
-            ]
-            if 'Material' in headers:
-                values.append(esc(fmrow['Material']))
-            if 'Size Class' in headers:
-                values.append(esc(fmrow['Size Class']))
-            values += [
-                clamp_cell(fmrow['Component Description']),
-                esc(fmrow['Number of Tests']),
-            ]
-
-            for ci, val in zip(c, values):
-                ci.markdown(
-                    f"<span style='font-size:0.88rem;'>{val}</span>",
-                    unsafe_allow_html=True,
-                )

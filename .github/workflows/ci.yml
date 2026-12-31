@@ -93,7 +93,9 @@ jobs:
           version: ${{ env.UV_VERSION }}
           python-version: '3.12'
           enable-cache: true
+      # Includes Django: the UI tests build their database with migrate and
+      # ingest.
       - name: Install dependencies
-        run: uv sync --locked --only-group ui --only-group dev
+        run: uv sync --locked
       - name: Run UI tests
         run: uv run --no-sync python -m pytest ui/tests -q

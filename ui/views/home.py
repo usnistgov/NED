@@ -1,10 +1,10 @@
 import streamlit as st
 
-from db import get_components
+from db import get_database_totals
 
 
 def render() -> None:
-    df_home = get_components()
+    totals = get_database_totals()
 
     # A horizontal container rather than columns: columns split the row into
     # fixed fractions, which strands a wide gap between the logo and the title.
@@ -30,9 +30,10 @@ def render() -> None:
         """
     )
 
-    m1, m2, _ = st.columns([1, 1, 4])
-    m1.metric('Experiments', f'{int(df_home["# Tests"].sum()):,}')
-    m2.metric('Fragility Models', f'{int(df_home["# Fragility Models"].sum()):,}')
+    m1, m2, m3, _ = st.columns([1, 1, 1, 3])
+    m1.metric('Specimens Tested', f'{totals["specimens"]:,}')
+    m2.metric('Observations', f'{totals["observations"]:,}')
+    m3.metric('Fragility Models', f'{totals["fragility_models"]:,}')
 
     st.markdown('---')
 
@@ -72,33 +73,43 @@ def render() -> None:
     st.markdown('### Database Architecture')
     st.markdown(
         """
-        NED is a relational SQLite database with five core tables and two bridge tables
+        NED is a relational SQLite database with nine core tables and two bridge tables
         that link experimental observations and fragility models back to the components they characterize.
+        Experimental data is stored as a hierarchy: a test program has specimens, each specimen is tested
+        one or more times, and each test records one or more observations of damage.
         """
     )
 
     st.graphviz_chart(
         """
         digraph ERD {
-            graph [rankdir=LR, fontname="Helvetica", fontsize=11, splines=curved, nodesep=0.8, ranksep=1.4, bgcolor="transparent"]
+            graph [rankdir=LR, fontname="Helvetica", fontsize=11, splines=spline, nodesep=0.35, ranksep=0.5, bgcolor="transparent"]
             node  [shape=box, fontname="Helvetica", fontsize=11, style=filled, fillcolor="#f5f7fa", color="#aab4c4", margin="0.3,0.15"]
             edge  [color="#6b7a8d", arrowsize=0.7]
 
-            Component
             Reference
-            Experiment
+            Program
+            Facility
+            Component
+            Specimen
+            Test
+            Observation
             FragilityModel
             FragilityCurve
 
-            Component      -> Experiment      [style=solid]
-            Reference      -> Experiment      [style=solid]
+            Reference      -> Program         [style=solid]
+            Program        -> Specimen        [style=solid]
+            Facility       -> Specimen        [style=solid]
+            Component      -> Specimen        [style=solid]
+            Specimen       -> Test            [style=solid]
+            Test           -> Observation     [style=solid]
             Reference      -> FragilityModel  [style=solid]
             FragilityModel -> FragilityCurve  [style=solid]
             Component      -> FragilityModel  [style=dashed dir=both]
-            Experiment     -> FragilityModel  [style=dashed dir=both]
+            Observation    -> FragilityModel  [style=dashed dir=both]
         }
         """,
-        width=650,
+        width='stretch',
     )
     st.caption('— solid arrow: one-to-many    · · · dashed arrow: many-to-many')
 
@@ -108,7 +119,11 @@ def render() -> None:
         |---|---|
         | **Component** | The central reference table. Each row is a unique nonstructural component subtype, classified by the four-level NISTIR hierarchy: Major Group → Group → Element → Subelement. |
         | **Reference** | Research publications from which data are drawn — experimental studies, reconnaissance reports, analytical studies, and literature reviews. Stores full citation metadata in CSL-JSON format. |
-        | **Experiment** | Individual experimental test observations. Each record captures the specimen, test type, loading protocol, EDP (metric, unit, and value), and damage state classification. Subcategory attributes (`comp_detail`, `material`, `size_class`) allow a single component type to be subdivided without a new component record. Linked to one Component and one Reference. |
+        | **Facility** | The laboratories and other sites where specimens were tested. |
+        | **Program** | The body of tests documented by one Reference. |
+        | **Specimen** | One physical installation of a component. Each record describes what was tested and how it was built. Subcategory attributes (`comp_detail`, `material`, `size_class`) allow a single component type to be subdivided without a new component record. Linked to one Program, one Component and one Facility. |
+        | **Test** | One loading run of a Specimen, with its test type, loading protocol and peak amplitude. A specimen can be tested more than once. |
+        | **Observation** | The damage observed at one point in a Test, with its EDP (metric, unit, and value) and damage state classification. The experiment tables in this app list one observation per row. |
         | **FragilityModel** | A fragility model for a specific component configuration. Stores the EDP metric and unit that the curves are expressed in, along with subcategory attributes, data source provenance (`contributor`, `source`), and an optional FEMA P-58 cross-reference. Linked to one Reference. |
         | **FragilityCurve** | Individual lognormal fragility curves within a FragilityModel. Each curve stores damage state rank, description, basis, number of observations, median, beta (lognormal dispersion), and mutually exclusive probability. |
         """
@@ -117,8 +132,10 @@ def render() -> None:
     st.markdown(
         """
         **Bridge tables** handle the many-to-many relationships: a fragility model may be supported
-        by multiple experiments (`ExperimentFragilityModelBridge`), and a component may be associated
+        by multiple observations (`ObservationFragilityModelBridge`), and a component may be associated
         with multiple fragility models (`ComponentFragilityModelBridge`).
+
+        The **Data dictionary** page describes the fields of these tables.
         """
     )
 
@@ -129,8 +146,10 @@ def render() -> None:
         """
         Use the **top navigation bar** to move between pages:
 
+        - **Component database** — pick a component to see its tested specimens, the damage observed, and its fragility models.
+        - **Compare fragilities** — plot two fragility models side by side.
+        - **Data dictionary** — definitions and accepted values for every field.
         - **About NED** — this page; project overview and documentation.
-        - **Component database** — browse, filter, and search all component types in the database.
         """
     )
 
@@ -139,7 +158,7 @@ def render() -> None:
     st.markdown('### Learn More')
     st.markdown(
         """
-        NED was developed by the **[Earthquake Engineer Group](https://www.nist.gov/el/mssd/earthquake-engineering-group)** at the National Institute of Standards and Technology to 
+        NED was developed by the **[Earthquake Engineering Group](https://www.nist.gov/el/mssd/earthquake-engineering-group)** at the National Institute of Standards and Technology to 
         support data transparency, accessibility, and reuse in building seismic performance research and design. Major contributions 
         in the development of NED were made by Dustin Cook, Siamak Sattar, Jitendra Bhatta, Amanpreet Singh, Mohammed Eladly,  Ben Schafer, Adam Zsarnoczay, and Peter Morris.
         
