@@ -5,7 +5,7 @@
         "contributor": "NIST",
         "edp_metric": "Joint Rotation",
         "edp_unit": "Radians",
-        "material": "Black Iron",
+        "material": "Black iron",
         "model_id": "fra1001",
         "p58_fragility": "",
         "reference": "Tian_SprinklerTeeJoints-2012",
@@ -18,7 +18,7 @@
         "contributor": "NIST",
         "edp_metric": "Joint Rotation",
         "edp_unit": "Radians",
-        "material": "Black Iron",
+        "material": "Black iron",
         "model_id": "fra1002",
         "p58_fragility": "",
         "reference": "Tian_SprinklerTeeJoints-2012",
@@ -31,7 +31,7 @@
         "contributor": "NIST",
         "edp_metric": "Joint Rotation",
         "edp_unit": "Radians",
-        "material": "Black Iron",
+        "material": "Black iron",
         "model_id": "fra1003",
         "p58_fragility": "",
         "reference": "Tian_SprinklerTeeJoints-2012",
@@ -44,7 +44,7 @@
         "contributor": "NIST",
         "edp_metric": "Joint Rotation",
         "edp_unit": "Radians",
-        "material": "Black Iron",
+        "material": "Black iron",
         "model_id": "fra1004",
         "p58_fragility": "",
         "reference": "Tian_SprinklerTeeJoints-2012",
@@ -57,7 +57,7 @@
         "contributor": "NIST",
         "edp_metric": "Joint Rotation",
         "edp_unit": "Radians",
-        "material": "Black Iron",
+        "material": "Black iron",
         "model_id": "fra1005",
         "p58_fragility": "",
         "reference": "Tian_SprinklerTeeJoints-2012",
@@ -560,7 +560,7 @@
     },
     {
         "comp_description": "Curtain Walls - Generic Midrise Stick-Built Curtain wall, Config: Monolithic, Lamination: Unknown, Glass Type: Unknown, Details: Aspect ratio = 6:5, Other details Unknown - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -573,7 +573,7 @@
     },
     {
         "comp_description": "Curtain Walls - Generic Midrise Stick-Built Curtain wall, Config: Insulating Glass Units (dual pane), Lamination: Unknown, Glass Type: Unknown, Details: Aspect ratio = 6:5, Other details Unknown - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -590,7 +590,7 @@
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "material": "Laminated and annealed",
+        "material": "Annealed and laminated",
         "model_id": "B2022.011",
         "p58_fragility": "B2022.011",
         "reference": "FEMA_P58-2018",
@@ -599,11 +599,11 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN LAM (0.030 PVB); glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "material": "Laminated and annealed",
+        "material": "Annealed and laminated",
         "model_id": "B2022.021",
         "p58_fragility": "B2022.021",
         "reference": "FEMA_P58-2018",
@@ -612,11 +612,11 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN laminated, 2-sided SSG, Center Panel; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = wet - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "material": "Laminated and annealed",
+        "material": "Annealed and laminated",
         "model_id": "B2022.022",
         "p58_fragility": "B2022.022",
         "reference": "FEMA_P58-2018",
@@ -625,11 +625,11 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN laminated, 2-sided SSG, Outside Panel; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = wet - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "material": "Laminated and annealed",
+        "material": "Annealed and laminated",
         "model_id": "B2022.023",
         "p58_fragility": "B2022.023",
         "reference": "FEMA_P58-2018",
@@ -638,7 +638,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -651,7 +651,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0 in. (0 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -664,7 +664,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0.13 in. (3 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -677,7 +677,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0.25 in. (6 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -690,7 +690,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 2:1 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -703,7 +703,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 1:2 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -716,7 +716,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic, 2-sided SSG, Center Panel; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = wet - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -729,7 +729,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic, 2-sided SSG, Outside Panel; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = wet - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -742,7 +742,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -755,7 +755,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 2:1 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -768,7 +768,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) AN monolithic; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 1:2 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -781,7 +781,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Full tempered, Details: 1/4 in. (6 mm) FT monolithic, 2-sided SSG, Center Panel; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = wet - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -794,7 +794,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Full tempered, Details: 1/4 in. (6 mm) FT monolithic, 2-sided SSG, Outside Panel; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = wet - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -807,7 +807,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Full tempered, Details: 1/4 in. (6 mm) FT monolithic, Seamed Edge; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -820,7 +820,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Full tempered, Details: 1/4 in. (6 mm) FT monolithic, Polished Edge; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -833,7 +833,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Monolithic, Lamination: Not laminated, Glass Type: Heat strengthened, Details: 1/4 in. (6 mm) HS monolithic; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - monolithic",
+        "comp_detail": "Stick-built - Monolithic",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -846,11 +846,11 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Symmetric insulating glass units (dual-pane, equal-thickness IGU), Lamination: Laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.030 PVB) IGU; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "material": "Laminated and annealed",
+        "material": "Annealed and laminated",
         "model_id": "B2022.071",
         "p58_fragility": "B2022.071",
         "reference": "FEMA_P58-2018",
@@ -859,11 +859,11 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Symmetric insulating glass units (dual-pane, equal-thickness IGU), Lamination: Laminated, Glass Type: Annealed, Details: 1/4 in. (6 mm) inner AN / 1/4 in. (6 mm) outer AN LAM (0.060 PVB) IGU; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "material": "Laminated and annealed",
+        "material": "Annealed and laminated",
         "model_id": "B2022.072",
         "p58_fragility": "B2022.072",
         "reference": "FEMA_P58-2018",
@@ -872,7 +872,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Symmetric insulating glass units (dual-pane, equal-thickness IGU), Lamination: Not laminated, Glass Type: Annealed, Details: 1 in. (25 mm) AN insulating glass unit (IGU) [1/4 in. (6 mm) inner and outer panes]; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -885,7 +885,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Symmetric insulating glass units (dual-pane, equal-thickness IGU), Lamination: Not laminated, Glass Type: Annealed, Details: 1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes]; glass-frame clearance = 0.25 in. (6 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -898,7 +898,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Symmetric insulating glass units (dual-pane, equal-thickness IGU), Lamination: Not laminated, Glass Type: Annealed, Details: 1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes], 2-sided SSG, Center Panel; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = wet - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -911,7 +911,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Symmetric insulating glass units (dual-pane, equal-thickness IGU), Lamination: Not laminated, Glass Type: Annealed, Details: 1 in. (25 mm) AN IGU [1/4 in. (6 mm) inner and outer panes], 2-sided SSG, Outside Panel; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = wet - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -924,7 +924,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Symmetric insulating glass units (dual-pane, equal-thickness IGU), Lamination: Not laminated, Glass Type: Full tempered, Details: 1 in. (25 mm) FT IGU [1/4 in. (6 mm) inner and outer panes]; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -937,7 +937,7 @@
     },
     {
         "comp_description": "Midrise stick-built curtain wall, Config: Symmetric insulating glass units (dual-pane, equal-thickness IGU), Lamination: Not laminated, Glass Type: Heat strengthened, Details: 1 in. (25 mm) HS IGU [1/4 in. (6 mm) inner and outer panes]; glass-frame clearance = 0.43 in. (11 mm); aspect ratio = 6:5 sealant = dry - None",
-        "comp_detail": "Stick-built - insulating glass unit",
+        "comp_detail": "Stick-built - Insulating glass unit",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -993,7 +993,7 @@
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
-        "material": "Laminated and annealed",
+        "material": "Annealed and laminated",
         "model_id": "B2023.011",
         "p58_fragility": "B2023.011",
         "reference": "FEMA_P58-2018",
@@ -1184,7 +1184,7 @@
     },
     {
         "comp_description": "Concrete tile roof, tiles secured and compliant with UBC94 - Costing per roofing square (100 SF)",
-        "comp_detail": "secured",
+        "comp_detail": "Secured",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1197,7 +1197,7 @@
     },
     {
         "comp_description": "Clay tile roof, tiles secured and compliant with UBC94 - Costing per roofing square (100 SF)",
-        "comp_detail": "secured",
+        "comp_detail": "Secured",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1210,7 +1210,7 @@
     },
     {
         "comp_description": "Concrete tile roof, unsecured tiles - Costing per roofing square (100 SF)",
-        "comp_detail": "unsecured",
+        "comp_detail": "Unsecured",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1223,7 +1223,7 @@
     },
     {
         "comp_description": "Clay tile roof, unsecured tiles - Costing per roofing square (100 SF)",
-        "comp_detail": "unsecured",
+        "comp_detail": "Unsecured",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1236,7 +1236,7 @@
     },
     {
         "comp_description": "Masonry Chimney - unreinforced, non industrial, above roof 5 ft, replace with masonry - Demand parameter shall be defined as the first floor peak floor acceleration. Unreinforced masonry chimney as a component of wood frame buildings. Includes firebox and chimney, excludes exterior veneer or ornamentation. May include chimneys where the quality of reinforcing is unknown. For multiple story buildings enter the chimney fragility once at the first floor, do not specify this fragility at subsequent elevated floors.",
-        "comp_detail": "Unreinforced - unbraced",
+        "comp_detail": "Unreinforced - Unbraced",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1249,7 +1249,7 @@
     },
     {
         "comp_description": "Masonry Chimney - unreinforced, non industrial, above roof 10 ft, replace with masonry - Demand parameter shall be defined as the first floor peak floor acceleration. Unreinforced masonry chimney as a component of wood frame buildings. Includes firebox and chimney, excludes exterior veneer or ornamentation. May include chimneys where the quality of reinforcing is unknown. For multiple story buildings enter the chimney fragility once at the first floor, do not specify this fragility at subsequent elevated floors.",
-        "comp_detail": "Unreinforced - unbraced",
+        "comp_detail": "Unreinforced - Unbraced",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1262,7 +1262,7 @@
     },
     {
         "comp_description": "Masonry Chimney - unreinforced, non industrial, above roof 15 ft, replace with masonry - Demand parameter shall be defined as the first floor peak floor acceleration. Unreinforced masonry chimney as a component of wood frame buildings. Includes firebox and chimney, excludes exterior veneer or ornamentation. May include chimneys where the quality of reinforcing is unknown. For multiple story buildings enter the chimney fragility once at the first floor, do not specify this fragility at subsequent elevated floors.",
-        "comp_detail": "Unreinforced - unbraced",
+        "comp_detail": "Unreinforced - Unbraced",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1275,7 +1275,7 @@
     },
     {
         "comp_description": "Masonry Chimney - unreinforced, non industrial, above roof 5 ft, replace with framing - Demand parameter shall be defined as the first floor peak floor acceleration. Unreinforced masonry chimney as a component of wood frame buildings. Includes firebox and chimney, excludes exterior veneer or ornamentation. May include chimneys where the quality of reinforcing is unknown. For multiple story buildings enter the chimney fragility once at the first floor, do not specify this fragility at subsequent elevated floors.",
-        "comp_detail": "Unreinforced - unbraced",
+        "comp_detail": "Unreinforced - Unbraced",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1288,7 +1288,7 @@
     },
     {
         "comp_description": "Masonry Chimney - unreinforced, non industrial, above roof 10 ft, replace with framing - Demand parameter shall be defined as the first floor peak floor acceleration. Unreinforced masonry chimney as a component of wood frame buildings. Includes firebox and chimney, excludes exterior veneer or ornamentation. May include chimneys where the quality of reinforcing is unknown. For multiple story buildings enter the chimney fragility once at the first floor, do not specify this fragility at subsequent elevated floors.",
-        "comp_detail": "Unreinforced - unbraced",
+        "comp_detail": "Unreinforced - Unbraced",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1301,7 +1301,7 @@
     },
     {
         "comp_description": "Masonry Chimney - unreinforced, non industrial, above roof 15 ft, replace with framing - Demand parameter shall be defined as the first floor peak floor acceleration. Unreinforced masonry chimney as a component of wood frame buildings. Includes firebox and chimney, excludes exterior veneer or ornamentation. May include chimneys where the quality of reinforcing is unknown. For multiple story buildings enter the chimney fragility once at the first floor, do not specify this fragility at subsequent elevated floors.",
-        "comp_detail": "Unreinforced - unbraced",
+        "comp_detail": "Unreinforced - Unbraced",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1314,7 +1314,7 @@
     },
     {
         "comp_description": "Masonry Parapet - unreinforced, unbraced - Unreinforced and unbraced masonry parapet as a component of a masonry building. Parapet height / width of approximately 3. Costing based upon repair of 3ft tall x 10ft segment.",
-        "comp_detail": "Unreinforced - unbraced",
+        "comp_detail": "Unreinforced - Unbraced",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -1340,7 +1340,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum with metal studs, Partial Height, Fixed Below, Lateral Braced Above - Quantity is based upon 13'x100' Panels. Quantity of wall damaged varies by damage state.",
-        "comp_detail": "Partial height - laterally braced",
+        "comp_detail": "Partial height - Laterally braced",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1522,7 +1522,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum + Wallpaper, Full Height, Fixed Below, Fixed Above - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - fixed",
+        "comp_detail": "Full height - Fixed",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1535,7 +1535,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum + Wallpaper, Partial Height, Fixed Below, Lateral Braced Above - Costing based upon 9'x100' Panels",
-        "comp_detail": "Partial height - laterally braced",
+        "comp_detail": "Partial height - Laterally braced",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1548,7 +1548,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum + Wallpaper, Full Height, Fixed Below, Slip Track Above w/ returns (friction connection) - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - slip track",
+        "comp_detail": "Full height - Slip track",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1561,7 +1561,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum + Wallpaper, Full Height, Fixed Below, Slip Track Above w/o returns (friction connection) - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - slip track",
+        "comp_detail": "Full height - Slip track",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1574,7 +1574,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum + Ceramic Tile, Full Height, Fixed Below, Fixed Above - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - fixed",
+        "comp_detail": "Full height - Fixed",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1587,7 +1587,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum + Ceramic Tile, Partial Height, Fixed Below, Lateral Braced Above - Costing based upon 9'x100' Panels",
-        "comp_detail": "Partial height - laterally braced",
+        "comp_detail": "Partial height - Laterally braced",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1600,7 +1600,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum + Ceramic Tile, Full Height, Fixed Below, Slip Track Above w/ returns (friction connection) - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - slip track",
+        "comp_detail": "Full height - Slip track",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1613,7 +1613,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: Gypsum + Ceramic Tile, Full Height, Fixed Below, Slip Track Above w/o returns (friction connection) - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - slip track",
+        "comp_detail": "Full height - Slip track",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1626,7 +1626,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: High End Marble or Wood Panel, Full Height, Fixed Below, Fixed Above - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - fixed",
+        "comp_detail": "Full height - Fixed",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1639,7 +1639,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: High End Marble or Wood Panel, Partial Height, Fixed Below, Lateral Braced Above - Costing based upon 9'x100' Panels",
-        "comp_detail": "Partial height - laterally braced",
+        "comp_detail": "Partial height - Laterally braced",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1652,7 +1652,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: High End Marble or Wood Panel, Full Height, Fixed Below, Slip Track Above w/ returns (friction connection) - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - slip track",
+        "comp_detail": "Full height - Slip track",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -1665,7 +1665,7 @@
     },
     {
         "comp_description": "Wall Partition, Type: High End Marble or Wood Panel, Full Height, Fixed Below, Slip Track Above w/o returns (friction connection) - Costing based upon 9'x100' Panels",
-        "comp_detail": "Full height - slip track",
+        "comp_detail": "Full height - Slip track",
         "contributor": "NIST",
         "edp_metric": "Story Drift Ratio",
         "edp_unit": "Ratio",
@@ -2094,7 +2094,7 @@
     },
     {
         "comp_description": "Traction Elevator. Applies to most California Installations 1976 or later, most western states installations 1982 or later and most other U.S installations 1998 or later. - Costing per elevator. Elevator demand parameter shall be defined as the peak floor acceleration at the first floor. The elevator fragility for a multiple story building should only be entered once on the first floor.",
-        "comp_detail": "Traction elevator - post 1976",
+        "comp_detail": "Traction elevator - Post 1976",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -2107,7 +2107,7 @@
     },
     {
         "comp_description": "Traction Elevator. Applies to most California Installations prior to 1976, most western states installations prior to 1982 and most other U.S installations prior to 1998. - Costing per elevator. Elevator demand parameter shall be defined as the peak floor acceleration at the first floor. The elevator fragility for a multiple story building should only be entered once on the first floor.",
-        "comp_detail": "Traction elevator - pre 1976",
+        "comp_detail": "Traction elevator - Pre 1976",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -2120,7 +2120,7 @@
     },
     {
         "comp_description": "Hydraulic Elevator. Applies to most California Installations 1976 or later, most western states installations postdating 1982 and most U.S installations postdating 1998. - Costing per elevator. Elevator demand parameter shall be defined as the peak floor acceleration at the first floor. The elevator fragility for a multiple story building should only be entered once on the first floor.",
-        "comp_detail": "Hydraulic elevator - post 1976",
+        "comp_detail": "Hydraulic elevator - Post 1976",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -2133,7 +2133,7 @@
     },
     {
         "comp_description": "Hydraulic Elevator. Applies to most California Installations prior to 1976, most western states installations prior to 1982 and most U.S installations prior to 1998. - Costing per elevator. Elevator demand parameter shall be defined as the peak floor acceleration at the first floor. The elevator fragility for a multiple story building should only be entered once on the first floor.",
-        "comp_detail": "Hydraulic elevator - pre 1976",
+        "comp_detail": "Hydraulic elevator - Pre 1976",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -2206,7 +2206,7 @@
         "model_id": "D3031.011a",
         "p58_fragility": "D3031.011a",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2219,7 +2219,7 @@
         "model_id": "D3031.011b",
         "p58_fragility": "D3031.011b",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2232,7 +2232,7 @@
         "model_id": "D3031.011c",
         "p58_fragility": "D3031.011c",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2245,7 +2245,7 @@
         "model_id": "D3031.011d",
         "p58_fragility": "D3031.011d",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2258,7 +2258,7 @@
         "model_id": "D3031.012a",
         "p58_fragility": "D3031.012a",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2271,7 +2271,7 @@
         "model_id": "D3031.012b",
         "p58_fragility": "D3031.012b",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2284,7 +2284,7 @@
         "model_id": "D3031.012c",
         "p58_fragility": "D3031.012c",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2297,7 +2297,7 @@
         "model_id": "D3031.012d",
         "p58_fragility": "D3031.012d",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2310,7 +2310,7 @@
         "model_id": "D3031.012e",
         "p58_fragility": "D3031.012e",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2323,7 +2323,7 @@
         "model_id": "D3031.012f",
         "p58_fragility": "D3031.012f",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2336,7 +2336,7 @@
         "model_id": "D3031.012g",
         "p58_fragility": "D3031.012g",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2349,7 +2349,7 @@
         "model_id": "D3031.012h",
         "p58_fragility": "D3031.012h",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2362,7 +2362,7 @@
         "model_id": "D3031.012i",
         "p58_fragility": "D3031.012i",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2375,7 +2375,7 @@
         "model_id": "D3031.012j",
         "p58_fragility": "D3031.012j",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2388,7 +2388,7 @@
         "model_id": "D3031.012k",
         "p58_fragility": "D3031.012k",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2401,7 +2401,7 @@
         "model_id": "D3031.012l",
         "p58_fragility": "D3031.012l",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2414,7 +2414,7 @@
         "model_id": "D3031.013a",
         "p58_fragility": "D3031.013a",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2427,7 +2427,7 @@
         "model_id": "D3031.013b",
         "p58_fragility": "D3031.013b",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2440,7 +2440,7 @@
         "model_id": "D3031.013c",
         "p58_fragility": "D3031.013c",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2453,7 +2453,7 @@
         "model_id": "D3031.013d",
         "p58_fragility": "D3031.013d",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2466,7 +2466,7 @@
         "model_id": "D3031.013e",
         "p58_fragility": "D3031.013e",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2479,7 +2479,7 @@
         "model_id": "D3031.013f",
         "p58_fragility": "D3031.013f",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2492,7 +2492,7 @@
         "model_id": "D3031.013g",
         "p58_fragility": "D3031.013g",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2505,7 +2505,7 @@
         "model_id": "D3031.013h",
         "p58_fragility": "D3031.013h",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2518,7 +2518,7 @@
         "model_id": "D3031.013i",
         "p58_fragility": "D3031.013i",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2531,7 +2531,7 @@
         "model_id": "D3031.013j",
         "p58_fragility": "D3031.013j",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2544,7 +2544,7 @@
         "model_id": "D3031.013k",
         "p58_fragility": "D3031.013k",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2557,7 +2557,7 @@
         "model_id": "D3031.013l",
         "p58_fragility": "D3031.013l",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2570,7 +2570,7 @@
         "model_id": "D3031.021a",
         "p58_fragility": "D3031.021a",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2583,7 +2583,7 @@
         "model_id": "D3031.021b",
         "p58_fragility": "D3031.021b",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2596,7 +2596,7 @@
         "model_id": "D3031.021c",
         "p58_fragility": "D3031.021c",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2609,7 +2609,7 @@
         "model_id": "D3031.021d",
         "p58_fragility": "D3031.021d",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2622,7 +2622,7 @@
         "model_id": "D3031.022a",
         "p58_fragility": "D3031.022a",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2635,7 +2635,7 @@
         "model_id": "D3031.022b",
         "p58_fragility": "D3031.022b",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2648,7 +2648,7 @@
         "model_id": "D3031.022c",
         "p58_fragility": "D3031.022c",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2661,7 +2661,7 @@
         "model_id": "D3031.022d",
         "p58_fragility": "D3031.022d",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2674,7 +2674,7 @@
         "model_id": "D3031.022e",
         "p58_fragility": "D3031.022e",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2687,7 +2687,7 @@
         "model_id": "D3031.022f",
         "p58_fragility": "D3031.022f",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2700,7 +2700,7 @@
         "model_id": "D3031.022g",
         "p58_fragility": "D3031.022g",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2713,7 +2713,7 @@
         "model_id": "D3031.022h",
         "p58_fragility": "D3031.022h",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2726,7 +2726,7 @@
         "model_id": "D3031.022i",
         "p58_fragility": "D3031.022i",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2739,7 +2739,7 @@
         "model_id": "D3031.022j",
         "p58_fragility": "D3031.022j",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2752,7 +2752,7 @@
         "model_id": "D3031.022k",
         "p58_fragility": "D3031.022k",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2765,7 +2765,7 @@
         "model_id": "D3031.022l",
         "p58_fragility": "D3031.022l",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2778,7 +2778,7 @@
         "model_id": "D3031.023a",
         "p58_fragility": "D3031.023a",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2791,7 +2791,7 @@
         "model_id": "D3031.023b",
         "p58_fragility": "D3031.023b",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2804,7 +2804,7 @@
         "model_id": "D3031.023c",
         "p58_fragility": "D3031.023c",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 Ton",
+        "size_class": "< 100 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2817,7 +2817,7 @@
         "model_id": "D3031.023d",
         "p58_fragility": "D3031.023d",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2830,7 +2830,7 @@
         "model_id": "D3031.023e",
         "p58_fragility": "D3031.023e",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2843,7 +2843,7 @@
         "model_id": "D3031.023f",
         "p58_fragility": "D3031.023f",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2856,7 +2856,7 @@
         "model_id": "D3031.023g",
         "p58_fragility": "D3031.023g",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2869,7 +2869,7 @@
         "model_id": "D3031.023h",
         "p58_fragility": "D3031.023h",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2882,7 +2882,7 @@
         "model_id": "D3031.023i",
         "p58_fragility": "D3031.023i",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2895,7 +2895,7 @@
         "model_id": "D3031.023j",
         "p58_fragility": "D3031.023j",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2908,7 +2908,7 @@
         "model_id": "D3031.023k",
         "p58_fragility": "D3031.023k",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -2921,7 +2921,7 @@
         "model_id": "D3031.023l",
         "p58_fragility": "D3031.023l",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1000 Ton",
+        "size_class": "750 to <1000 ton",
         "source": "FEMA P-58"
     },
     {
@@ -3290,7 +3290,7 @@
     },
     {
         "comp_description": "HVAC Fan In Line Fan, Fan independently supported and vibration isolators, SDC A or B - Costing per 10 units",
-        "comp_detail": "SDC A/B - independently supported and vibration isolators",
+        "comp_detail": "SDC A/B - Independently supported and vibration isolators",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3303,7 +3303,7 @@
     },
     {
         "comp_description": "HVAC Fan In Line Fan, Fan independently supported and vibration isolators, SDC C - Costing per 10 units",
-        "comp_detail": "SDC C - independently supported and vibration isolators",
+        "comp_detail": "SDC C - Independently supported and vibration isolators",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3316,7 +3316,7 @@
     },
     {
         "comp_description": "HVAC Fan In Line Fan, Fan independently supported and vibration isolators, SDC D, E, F - Costing per 10 units",
-        "comp_detail": "SDC D/E/F - independently supported and vibration isolators",
+        "comp_detail": "SDC D/E/F - Independently supported and vibration isolators",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3329,7 +3329,7 @@
     },
     {
         "comp_description": "HVAC Fan In Line Fan, Fan independently supported and vibration isolators, SDC D, E, F (OSHPD or sim) - Costing per 10 units",
-        "comp_detail": "SDC D/E/F hospital - independently supported and vibration isolators",
+        "comp_detail": "SDC D/E/F hospital - Independently supported and vibration isolators",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3342,7 +3342,7 @@
     },
     {
         "comp_description": "HVAC Fan In Line Fan, Fan independently supported but not on vibration isolators, SDC A or B - Costing per 10 units",
-        "comp_detail": "SDC A/B - independently supported - no vibration isolators",
+        "comp_detail": "SDC A/B - Independently supported - No vibration isolators",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3355,7 +3355,7 @@
     },
     {
         "comp_description": "HVAC Fan In Line Fan, Fan independently supported but not on vibration isolators, SDC C - Costing per 10 units",
-        "comp_detail": "SDC C - independently supported - no vibration isolators",
+        "comp_detail": "SDC C - Independently supported - No vibration isolators",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3368,7 +3368,7 @@
     },
     {
         "comp_description": "HVAC Fan In Line Fan, Fan independently supported but not on vibration isolators, SDC D, E, F - Costing per 10 units",
-        "comp_detail": "SDC D/E/F - independently supported - no vibration isolators",
+        "comp_detail": "SDC D/E/F - Independently supported - No vibration isolators",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3381,7 +3381,7 @@
     },
     {
         "comp_description": "HVAC Fan In Line Fan, Fan independently supported but not on vibration isolators, SDC D, E, F (OSHPD or sim) - Costing per 10 units",
-        "comp_detail": "SDC D/E/F hospital - independently supported - no vibration isolators",
+        "comp_detail": "SDC D/E/F hospital - Independently supported - No vibration isolators",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3602,7 +3602,7 @@
     },
     {
         "comp_description": "HVAC Drops / Diffusers in suspended ceilings - No independent safety wires, SDC A or B - Costing per 10 units, No independent safety wires",
-        "comp_detail": "SDC A/B - in ceilings - No independent safety wire",
+        "comp_detail": "SDC A/B - In ceilings - No independent safety wire",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3615,7 +3615,7 @@
     },
     {
         "comp_description": "HVAC Drops / Diffusers in suspended ceilings - No independent safety wires, SDC C - Costing per 10 units, No independent safety wires",
-        "comp_detail": "SDC C - in ceilings - No independent safety wire",
+        "comp_detail": "SDC C - In ceilings - No independent safety wire",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3628,7 +3628,7 @@
     },
     {
         "comp_description": "HVAC Drops / Diffusers without ceilings - supported by ducting only - No independent safety wires, SDC A or B - Costing per 10 units, unit supported by ducting only, no independent safety wires",
-        "comp_detail": "SDC A/B - no ceilings - No independent safety wire",
+        "comp_detail": "SDC A/B - No ceilings - No independent safety wire",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3641,7 +3641,7 @@
     },
     {
         "comp_description": "HVAC Drops / Diffusers without ceilings - supported by ducting only - No independent safety wires, SDC C - Costing per 10 units, unit supported by ducting only, no independent safety wires",
-        "comp_detail": "SDC C - no ceilings - No independent safety wire",
+        "comp_detail": "SDC C - No ceilings - No independent safety wire",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3654,7 +3654,7 @@
     },
     {
         "comp_description": "HVAC Drops / Diffusers without ceilings - supported by ducting only - No independent safety wires, SDC D, E, or F - Costing per 10 units, unit supported by ducting only, no independent safety wires",
-        "comp_detail": "SDC D/E/F - no ceilings - No independent safety wire",
+        "comp_detail": "SDC D/E/F - No ceilings - No independent safety wire",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -3667,7 +3667,7 @@
     },
     {
         "comp_description": "HVAC Drops / Diffusers without ceilings - supported by ducting only - No independent safety wires, SDC D, E, or F (OSHPD or sim) - Costing per 10 units, unit supported by ducting only, no independent safety wires",
-        "comp_detail": "SDC D/E/F hospital - no ceilings - No independent safety wire",
+        "comp_detail": "SDC D/E/F hospital - No ceilings - No independent safety wire",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4109,7 +4109,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into unbraced lay-in tile SOFT ceiling - 6 ft. long drop maximum, SDC A or B - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC A/B - unbraced - soft ceiling",
+        "comp_detail": "SDC A/B - Unbraced - Soft ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4122,7 +4122,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into unbraced lay-in tile SOFT ceiling - 6 ft. long drop maximum, SDC C - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC C - unbraced - soft ceiling",
+        "comp_detail": "SDC C - Unbraced - Soft ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4135,7 +4135,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into unbraced lay-in tile SOFT ceiling - 6 ft. long drop maximum, SDC D, E, or F - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC D/E/F - unbraced - soft ceiling",
+        "comp_detail": "SDC D/E/F - Unbraced - Soft ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4148,7 +4148,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into unbraced lay-in tile SOFT ceiling - 6 ft. long drop maximum, SDC D, E, or F (OSHPD or sim) - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC D/E/F hospital - unbraced - soft ceiling",
+        "comp_detail": "SDC D/E/F hospital - Unbraced - Soft ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4161,7 +4161,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into unbraced lay-in tile HARD ceiling - 6 ft. long drop maximum, SDC A or B - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC A/B - unbraced - hard ceiling",
+        "comp_detail": "SDC A/B - Unbraced - Hard ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4174,7 +4174,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into unbraced lay-in tile HARD ceiling - 6 ft. long drop maximum, SDC C - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC C - unbraced - hard ceiling",
+        "comp_detail": "SDC C - Unbraced - Hard ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4187,7 +4187,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into braced lay-in tile SOFT ceiling - 6 ft. long drop maximum, SDC D, E, or F - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC D/E/F - braced - soft ceiling",
+        "comp_detail": "SDC D/E/F - Braced - Soft ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4200,7 +4200,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into braced lay-in tile SOFT ceiling - 6 ft. long drop maximum, SDC D, E, or F (OSHPD or sim) - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC D/E/F hospital - braced - soft ceiling",
+        "comp_detail": "SDC D/E/F hospital - Braced - Soft ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4213,7 +4213,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into braced lay-in tile HARD ceiling - 6 ft. long drop maximum, SDC D, E, or F - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC D/E/F - braced - hard ceiling",
+        "comp_detail": "SDC D/E/F - Braced - Hard ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4226,7 +4226,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - Dropping into braced lay-in tile HARD ceiling - 6 ft. long drop maximum, SDC D, E, or F (OSHPD or sim) - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC D/E/F hospital - braced - hard ceiling",
+        "comp_detail": "SDC D/E/F hospital - Braced - Hard ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4239,7 +4239,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - No Ceiling - 6 ft. long drop maximum, SDC A or B - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC A/B - no ceiling",
+        "comp_detail": "SDC A/B - No ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4252,7 +4252,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - No Ceiling - 6 ft. long drop maximum, SDC C - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC C - no ceiling",
+        "comp_detail": "SDC C - No ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4265,7 +4265,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - No Ceiling - 6 ft. long drop maximum, SDC D, E, or F - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC D/E/F - no ceiling",
+        "comp_detail": "SDC D/E/F - No ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4278,7 +4278,7 @@
     },
     {
         "comp_description": "Fire Sprinkler Drop Standard Threaded Steel - No Ceiling - 6 ft. long drop maximum, SDC D, E, or F (OSHPD or sim) - Costing per 100 units, Standard threaded steel drop, 6 ft. long drop maximum",
-        "comp_detail": "SDC D/E/F hospital - no ceiling",
+        "comp_detail": "SDC D/E/F hospital - No ceiling",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -4299,7 +4299,7 @@
         "model_id": "D5011.011a",
         "p58_fragility": "D5011.011a",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 kVa",
+        "size_class": "< 100 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -4312,7 +4312,7 @@
         "model_id": "D5011.011b",
         "p58_fragility": "D5011.011b",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4325,7 +4325,7 @@
         "model_id": "D5011.011c",
         "p58_fragility": "D5011.011c",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4338,7 +4338,7 @@
         "model_id": "D5011.011d",
         "p58_fragility": "D5011.011d",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1500 Ton",
+        "size_class": "750 to <1500 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4351,7 +4351,7 @@
         "model_id": "D5011.013a",
         "p58_fragility": "D5011.013a",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 kVa",
+        "size_class": "< 100 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -4364,7 +4364,7 @@
         "model_id": "D5011.013b",
         "p58_fragility": "D5011.013b",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 kVa",
+        "size_class": "< 100 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -4377,7 +4377,7 @@
         "model_id": "D5011.013c",
         "p58_fragility": "D5011.013c",
         "reference": "FEMA_P58-2018",
-        "size_class": "< 100 kVa",
+        "size_class": "< 100 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -4390,7 +4390,7 @@
         "model_id": "D5011.013d",
         "p58_fragility": "D5011.013d",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4403,7 +4403,7 @@
         "model_id": "D5011.013e",
         "p58_fragility": "D5011.013e",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4416,7 +4416,7 @@
         "model_id": "D5011.013f",
         "p58_fragility": "D5011.013f",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Ton",
+        "size_class": "100 to <350 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4429,7 +4429,7 @@
         "model_id": "D5011.013g",
         "p58_fragility": "D5011.013g",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4442,7 +4442,7 @@
         "model_id": "D5011.013h",
         "p58_fragility": "D5011.013h",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4455,7 +4455,7 @@
         "model_id": "D5011.013i",
         "p58_fragility": "D5011.013i",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Ton",
+        "size_class": "350 to <750 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4468,7 +4468,7 @@
         "model_id": "D5011.013j",
         "p58_fragility": "D5011.013j",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1500 Ton",
+        "size_class": "750 to <1500 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4481,7 +4481,7 @@
         "model_id": "D5011.013k",
         "p58_fragility": "D5011.013k",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1500 Ton",
+        "size_class": "750 to <1500 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4494,7 +4494,7 @@
         "model_id": "D5011.013l",
         "p58_fragility": "D5011.013l",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1500 Ton",
+        "size_class": "750 to <1500 ton",
         "source": "FEMA P-58"
     },
     {
@@ -4559,7 +4559,7 @@
         "model_id": "D5012.021a",
         "p58_fragility": "D5012.021a",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Amp",
+        "size_class": "100 to <350 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4572,7 +4572,7 @@
         "model_id": "D5012.021b",
         "p58_fragility": "D5012.021b",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Amp",
+        "size_class": "350 to <750 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4585,7 +4585,7 @@
         "model_id": "D5012.021c",
         "p58_fragility": "D5012.021c",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1200 Amp",
+        "size_class": "750 to <1200 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4598,7 +4598,7 @@
         "model_id": "D5012.021d",
         "p58_fragility": "D5012.021d",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 Amp",
+        "size_class": "1200 to 2000 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4611,7 +4611,7 @@
         "model_id": "D5012.023a",
         "p58_fragility": "D5012.023a",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Amp",
+        "size_class": "100 to <350 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4624,7 +4624,7 @@
         "model_id": "D5012.023b",
         "p58_fragility": "D5012.023b",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Amp",
+        "size_class": "100 to <350 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4637,7 +4637,7 @@
         "model_id": "D5012.023c",
         "p58_fragility": "D5012.023c",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Amp",
+        "size_class": "100 to <350 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4650,7 +4650,7 @@
         "model_id": "D5012.023d",
         "p58_fragility": "D5012.023d",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Amp",
+        "size_class": "350 to <750 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4663,7 +4663,7 @@
         "model_id": "D5012.023e",
         "p58_fragility": "D5012.023e",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Amp",
+        "size_class": "350 to <750 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4676,7 +4676,7 @@
         "model_id": "D5012.023f",
         "p58_fragility": "D5012.023f",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Amp",
+        "size_class": "350 to <750 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4689,7 +4689,7 @@
         "model_id": "D5012.023g",
         "p58_fragility": "D5012.023g",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1200 Amp",
+        "size_class": "750 to <1200 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4702,7 +4702,7 @@
         "model_id": "D5012.023h",
         "p58_fragility": "D5012.023h",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1200 Amp",
+        "size_class": "750 to <1200 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4715,7 +4715,7 @@
         "model_id": "D5012.023i",
         "p58_fragility": "D5012.023i",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1200 Amp",
+        "size_class": "750 to <1200 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4728,7 +4728,7 @@
         "model_id": "D5012.023j",
         "p58_fragility": "D5012.023j",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 Amp",
+        "size_class": "1200 to 2000 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4741,7 +4741,7 @@
         "model_id": "D5012.023k",
         "p58_fragility": "D5012.023k",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 Amp",
+        "size_class": "1200 to 2000 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4754,7 +4754,7 @@
         "model_id": "D5012.023l",
         "p58_fragility": "D5012.023l",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 Amp",
+        "size_class": "1200 to 2000 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4767,7 +4767,7 @@
         "model_id": "D5012.031a",
         "p58_fragility": "D5012.031a",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Amp",
+        "size_class": "100 to <350 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4780,7 +4780,7 @@
         "model_id": "D5012.031b",
         "p58_fragility": "D5012.031b",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Amp",
+        "size_class": "350 to <750 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4793,7 +4793,7 @@
         "model_id": "D5012.031c",
         "p58_fragility": "D5012.031c",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1200 Amp",
+        "size_class": "750 to <1200 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4806,7 +4806,7 @@
         "model_id": "D5012.031d",
         "p58_fragility": "D5012.031d",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 Amp",
+        "size_class": "1200 to 2000 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4819,7 +4819,7 @@
         "model_id": "D5012.033a",
         "p58_fragility": "D5012.033a",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Amp",
+        "size_class": "100 to <350 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4832,7 +4832,7 @@
         "model_id": "D5012.033b",
         "p58_fragility": "D5012.033b",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Amp",
+        "size_class": "100 to <350 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4845,7 +4845,7 @@
         "model_id": "D5012.033c",
         "p58_fragility": "D5012.033c",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to <350 Amp",
+        "size_class": "100 to <350 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4858,7 +4858,7 @@
         "model_id": "D5012.033d",
         "p58_fragility": "D5012.033d",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Amp",
+        "size_class": "350 to <750 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4871,7 +4871,7 @@
         "model_id": "D5012.033e",
         "p58_fragility": "D5012.033e",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Amp",
+        "size_class": "350 to <750 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4884,7 +4884,7 @@
         "model_id": "D5012.033f",
         "p58_fragility": "D5012.033f",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to <750 Amp",
+        "size_class": "350 to <750 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4897,7 +4897,7 @@
         "model_id": "D5012.033g",
         "p58_fragility": "D5012.033g",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1200 Amp",
+        "size_class": "750 to <1200 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4910,7 +4910,7 @@
         "model_id": "D5012.033h",
         "p58_fragility": "D5012.033h",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1200 Amp",
+        "size_class": "750 to <1200 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4923,7 +4923,7 @@
         "model_id": "D5012.033i",
         "p58_fragility": "D5012.033i",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to <1200 Amp",
+        "size_class": "750 to <1200 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4936,7 +4936,7 @@
         "model_id": "D5012.033j",
         "p58_fragility": "D5012.033j",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 Amp",
+        "size_class": "1200 to 2000 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4949,7 +4949,7 @@
         "model_id": "D5012.033k",
         "p58_fragility": "D5012.033k",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 Amp",
+        "size_class": "1200 to 2000 amp",
         "source": "FEMA P-58"
     },
     {
@@ -4962,7 +4962,7 @@
         "model_id": "D5012.033l",
         "p58_fragility": "D5012.033l",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 Amp",
+        "size_class": "1200 to 2000 amp",
         "source": "FEMA P-58"
     },
     {
@@ -5079,7 +5079,7 @@
         "model_id": "D5092.031a",
         "p58_fragility": "D5092.031a",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to 350 kVa",
+        "size_class": "100 to 350 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5092,7 +5092,7 @@
         "model_id": "D5092.031b",
         "p58_fragility": "D5092.031b",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to 750 kVa",
+        "size_class": "350 to 750 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5105,7 +5105,7 @@
         "model_id": "D5092.031c",
         "p58_fragility": "D5092.031c",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to 1200 kVa",
+        "size_class": "750 to 1200 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5118,7 +5118,7 @@
         "model_id": "D5092.031d",
         "p58_fragility": "D5092.031d",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 kVa",
+        "size_class": "1200 to 2000 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5131,7 +5131,7 @@
         "model_id": "D5092.032a",
         "p58_fragility": "D5092.032a",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to 350 kVa",
+        "size_class": "100 to 350 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5144,7 +5144,7 @@
         "model_id": "D5092.032b",
         "p58_fragility": "D5092.032b",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to 350 kVa",
+        "size_class": "100 to 350 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5157,7 +5157,7 @@
         "model_id": "D5092.032c",
         "p58_fragility": "D5092.032c",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to 350 kVa",
+        "size_class": "100 to 350 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5170,7 +5170,7 @@
         "model_id": "D5092.032d",
         "p58_fragility": "D5092.032d",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to 750 kVa",
+        "size_class": "350 to 750 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5183,7 +5183,7 @@
         "model_id": "D5092.032e",
         "p58_fragility": "D5092.032e",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to 750 kVa",
+        "size_class": "350 to 750 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5196,7 +5196,7 @@
         "model_id": "D5092.032f",
         "p58_fragility": "D5092.032f",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to 750 kVa",
+        "size_class": "350 to 750 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5209,7 +5209,7 @@
         "model_id": "D5092.032g",
         "p58_fragility": "D5092.032g",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to 1200 kVa",
+        "size_class": "750 to 1200 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5222,7 +5222,7 @@
         "model_id": "D5092.032h",
         "p58_fragility": "D5092.032h",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to 1200 kVa",
+        "size_class": "750 to 1200 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5235,7 +5235,7 @@
         "model_id": "D5092.032i",
         "p58_fragility": "D5092.032i",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to 1200 kVa",
+        "size_class": "750 to 1200 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5248,7 +5248,7 @@
         "model_id": "D5092.032j",
         "p58_fragility": "D5092.032j",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 kVa",
+        "size_class": "1200 to 2000 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5261,7 +5261,7 @@
         "model_id": "D5092.032k",
         "p58_fragility": "D5092.032k",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 kVa",
+        "size_class": "1200 to 2000 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5274,7 +5274,7 @@
         "model_id": "D5092.032l",
         "p58_fragility": "D5092.032l",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 kVa",
+        "size_class": "1200 to 2000 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5287,7 +5287,7 @@
         "model_id": "D5092.033a",
         "p58_fragility": "D5092.033a",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to 350 kVa",
+        "size_class": "100 to 350 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5300,7 +5300,7 @@
         "model_id": "D5092.033b",
         "p58_fragility": "D5092.033b",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to 350 kVa",
+        "size_class": "100 to 350 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5313,7 +5313,7 @@
         "model_id": "D5092.033c",
         "p58_fragility": "D5092.033c",
         "reference": "FEMA_P58-2018",
-        "size_class": "100 to 350 kVa",
+        "size_class": "100 to 350 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5326,7 +5326,7 @@
         "model_id": "D5092.033d",
         "p58_fragility": "D5092.033d",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to 750 kVa",
+        "size_class": "350 to 750 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5339,7 +5339,7 @@
         "model_id": "D5092.033e",
         "p58_fragility": "D5092.033e",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to 750 kVa",
+        "size_class": "350 to 750 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5352,7 +5352,7 @@
         "model_id": "D5092.033f",
         "p58_fragility": "D5092.033f",
         "reference": "FEMA_P58-2018",
-        "size_class": "350 to 750 kVa",
+        "size_class": "350 to 750 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5365,7 +5365,7 @@
         "model_id": "D5092.033g",
         "p58_fragility": "D5092.033g",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to 1200 kVa",
+        "size_class": "750 to 1200 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5378,7 +5378,7 @@
         "model_id": "D5092.033h",
         "p58_fragility": "D5092.033h",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to 1200 kVa",
+        "size_class": "750 to 1200 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5391,7 +5391,7 @@
         "model_id": "D5092.033i",
         "p58_fragility": "D5092.033i",
         "reference": "FEMA_P58-2018",
-        "size_class": "750 to 1200 kVa",
+        "size_class": "750 to 1200 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5404,7 +5404,7 @@
         "model_id": "D5092.033j",
         "p58_fragility": "D5092.033j",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 kVa",
+        "size_class": "1200 to 2000 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5417,7 +5417,7 @@
         "model_id": "D5092.033k",
         "p58_fragility": "D5092.033k",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 kVa",
+        "size_class": "1200 to 2000 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5430,7 +5430,7 @@
         "model_id": "D5092.033l",
         "p58_fragility": "D5092.033l",
         "reference": "FEMA_P58-2018",
-        "size_class": "1200 to 2000 kVa",
+        "size_class": "1200 to 2000 kVA",
         "source": "FEMA P-58"
     },
     {
@@ -5803,7 +5803,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "piping",
+        "material": "Piping",
         "model_id": "D2021.011a",
         "p58_fragility": "D2021.011a",
         "reference": "FEMA_P58-2018",
@@ -5816,7 +5816,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "bracing",
+        "material": "Bracing",
         "model_id": "D2021.011b",
         "p58_fragility": "D2021.011b",
         "reference": "FEMA_P58-2018",
@@ -5829,7 +5829,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "piping",
+        "material": "Piping",
         "model_id": "D2021.012a",
         "p58_fragility": "D2021.012a",
         "reference": "FEMA_P58-2018",
@@ -5842,7 +5842,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "bracing",
+        "material": "Bracing",
         "model_id": "D2021.012b",
         "p58_fragility": "D2021.012b",
         "reference": "FEMA_P58-2018",
@@ -5855,7 +5855,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "piping",
+        "material": "Piping",
         "model_id": "D2021.013a",
         "p58_fragility": "D2021.013a",
         "reference": "FEMA_P58-2018",
@@ -5868,7 +5868,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "bracing",
+        "material": "Bracing",
         "model_id": "D2021.013b",
         "p58_fragility": "D2021.013b",
         "reference": "FEMA_P58-2018",
@@ -5881,7 +5881,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "piping",
+        "material": "Piping",
         "model_id": "D2021.014a",
         "p58_fragility": "D2021.014a",
         "reference": "FEMA_P58-2018",
@@ -5894,7 +5894,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "bracing",
+        "material": "Bracing",
         "model_id": "D2021.014b",
         "p58_fragility": "D2021.014b",
         "reference": "FEMA_P58-2018",
@@ -5907,7 +5907,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "piping",
+        "material": "Piping",
         "model_id": "D2021.021a",
         "p58_fragility": "D2021.021a",
         "reference": "FEMA_P58-2018",
@@ -5920,7 +5920,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "piping",
+        "material": "Piping",
         "model_id": "D2021.022a",
         "p58_fragility": "D2021.022a",
         "reference": "FEMA_P58-2018",
@@ -5933,7 +5933,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "piping",
+        "material": "Piping",
         "model_id": "D2021.023a",
         "p58_fragility": "D2021.023a",
         "reference": "FEMA_P58-2018",
@@ -5946,7 +5946,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "bracing",
+        "material": "Bracing",
         "model_id": "D2021.023b",
         "p58_fragility": "D2021.023b",
         "reference": "FEMA_P58-2018",
@@ -5959,7 +5959,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "piping",
+        "material": "Piping",
         "model_id": "D2021.024a",
         "p58_fragility": "D2021.024a",
         "reference": "FEMA_P58-2018",
@@ -5972,7 +5972,7 @@
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
-        "material": "bracing",
+        "material": "Bracing",
         "model_id": "D2021.024b",
         "p58_fragility": "D2021.024b",
         "reference": "FEMA_P58-2018",
@@ -6202,7 +6202,7 @@
     },
     {
         "comp_description": "Sanitary Waste Piping - Cast Iron w/flexible couplings, SDC D,E,F (OSHPD or sim), BRACING FRAGILITY - Costing based upon 1000 ft segments of pipe",
-        "comp_detail": "SDC D/E/F hosptial - flexibile couplings",
+        "comp_detail": "SDC D/E/F hosptial - Flexibile couplings",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6293,7 +6293,7 @@
     },
     {
         "comp_description": "Sanitary Waste Piping - Cast Iron w/bell and spigot couplings, SDC D,E,F (OSHPD or sim), PIPING FRAGILITY - Costing based upon 1000 ft segments of pipe",
-        "comp_detail": "SDC D/E/F hospital - bell and spigot couplings",
+        "comp_detail": "SDC D/E/F hospital - Bell and spigot couplings",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6306,7 +6306,7 @@
     },
     {
         "comp_description": "Sanitary Waste Piping - Cast Iron w/bell and spigot couplings, SDC D,E,F (OSHPD or sim), BRACING FRAGILITY - Costing based upon 1000 ft segments of pipe",
-        "comp_detail": "SDC D/E/F hospital - bell and spigot couplings",
+        "comp_detail": "SDC D/E/F hospital - Bell and spigot couplings",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6644,7 +6644,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler systems, including horizontal mains, branches, and bracing. Bracing typical of SDC D/E/F.",
-        "comp_detail": "SDC D/E/F Bracing",
+        "comp_detail": "SDC D/E/F bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6657,7 +6657,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler systems, including horizontal mains, branches, and bracing. Bracing typical of special regulations such as ASCE 7 risk category IV or OSHPD requirements for california hospitals.",
-        "comp_detail": "RCIV Bracing",
+        "comp_detail": "RCIV bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6670,7 +6670,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler drops into unbraced lay-in-tile ceiling. Fire sprinkler bracing typical of SDC D/E/F.",
-        "comp_detail": "SDC D/E/F Bracing",
+        "comp_detail": "SDC D/E/F bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6683,7 +6683,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler drops into unbraced lay-in-tile ceiling. Fire sprinkler bracing typical of special regulations such as ASCE 7 risk category IV or OSHPD requirements for california hospitals.",
-        "comp_detail": "RCIV Bracing",
+        "comp_detail": "RCIV bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6696,7 +6696,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler drops into braced lay-in-tile ceiling. Fire sprinkler bracing typical of SDC D/E/F.",
-        "comp_detail": "SDC D/E/F Bracing",
+        "comp_detail": "SDC D/E/F bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6709,7 +6709,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler drops into braced lay-in-tile ceiling. Fire sprinkler bracing typical of special regulations such as ASCE 7 risk category IV or OSHPD requirements for california hospitals.",
-        "comp_detail": "RCIV Bracing",
+        "comp_detail": "RCIV bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6722,7 +6722,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler drops into hard ceiling. Fire sprinkler bracing typical of SDC D/E/F.",
-        "comp_detail": "SDC D/E/F Bracing",
+        "comp_detail": "SDC D/E/F bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6735,7 +6735,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler drops into hard ceiling. Fire sprinkler bracing typical of special regulations such as ASCE 7 risk category IV or OSHPD requirements for california hospitals.",
-        "comp_detail": "RCIV Bracing",
+        "comp_detail": "RCIV bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6748,7 +6748,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler drops. No ceiling. Fire sprinkler bracing typical of SDC D/E/F.",
-        "comp_detail": "SDC D/E/F Bracing",
+        "comp_detail": "SDC D/E/F bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",
@@ -6761,7 +6761,7 @@
     },
     {
         "comp_description": "NFPA-13 and NZS-4541 compliant fire sprinkler drops. No ceiling. Fire sprinkler bracing typical of special regulations such as ASCE 7 risk category IV or OSHPD requirements for california hospitals.",
-        "comp_detail": "RCIV Bracing",
+        "comp_detail": "RCIV bracing",
         "contributor": "NIST",
         "edp_metric": "Peak Floor Acceleration, horizontal",
         "edp_unit": "g",

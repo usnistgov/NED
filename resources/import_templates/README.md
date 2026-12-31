@@ -6,8 +6,11 @@
 > it.
 
 When you fill in the observation template, check here for the spellings
-already used for your component, and reuse one where it fits rather than
-recording the same detail a new way. A new value is fine when none fits.
+already used for your component and for related components (windows, curtain
+walls and storefronts share glazing tags, for example), and reuse one where it
+fits rather than recording the same detail a new way. Create a new value only
+when none fits, and write it in the form the
+[Tag Conventions](../../README.md#tag-conventions) describe.
 Values are listed as stored, sorted without regard to case, except that `<`
 and `>` are escaped for Markdown (`&lt;` and `&gt;` in this file's source) and
 a line break inside a value becomes a space.
@@ -25,7 +28,7 @@ field means.
 
 **`material`**
 
-- CFS with Stucco
+- CFS with stucco
 
 **`design_objective`**
 
@@ -39,16 +42,16 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Horizontal sliding or ductile connection - Flexing ductile plate - sealant between joints
-- Horizontal sliding or ductile connection - Flexing threaded tie-rod - sealant between joints
-- Horizontal sliding or ductile connection - Sliding connection - sealant between joints
-- Horizontal Sliding/Swaying - Horizontal slots in structure
-- Horizontal Sliding/Swaying - Threaded rod
-- Horizontal Sliding/Swaying - U-shaped flexural plate (UFP)
-- Rocking - Pin connections with Tee-shaped energy dissapaters
-- Rocking - Vertical slots in panels - no sealant
-- Rocking - Vertical slots in panels - sealant between joints
-- Rocking - Vertical slots in structure - no sealant
+- Horizontal sliding or ductile connection - Flexing ductile plate - Sealant between joints
+- Horizontal sliding or ductile connection - Flexing threaded tie-rod - Sealant between joints
+- Horizontal sliding or ductile connection - Sliding connection - Sealant between joints
+- Horizontal sliding/swaying - Horizontal slots in structure
+- Horizontal sliding/swaying - Threaded rod
+- Horizontal sliding/swaying - U-shaped flexural plate (UFP)
+- Rocking - Pin connections with tee-shaped energy dissapaters
+- Rocking - Vertical slots in panels - No sealant
+- Rocking - Vertical slots in panels - Sealant between joints
+- Rocking - Vertical slots in structure - No sealant
 
 **`design_objective`**
 
@@ -57,7 +60,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- ASCE 7-10, ACI 318-08, PCI MNL 120-04 and ANSI/AISC 360-05
+- ASCE 7-10; ACI 318-08; PCI MNL 120-04; ANSI/AISC 360-05
 
 ## B.20.1.2.A: Unreinforced Masonry Parapet
 
@@ -71,50 +74,46 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Dry-glazed stick built
-- Dry-glazed stick built, resilient
+- Insulated glazing units (IGUs) (double-, triple-pane)
 
 **`material`**
 
+- Annealed and laminated
+- Fully tempered
 - Heat-strengthened
 - Laminated
-- Laminated-annealed
-- Tempered
-
-**`size_class`**
-
-- Insulated glazing units (IGUs). 1.42 m by 1.22 m
 
 **`design_objective`**
 
+- resilient: sliding detail to accommodate drift
 - standard practice
 
 **`governing_design_standard`**
 
-- AAMA/ WDMA/ CSA 101/ I.S.2/ A440-22
+- AAMA/WDMA/CSA 101/I.S.2/A440-22
 
 ## B.20.2.2.A: Dry-glazed stick built curtain walls
 
 **`comp_detail`**
 
-- Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)
+- Dry-glazed stick built - Insulated glazing units (IGUs) (double-, triple-pane)
 - Dry-glazed stick built - Monolithic (single-pane)
-- Structural sealant glazing (SSG) - Insulated Glazing Units (IGUs) (Double-, triple-pane)
+- Structural sealant glazing (SSG) - Insulated glazing units (IGUs) (double-, triple-pane)
 - Structural sealant glazing (SSG) - Monolithic (single-pane)
 
 **`material`**
 
 - Annealed
-- Annealed and Laminated
+- Annealed and laminated
 - Fully tempered
 - Heat-strengthened
-- Heat-strengthened and Laminated
+- Heat-strengthened and laminated
 
 **`governing_design_standard`**
 
-- International Building Code 2000
-- International Building Code 2003
-- New Zealand standard NZS4284
+- International Building Code (2000)
+- International Building Code (2003)
+- NZS 4284
 
 ## B.20.2.2.B: Semi-unitized curtain walls
 
@@ -128,18 +127,17 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Dry-glazed stick built - Insulated Glazing Units (IGUs) (Double-, triple-pane)
+- Dry-glazed stick built - Insulated glazing units (IGUs) (double-, triple-pane)
 - Dry-glazed stick built - Monolithic (single-pane)
 
 **`material`**
 
 - Annealed
-- Fully Tempered
 - Fully tempered
 
 **`governing_design_standard`**
 
-- International Building Code 2006
+- International Building Code (2006)
 
 ## B.20.3.1.A: Exterior Glazed Doors & Entrances - Swinging
 
@@ -159,17 +157,12 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Roll-up, fire-rated
-- Roll-up/Slide-up - Not fire-rated
+- Roll-up/slide-up - Fire-rated
+- Roll-up/slide-up - Not fire-rated
 
 **`material`**
 
-- Metal
 - Steel
-
-**`size_class`**
-
-- 2.15 m by 2.79 m
 
 **`design_objective`**
 
@@ -243,19 +236,13 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Swing, fire-rated
 - Swinging - Fire-rated
 - Swinging - Not fire-rated
 
 **`material`**
 
-- Metal
 - Steel
 - Wood
-
-**`size_class`**
-
-- 1.02 m by 2.18 m
 
 **`design_objective`**
 
@@ -263,7 +250,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- ANSI/SDI A250.8-23/ NAAMM HMMA 810-09
+- ANSI/SDI A250.8-23; NAAMM HMMA 810-09
 
 ## C.10.2.1.B: Interior doors - Sliding/folding
 
@@ -279,8 +266,8 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Regular (Scissors) - Drift compatible
-- Regular (Scissors) - Simply supported
+- Regular (scissors) - Drift compatible
+- Regular (scissors) - Simply supported
 
 **`material`**
 
@@ -295,11 +282,11 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Regular (Straight-run)
+- Regular (straight-run)
 
 **`material`**
 
-- Reinforced Concrete
+- Reinforced concrete
 
 **`design_objective`**
 
@@ -315,8 +302,8 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Regular (Scissors) - Simply supported
-- Regular (Straight-run)
+- Regular (scissors) - Simply supported
+- Regular (straight-run)
 
 **`material`**
 
@@ -356,14 +343,13 @@ No values recorded yet.
 
 - Floating
 - Floating - SDC C
-- Partially Fixed - 3/8" clearance - SDC D/E/F
-- Partially fixed - braced
+- Partially fixed - 3/8" clearance - SDC D/E/F
+- Partially fixed - Braced
 - Partially fixed - SDC D/E/F
-- Perimeter fixed
-- Perimeter fixed - hostpital detail
-- Perimeter fixed - laterally braced - hospital detail
 - Perimeter-fixed
-- Perimeter-fixed - not seismically detailed
+- Perimeter-fixed - Hostpital detail
+- Perimeter-fixed - Laterally braced - Hospital detail
+- Perimeter-fixed - Not seismically detailed
 
 **`material`**
 
@@ -382,7 +368,7 @@ No values recorded yet.
 **`design_objective`**
 
 - meet requirements of the International Building Code (2000) for Seismic Design Categories D, E and F and meet the CISCA (1992) requirements for seismic zones 3 and 4
-- PIDR = 2.5% for building.
+- PIDR = 2.5% for building
 - PIDR = 2.5% for building. Ceiling design for seismic design category D-F
 - PIDR = 2.5% for building. Ceiling design with minimal or no seismic provisions, compression braces not used. Seismic design category A
 - PIDR = 2.5% for building. Ceiling design with minimal or no seismic provisions, compression braces not used. Seismic design category C
@@ -392,9 +378,9 @@ No values recorded yet.
 **`governing_design_standard`**
 
 - ASTM E580
-- ASTM E580, 2014
+- ASTM E580 (2014)
 - ASTM E580/E580M-11b
-- International Building Code 2000
+- International Building Code (2000)
 
 ## D.10.1.1.A: Traction Elevators
 
@@ -408,7 +394,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- ASME A17.1 provisions
+- ASME A17.1
 
 ## D.10.1.1.B: Hydraulic Elevators
 
@@ -429,7 +415,7 @@ No values recorded yet.
 
 **`material`**
 
-- schedule 40 ASTM A53Grade B black steel pipe
+- Schedule 40 ASTM A53Grade B black steel pipe
 
 **`size_class`**
 
@@ -443,7 +429,7 @@ No values recorded yet.
 
 **`material`**
 
-- Flexible Corrugated stainless steel tubing piping
+- Flexible corrugated stainless steel tubing piping
 - Schdeule 40 steel black iron piping
 
 **`size_class`**
@@ -462,7 +448,7 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Mechanical Draft
+- Mechanical draft
 
 ## D.30.3.2.A: Cooling System Direct Expansion Compressor
 
@@ -513,8 +499,8 @@ No values recorded yet.
 **`comp_detail`**
 
 - Braced
-- Braced - grooved joints
-- Braced - pressure joints
+- Braced - Grooved joints
+- Braced - Pressure joints
 - Unbraced
 
 **`material`**
@@ -525,8 +511,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- NFPA - 13 (2010)
-- NFPA-13 (2010)
+- NFPA 13 (2010)
 - NZS 4541 (2020)
 
 ## D.40.1.1.B: Fire Sprinkler Drop Standard Threaded Steel
@@ -647,7 +632,7 @@ No values recorded yet.
 
 **`comp_detail`**
 
-- Floor mounted - Rigid or Spring Vibration Isolated
+- Floor mounted - Rigid or spring vibration isolated
 
 ## D.50.1.2.B: Low Voltage Switchgears
 
@@ -657,7 +642,7 @@ No values recorded yet.
 
 **`governing_design_standard`**
 
-- Chinese Q/GDW11132-2013
+- Q/GDW 11132-2013
 
 ## D.50.1.2.C: Distribution Panel
 
