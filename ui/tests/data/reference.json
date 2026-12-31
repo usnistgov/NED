@@ -1,0 +1,62 @@
+[
+    {
+        "csl_data": {
+            "DOI": "10.1000/xyz123",
+            "author": [
+                {
+                    "family": "Smith"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        2020
+                    ]
+                ]
+            },
+            "title": "A Study of Curtain Walls",
+            "type": "article-journal"
+        },
+        "study_type": "Experiment"
+    },
+    {
+        "csl_data": {
+            "URL": "https://example.com/paper",
+            "author": [
+                {
+                    "family": "Jones"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        2021
+                    ]
+                ]
+            },
+            "title": "Storefront Glazing Performance",
+            "type": "article-journal"
+        },
+        "study_type": "Analytical Study"
+    },
+    {
+        "csl_data": {
+            "DOI": "10.1000/abc789",
+            "author": [
+                {
+                    "family": "Lee"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "title": "Sprinkler Riser Shake Table Tests",
+            "type": "article-journal"
+        },
+        "study_type": "Experiment"
+    }
+]

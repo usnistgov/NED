@@ -1,0 +1,42 @@
+[
+    {
+        "comp_description": "Wall panel",
+        "component": "B.20.1.1",
+        "facility": "Test_Lab",
+        "label": "S1",
+        "name": "S1",
+        "program": "Smith-2020"
+    },
+    {
+        "comp_description": "Storefront glazing",
+        "component": "B.20.1.2",
+        "facility": "Test_Lab",
+        "label": "S2",
+        "name": "S2",
+        "program": "Jones-2021"
+    },
+    {
+        "comp_description": "Wall panel",
+        "component": "B.20.1.1",
+        "facility": "Test_Lab",
+        "label": "S3",
+        "name": "S3",
+        "program": "Smith-2020"
+    },
+    {
+        "comp_description": "Riser pipe",
+        "component": "D.40.1.1",
+        "facility": "Test_Lab",
+        "label": "S1",
+        "name": "S1",
+        "program": "Lee-2022"
+    },
+    {
+        "comp_description": "Riser bracing",
+        "component": "D.40.1.1",
+        "facility": "Test_Lab",
+        "label": "S2",
+        "name": "S2",
+        "program": "Lee-2022"
+    }
+]

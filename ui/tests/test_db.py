@@ -68,7 +68,7 @@ class TestShapeComponentsDf:
 class TestGetComponents:
     def test_returns_one_row_per_component(self, db_module):
         df = db_module.get_components()
-        assert sorted(df['ID'].tolist()) == ['B2011', 'B2012', 'B3010', 'D2010']
+        assert sorted(df['ID'].tolist()) == ['B2011', 'B2012', 'B3011', 'D4011']
 
     def test_test_and_fragility_model_counts(self, db_module):
         df = db_module.get_components().set_index('ID')
@@ -76,24 +76,24 @@ class TestGetComponents:
         # and one fragility model, linked through both bridge tables.
         assert df.loc['B2011', '# Tests'] == 2
         assert df.loc['B2011', '# Fragility Models'] == 1
-        # B3010 has neither.
-        assert df.loc['B3010', '# Tests'] == 0
-        assert df.loc['B3010', '# Fragility Models'] == 0
+        # B3011 has neither.
+        assert df.loc['B3011', '# Tests'] == 0
+        assert df.loc['B3011', '# Fragility Models'] == 0
 
     def test_counts_deduplicate_the_join_cross_product(self, db_module):
-        """D2010 has 2 experiments and 2 fragility models, which the two
+        """D4011 has 2 experiments and 2 fragility models, which the two
         LEFT JOINs in _COMPONENTS_QUERY expand into 4 rows before the
         aggregate runs. Both counts must report 2, not 4 -- dropping either
         COUNT(DISTINCT ...) yields 4 here.
         """
         df = db_module.get_components().set_index('ID')
-        assert df.loc['D2010', '# Tests'] == 2
-        assert df.loc['D2010', '# Fragility Models'] == 2
+        assert df.loc['D4011', '# Tests'] == 2
+        assert df.loc['D4011', '# Fragility Models'] == 2
 
     def test_group_letter_prefix_applied_through_full_query(self, db_module):
         df = db_module.get_components().set_index('ID')
         assert df.loc['B2011', 'Group'] == 'B20 - Exterior Enclosure'
-        assert df.loc['B3010', 'Group'] == 'B30 - Roofing'
+        assert df.loc['B3011', 'Group'] == 'B30 - Roofing'
 
     def test_result_is_cached_across_calls(self, db_module, monkeypatch):
         """The second call must be served from cache without re-querying.
@@ -124,7 +124,7 @@ class TestGetComponents:
 
 class TestGetMajorGroups:
     def test_returns_sorted_unique_major_groups(self, db_module):
-        assert db_module.get_major_groups() == ['B - SHELL', 'D - SERVICES']
+        assert db_module.get_major_groups() == ['B - Shell', 'D - Services']
 
 
 class TestGetGroups:
@@ -133,11 +133,11 @@ class TestGetGroups:
         assert groups == [
             'B20 - Exterior Enclosure',
             'B30 - Roofing',
-            'D20 - Plumbing',
+            'D40 - Fire Protection',
         ]
 
     def test_filtered_by_major_group(self, db_module):
-        groups = db_module.get_groups('B - SHELL')
+        groups = db_module.get_groups('B - Shell')
         assert groups == ['B20 - Exterior Enclosure', 'B30 - Roofing']
 
     def test_all_groups_sentinel_returns_everything(self, db_module):
@@ -167,7 +167,7 @@ class TestGetComponentFragilityModels:
         assert df.iloc[0]['Number of Tests'] == 1
 
     def test_component_without_models_returns_empty(self, db_module):
-        df = db_module.get_component_fragility_models('B3010')
+        df = db_module.get_component_fragility_models('B3011')
         assert df.empty
 
 
@@ -180,7 +180,7 @@ class TestGetFragilityModels:
             'Smith-2020|M1',
         ]
         assert df.loc['Smith-2020|M1', 'comp_id'] == 'B2011'
-        assert df.loc['Lee-2022|M1', 'comp_id'] == 'D2010'
+        assert df.loc['Lee-2022|M1', 'comp_id'] == 'D4011'
 
 
 class TestGetReference:
@@ -264,7 +264,7 @@ class TestGetComponentExperiments:
             'Smith-2020|S1|1|01',
             'Smith-2020|S3|1|01',
         ]
-        assert df.iloc[0]['NISTIR Subelement'] == '1 - Curtain Walls'
+        assert df.iloc[0]['NISTIR Subelement'] == '1 - Exterior Wall Construction'
 
 
 class TestGetComponentExperimentsExport:

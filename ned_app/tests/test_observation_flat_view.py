@@ -1,9 +1,8 @@
 """
 Tests for ui/sql/observation_flat.sql against the migrated schema.
 
-The UI tests run the view on tables written by hand, so a column that Django
-names or stores differently would go unnoticed there. These tests run it on the
-tables the migrations build and compare every column with the ORM.
+The UI tests query the view, but check only a few of its columns. These tests
+compare every column with the ORM.
 """
 
 import os

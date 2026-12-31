@@ -1,0 +1,14 @@
+[
+    {
+        "component": "B.20.1.1",
+        "fragility_model": "Smith-2020|M1"
+    },
+    {
+        "component": "D.40.1.1",
+        "fragility_model": "Lee-2022|M1"
+    },
+    {
+        "component": "D.40.1.1",
+        "fragility_model": "Lee-2022|M2"
+    }
+]

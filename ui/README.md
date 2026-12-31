@@ -92,12 +92,11 @@ the matching page above automatically.
 `ui/tests/` covers the parts of the UI that don't require a running browser: pure
 helper functions (`utils.py`, `auth.py::_load_credentials`, the component-search
 synonym expansion in `views/components.py`) and the SQLite query functions in
-`db.py`, run against a small hand-seeded fixture database built fresh in-memory
-for each test (no real `db.sqlite3` needed). `test_navigation.py` adds
-`AppTest`-based routing smoke tests on top of that — deep links, the legacy
-root-URL redirect, and the default page. `AppTest` can't press the browser's
-Back button or click the top nav bar, so those still need a browser-driven
-check; see the notes at the top of that file.
+`db.py`, run against a small test database (no real `db.sqlite3` needed).
+`test_navigation.py` adds `AppTest`-based routing smoke tests on top of that —
+deep links, the legacy root-URL redirect, and the default page. `AppTest` can't
+press the browser's Back button or click the top nav bar, so those still need a
+browser-driven check; see the notes at the top of that file.
 
 **Install and run:**
 
@@ -110,6 +109,13 @@ Run from the NED repository root (not from inside `ui/`), because `ui/tests/conf
 puts `ui/` on `sys.path` itself so the tests can use the same flat imports
 (`from db import ...`) that `ui/`'s own modules use. This is also what CI runs
 (`ui_test` job in `.github/workflows/ci.yml`).
+
+**The test database** is built once per test session by the real
+`manage.py migrate` and `manage.py ingest`, from the records in
+`ui/tests/data/`, and each test gets its own copy. Its tables therefore
+always match `ned_app/models.py`. To give the tests a new record, add it to those
+files in the format of `resources/data/`; an optional field can be left out.
+`_template_db_path` in `ui/tests/conftest.py` lists what the records cover.
 
 ## Database schema
 

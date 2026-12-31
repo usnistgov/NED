@@ -1,7 +1,7 @@
 """Smoke tests for the native st.navigation router in app.py.
 
-These run against the hand-seeded fixture database built by ``conftest.py``
-(the ``fixture_db_path`` fixture), so they need no built database and run
+These run against the small test database that ``conftest.py`` builds
+(the ``fixture_db_path`` fixture), so they need no ``db.sqlite3`` and run
 as part of the standard suite and in CI:
 
     python -m pytest ui/tests -q
@@ -23,7 +23,7 @@ covered here rather than what's ideal:
   be neither clicked nor enumerated; only the routing behind it (which page
   is the default) is covered here.
 
-The fixture database is deliberately tiny: one fragility model wired to one
+The test database is deliberately tiny: one fragility model wired to one
 component through the component bridge, and experiments on that same
 component. The assertions below therefore check *which* records a page
 resolved to and that the page rendered, never how many rows a table drew —
@@ -49,7 +49,7 @@ _RUN_TIMEOUT = 30
 
 @pytest.fixture
 def app_db(fixture_db_path, monkeypatch):
-    """Point app.py's database access at the conftest fixture DB.
+    """Point app.py's database access at the conftest test DB.
 
     ``ui/db.py`` resolves ``_DB_PATH`` once at import time and ``AppTest``
     execs app.py inside this same process, so the already-imported ``db``
@@ -58,7 +58,7 @@ def app_db(fixture_db_path, monkeypatch):
     imported yet. Cached results are cleared on both sides for the same
     reason ``conftest.db_module`` clears them: @st.cache_data keys on
     function+args only, not on ``_DB_PATH``, so a query answered against an
-    earlier test's fixture DB would otherwise leak into this one.
+    earlier test's database would otherwise leak into this one.
 
     Also runs from ``ui/``, because the About NED and sign-in views load
     their logo by the relative path ``assets/logo.png`` — the same working
@@ -79,10 +79,10 @@ def app_db(fixture_db_path, monkeypatch):
 
 
 def _pick_fragility_model_with_component(db_path: str) -> tuple[str, str]:
-    """A (fragility_model_id, component_id) pair from the fixture database,
+    """A (fragility_model_id, component_id) pair from the test database,
     rather than hardcoded ids, so the test doesn't rot as the seed data
-    changes. The pair is guaranteed to exist by ``conftest._seed()``, so a
-    missing one is a broken fixture, not a reason to skip."""
+    changes. The records in ``ui/tests/data/`` include such a pair, so a
+    missing one is broken test data, not a reason to skip."""
     conn = sqlite3.connect(db_path)
     try:
         row = conn.execute("""
@@ -97,17 +97,17 @@ def _pick_fragility_model_with_component(db_path: str) -> tuple[str, str]:
     finally:
         conn.close()
     assert row is not None, (
-        'fixture database has no fragility model linked to a component'
+        'test database has no fragility model linked to a component'
     )
     return row
 
 
 def _pick_experiment_with_component() -> tuple[str, str]:
-    """An (observation_id, component id) pair from the fixture database.
+    """An (observation_id, component id) pair from the test database.
 
     The component is a specimen field, so this reads it through
     ``db._connect()`` and the flat observation view, as the app does. Needs
-    the ``app_db`` fixture, which points ``db`` at the fixture database."""
+    the ``app_db`` fixture, which points ``db`` at the test database."""
     import db
 
     conn = db._connect()
@@ -121,9 +121,7 @@ def _pick_experiment_with_component() -> tuple[str, str]:
         """).fetchone()
     finally:
         conn.close()
-    assert row is not None, (
-        'fixture database has no experiment linked to a component'
-    )
+    assert row is not None, 'test database has no experiment linked to a component'
     return row
 
 

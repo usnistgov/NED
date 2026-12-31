@@ -717,9 +717,10 @@ python manage.py test ned_app.tests.test_data_integrity.DataIntegrityTests.test_
 ```
 
 #### Step 7: Update and Run Unit Tests
-Review and update existing unit tests to match the new schema, and add tests for any new models, serializers, or commands. Ensure the full test suite passes:
+Review and update existing unit tests to match the new schema, and add tests for any new models, serializers, or commands. The UI tests ingest their own records, so update `ui/tests/data/` too if you renamed, removed or required a field. Ensure both test suites pass:
 ```bash
 python manage.py test ned_app.tests
+python -m pytest ui/tests -q
 ```
 
 #### Step 8: Finalize and Commit
@@ -881,7 +882,7 @@ python manage.py test ned_app.tests.test_models.ReferenceModelTest.test_save_pop
 These tests are essential for maintaining data quality and ensuring that the `ingest` and `export_data` commands work correctly together.
 
 #### 5. UI Tests with Pytest
-The Streamlit front end (`ui/`) has its own test suite in `ui/tests/`, separate from the Django `ned_app.tests` suite above. It covers `ui/`'s pure helper functions and its SQLite query layer (`db.py`) against a small hand-seeded fixture database built fresh for each test — no real `db.sqlite3` or Django app required to run it. See [ui/README.md](ui/README.md#testing) for what it covers and its known gaps.
+The Streamlit front end (`ui/`) has its own test suite in `ui/tests/`, separate from the Django `ned_app.tests` suite above. It covers `ui/`'s pure helper functions and its SQLite query layer (`db.py`) against a small test database that `migrate` and `ingest` build from the records in `ui/tests/data/` — no real `db.sqlite3` required to run it. See [ui/README.md](ui/README.md#testing) for what it covers and its known gaps.
 
 **To run locally (from the repository root):**
 ```bash

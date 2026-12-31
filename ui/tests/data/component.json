@@ -1,0 +1,18 @@
+[
+    {
+        "component_id": "B.20.1.1",
+        "name": "Curtain Wall"
+    },
+    {
+        "component_id": "B.20.1.2",
+        "name": "Storefront"
+    },
+    {
+        "component_id": "B.30.1.1",
+        "name": "Built-Up Roofing"
+    },
+    {
+        "component_id": "D.40.1.1",
+        "name": "Sprinkler Riser"
+    }
+]

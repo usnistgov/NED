@@ -1,0 +1,12 @@
+[
+    {
+        "basis": "Experiment",
+        "beta": 0.3,
+        "ds_description": "Cracking",
+        "ds_rank": 1,
+        "fragility_model": "Smith-2020|M1",
+        "median": 0.02,
+        "num_observations": 5,
+        "probability": 1.0
+    }
+]
