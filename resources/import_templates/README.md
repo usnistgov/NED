@@ -175,11 +175,41 @@ No values recorded yet.
 
 ## B.30.1.1.A: Concrete tile roof
 
-No values recorded yet.
+**`comp_detail`**
+
+- Secured
+
+**`material`**
+
+- Concrete tile - Flat
+- Concrete tile - Mission
+
+**`design_objective`**
+
+- Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)
+
+**`governing_design_standard`**
+
+- Uniform Building Code (1994)
 
 ## B.30.1.1.B: Clay tile roof
 
-No values recorded yet.
+**`comp_detail`**
+
+- Secured
+
+**`material`**
+
+- Clay tile - One-piece S
+- Clay tile - Two-piece mission
+
+**`design_objective`**
+
+- Sustain a 0.8g lateral roof acceleration (UBC 1994 component force, Ip = 1.0)
+
+**`governing_design_standard`**
+
+- Uniform Building Code (1994)
 
 ## C.10.1.1.A: CFS interior partition
 
