@@ -10,6 +10,7 @@ from db import (
 )
 from utils import FIELD_HELP, attr, build_citation, fmt
 from views.components import link_back_params
+from views.experiments_table import with_reference
 from views.fragility_models_table import render_fragility_models_table
 
 
@@ -140,4 +141,9 @@ def render(pages: dict) -> None:
     if df_fm.empty:
         st.info('No fragility models currently cite this experiment.')
     else:
-        render_fragility_models_table(df_fm, pages, component_id=component_id)
+        render_fragility_models_table(
+            with_reference(df_fm),
+            pages,
+            table_id=f'exp_{experiment_id}',
+            component_id=component_id,
+        )

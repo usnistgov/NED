@@ -254,35 +254,21 @@ class TestGetFragilityCurves:
 class TestGetFragilityModelExperiments:
     def test_returns_experiments_linked_via_bridge(self, db_module):
         df = db_module.get_fragility_model_experiments('Smith-2020|M1')
-        assert df['experiment_id'].tolist() == ['Smith-2020|S1|1|01']
-        assert df.iloc[0]['Source'] == 'Smith, 2020'
+        assert df['Experiment ID'].tolist() == ['Smith-2020|S1|1|01']
 
 
 class TestGetFragilityModelAvailableExperiments:
     def test_returns_same_component_experiments_not_linked(self, db_module):
         df = db_module.get_fragility_model_available_experiments('Smith-2020|M1')
-        assert df['experiment_id'].tolist() == ['Smith-2020|S3|1|01']
-        assert df.iloc[0]['Source'] == 'Smith, 2020'
+        assert df['Experiment ID'].tolist() == ['Smith-2020|S3|1|01']
 
     def test_excludes_experiments_on_other_components(self, db_module):
         df = db_module.get_fragility_model_available_experiments('Smith-2020|M1')
-        assert 'Jones-2021|S2|1|01' not in df['experiment_id'].tolist()
+        assert 'Jones-2021|S2|1|01' not in df['Experiment ID'].tolist()
 
     def test_excludes_experiment_already_linked_to_the_model(self, db_module):
         df = db_module.get_fragility_model_available_experiments('Smith-2020|M1')
-        assert 'Smith-2020|S1|1|01' not in df['experiment_id'].tolist()
-
-
-class TestGetFragilityModelAvailableExperimentsExport:
-    def test_includes_citation_fields(self, db_module):
-        df = db_module.get_fragility_model_available_experiments_export(
-            'Smith-2020|M1'
-        )
-        assert df['Experiment ID'].tolist() == ['Smith-2020|S3|1|01']
-        row = df.iloc[0]
-        assert row['author'] == 'Smith'
-        assert row['year'] == 2020
-        assert row['Specimen'] == 'S3'
+        assert 'Smith-2020|S1|1|01' not in df['Experiment ID'].tolist()
 
 
 class TestGetExperimentFragilityModels:
@@ -307,17 +293,14 @@ class TestGetComponentSpecimens:
         df = db_module.get_component_specimens('B2012')
         assert df[['Specimen', '# Observations']].values.tolist() == [['S2', 3]]
 
-    @pytest.mark.parametrize(
-        'query', ['get_component_specimens', 'get_component_specimens_export']
-    )
-    def test_agrees_with_the_counts_in_the_component_list(self, db_module, query):
+    def test_agrees_with_the_counts_in_the_component_list(self, db_module):
         for _, row in db_module.get_components().iterrows():
-            df = getattr(db_module, query)(row['ID'])
+            df = db_module.get_component_specimens(row['ID'])
             assert len(df) == row['# Specimens']
             assert df['# Observations'].sum() == row['# Observations']
 
-    def test_export_includes_citation_fields(self, db_module):
-        df = db_module.get_component_specimens_export('B2011')
+    def test_includes_citation_fields(self, db_module):
+        df = db_module.get_component_specimens('B2011')
         assert {'author', 'year', 'title', 'csl_data'} <= set(df.columns)
         assert df['Specimen ID'].is_unique
 
@@ -325,17 +308,14 @@ class TestGetComponentSpecimens:
 class TestGetComponentExperiments:
     def test_returns_experiments_for_component(self, db_module):
         df = db_module.get_component_experiments('B2011')
-        assert df['experiment_id'].tolist() == [
+        assert df['Experiment ID'].tolist() == [
             'Smith-2020|S1|1|01',
             'Smith-2020|S3|1|01',
         ]
-        assert df.iloc[0]['NISTIR Subelement'] == '1 - Exterior Wall Construction'
         assert df.iloc[0]['Notes'] == 'Damage taken from Table 2'
 
-
-class TestGetComponentExperimentsExport:
     def test_includes_citation_fields(self, db_module):
-        df = db_module.get_component_experiments_export('B2011')
+        df = db_module.get_component_experiments('B2011')
         row = df.iloc[0]
         assert row['author'] == 'Smith'
         assert row['year'] == 2020

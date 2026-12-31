@@ -156,41 +156,72 @@ def resolve_group_filter(option: str) -> tuple[str | None, str | None]:
     return None, option
 
 
-@st.cache_data
-def get_component_fragility_models(component_id: str) -> pd.DataFrame:
+# One row per fragility model, with every field its table can show. 'author',
+# 'year', 'title' and 'csl_data' are for the citation.
+_FRAGILITY_MODELS_QUERY = """
+SELECT
+    fm.fragility_model_id   AS "Fragility Model ID",
+    fm.reference_id         AS "Reference ID",
+    fm.p58_fragility        AS "P-58 Fragility",
+    fm.comp_detail          AS "Component Detail",
+    fm.material             AS "Material",
+    fm.size_class           AS "Size Class",
+    fm.comp_description     AS "Component Description",
+    fm.edp_metric           AS "EDP Metric",
+    fm.edp_unit             AS "EDP Unit",
+    fm.contributor          AS "Contributor",
+    fm.source               AS "Source",
+    r.author                AS "author",
+    r.year                  AS "year",
+    r.title                 AS "title",
+    r.csl_data              AS "csl_data",
+    r.study_type            AS "Study Type",
+    (
+        SELECT COUNT(DISTINCT fc.ds_rank)
+        FROM ned_app_fragilitycurve fc
+        WHERE fc.fragility_model_id = fm.fragility_model_id
+    )                       AS "# Damage States",
+    (
+        SELECT COUNT(DISTINCT e.specimen_id)
+        FROM ned_app_observationfragilitymodelbridge efmb
+        JOIN ned_app_observation_flat e ON e.observation_id = efmb.observation_id
+        WHERE efmb.fragility_model_id = fm.fragility_model_id
+    )                       AS "# Specimens"
+FROM ned_app_fragilitymodel fm
+LEFT JOIN ned_app_reference r ON r.reference_id = fm.reference_id
+WHERE {where}
+ORDER BY fm.fragility_model_id
+"""
+
+
+def _read_fragility_models(where: str, record_id: str) -> pd.DataFrame:
+    """The fragility models that meet ``where``, in which ``:id`` is
+    ``record_id``."""
     conn = _connect()
     try:
         return pd.read_sql(
-            """
-            SELECT
-                fm.fragility_model_id   AS "Fragility Model ID",
-                fm.comp_detail          AS "Component Detail",
-                fm.material             AS "Material",
-                fm.size_class           AS "Size Class",
-                fm.comp_description     AS "Component Description",
-                (
-                    SELECT COUNT(DISTINCT fc.ds_rank)
-                    FROM ned_app_fragilitycurve fc
-                    WHERE fc.fragility_model_id = fm.fragility_model_id
-                )                       AS "# Damage States",
-                COUNT(DISTINCT e.specimen_id) AS "# Specimens"
-            FROM ned_app_componentfragilitymodelbridge b
-            JOIN ned_app_fragilitymodel fm ON fm.fragility_model_id = b.fragility_model_id
-            JOIN ned_app_component c ON c.component_id = b.component_id
-            LEFT JOIN ned_app_observationfragilitymodelbridge efmb
-                   ON efmb.fragility_model_id = fm.fragility_model_id
-            LEFT JOIN ned_app_observation_flat e
-                   ON e.observation_id = efmb.observation_id
-            WHERE c.id = ?
-            GROUP BY fm.fragility_model_id, fm.comp_detail, fm.material,
-                     fm.size_class, fm.comp_description
-            ORDER BY fm.fragility_model_id
-            """,
+            _FRAGILITY_MODELS_QUERY.format(where=where),
             conn,
-            params=(component_id,),
+            params={'id': record_id},
         )
     finally:
         conn.close()
+
+
+@st.cache_data
+def get_component_fragility_models(component_id: str) -> pd.DataFrame:
+    """A component's fragility models, one row each."""
+    return _read_fragility_models(
+        """
+        fm.fragility_model_id IN (
+            SELECT b.fragility_model_id
+            FROM ned_app_componentfragilitymodelbridge b
+            JOIN ned_app_component c ON c.component_id = b.component_id
+            WHERE c.id = :id
+        )
+        """,
+        component_id,
+    )
 
 
 @st.cache_data
@@ -366,307 +397,126 @@ def get_fragility_curves(fragility_model_id: str) -> pd.DataFrame:
         conn.close()
 
 
+# One row per observation, with every field its table can show and its CSV
+# download holds. 'author', 'year', 'title' and 'csl_data' are for the citation.
+_OBSERVATIONS_QUERY = """
+SELECT
+    e.observation_id            AS "Experiment ID",
+    e.specimen_id               AS "Specimen ID",
+    e.reference_id              AS "Reference ID",
+    e.specimen                  AS "Specimen",
+    e.specimen_inspection_sequence AS "Inspection Sequence",
+    e.contributor               AS "Contributor",
+    e.test_type                 AS "Test Type",
+    e.loading_protocol          AS "Loading Protocol",
+    e.peak_test_amplitude       AS "Peak Test Amplitude",
+    e.location                  AS "Location",
+    e.governing_design_standard AS "Governing Design Standard",
+    e.design_objective          AS "Design Objective",
+    e.comp_detail               AS "Component Detail",
+    e.material                  AS "Material",
+    e.size_class                AS "Size Class",
+    e.comp_description          AS "Component Description",
+    e.ds_description            AS "Damage Description",
+    e.ds_rank                   AS "DS Rank",
+    e.ds_class                  AS "DS Class",
+    e.edp_metric                AS "EDP Metric",
+    e.edp_unit                  AS "EDP Unit",
+    e.edp_value                 AS "EDP Value",
+    e.alt_edp_metric            AS "Alt EDP Metric",
+    e.alt_edp_unit              AS "Alt EDP Unit",
+    e.alt_edp_value             AS "Alt EDP Value",
+    e.prior_damage              AS "Prior Damage",
+    e.prior_damage_repaired     AS "Prior Damage Repaired",
+    e.notes                     AS "Notes",
+    r.author                    AS "author",
+    r.year                      AS "year",
+    r.title                     AS "title",
+    r.csl_data                  AS "csl_data",
+    r.study_type                AS "Study Type"
+FROM ned_app_observation_flat e
+JOIN ned_app_reference r ON r.reference_id = e.reference_id
+WHERE {where}
+ORDER BY e.reference_id, e.specimen, e.ds_rank, e.observation_id
+"""
+
+
+def _read_observations(where: str, record_id: str) -> pd.DataFrame:
+    """The observations that meet ``where``, in which ``:id`` is
+    ``record_id``."""
+    conn = _connect()
+    try:
+        return pd.read_sql(
+            _OBSERVATIONS_QUERY.format(where=where),
+            conn,
+            params={'id': record_id},
+        )
+    finally:
+        conn.close()
+
+
 @st.cache_data
 def get_fragility_model_experiments(fragility_model_id: str) -> pd.DataFrame:
-    """Experiments underlying a fragility model, via the experiment–fragility
-    model bridge, with the same summary fields as the component experiments
-    table."""
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            """
-            SELECT
-                e.observation_id        AS "experiment_id",
-                e.specimen_id           AS "specimen_id",
-                e.specimen              AS "Specimen",
-                r.author || ', ' || r.year AS "Source",
-                COALESCE(
-                    json_extract(r.csl_data, '$.DOI'),
-                    json_extract(r.csl_data, '$.URL')
-                )                       AS "doi",
-                e.test_type             AS "Test Type",
-                e.location              AS "Location",
-                c.name                  AS "Component Type",
-                e.comp_detail           AS "Component Detail",
-                e.design_objective      AS "Design Objective",
-                e.comp_description      AS "Component Description",
-                e.ds_description        AS "Damage Description",
-                e.edp_metric            AS "EDP Metric",
-                e.edp_unit              AS "EDP Unit",
-                e.edp_value             AS "EDP Value",
-                e.ds_rank               AS "DS Rank",
-                e.ds_class              AS "DS Class",
-                e.notes                 AS "Notes",
-                e.reference_id          AS "Reference ID",
-                c.subelement            AS "NISTIR Subelement"
+    """The observations a fragility model is based on, via the bridge between
+    the two."""
+    return _read_observations(
+        """
+        e.observation_id IN (
+            SELECT b.observation_id
             FROM ned_app_observationfragilitymodelbridge b
-            JOIN ned_app_observation_flat e ON e.observation_id = b.observation_id
-            JOIN ned_app_component c ON c.component_id = e.component_id
-            JOIN ned_app_reference r ON r.reference_id = e.reference_id
-            WHERE b.fragility_model_id = ?
-            ORDER BY e.reference_id, e.specimen, e.ds_rank, e.observation_id
-            """,
-            conn,
-            params=(fragility_model_id,),
+            WHERE b.fragility_model_id = :id
         )
-    finally:
-        conn.close()
-
-
-@st.cache_data
-def get_fragility_model_experiments_export(fragility_model_id: str) -> pd.DataFrame:
-    """All experiments underlying a fragility model with the full set of
-    fields shown on the Experiment view page, plus the reference columns
-    needed to build the citation ('author', 'year', 'title', 'csl_data')."""
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            """
-            SELECT
-                e.observation_id            AS "Experiment ID",
-                e.specimen                  AS "Specimen",
-                e.specimen_inspection_sequence AS "Inspection Sequence",
-                e.contributor               AS "Contributor",
-                e.test_type                 AS "Test Type",
-                e.loading_protocol          AS "Loading Protocol",
-                e.peak_test_amplitude       AS "Peak Test Amplitude",
-                e.location                  AS "Location",
-                e.governing_design_standard AS "Governing Design Standard",
-                e.design_objective          AS "Design Objective",
-                e.comp_detail               AS "Component Detail",
-                e.material                  AS "Material",
-                e.size_class                AS "Size Class",
-                e.comp_description          AS "Component Description",
-                e.ds_description            AS "Damage Description",
-                e.ds_rank                   AS "DS Rank",
-                e.ds_class                  AS "DS Class",
-                e.edp_metric                AS "EDP Metric",
-                e.edp_unit                  AS "EDP Unit",
-                e.edp_value                 AS "EDP Value",
-                e.alt_edp_metric            AS "Alt EDP Metric",
-                e.alt_edp_unit              AS "Alt EDP Unit",
-                e.alt_edp_value             AS "Alt EDP Value",
-                e.prior_damage              AS "Prior Damage",
-                e.prior_damage_repaired     AS "Prior Damage Repaired",
-                e.notes                     AS "Notes",
-                r.author                    AS "author",
-                r.year                      AS "year",
-                r.title                     AS "title",
-                r.csl_data                  AS "csl_data",
-                r.study_type                AS "Study Type"
-            FROM ned_app_observationfragilitymodelbridge b
-            JOIN ned_app_observation_flat e ON e.observation_id = b.observation_id
-            JOIN ned_app_reference r ON r.reference_id = e.reference_id
-            WHERE b.fragility_model_id = ?
-            ORDER BY e.reference_id, e.specimen, e.ds_rank, e.observation_id
-            """,
-            conn,
-            params=(fragility_model_id,),
-        )
-    finally:
-        conn.close()
+        """,
+        fragility_model_id,
+    )
 
 
 @st.cache_data
 def get_fragility_model_available_experiments(
     fragility_model_id: str,
 ) -> pd.DataFrame:
-    """Experiments on the same component(s) as a fragility model that are
-    *not* linked to it through the experiment–fragility model bridge — the
-    available-but-unused counterpart to ``get_fragility_model_experiments()``,
-    for comparing a fragility's basis against experimentation that could have
-    informed it but didn't. Same summary fields as that function."""
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            """
-            SELECT
-                e.observation_id        AS "experiment_id",
-                e.specimen_id           AS "specimen_id",
-                e.specimen              AS "Specimen",
-                r.author || ', ' || r.year AS "Source",
-                COALESCE(
-                    json_extract(r.csl_data, '$.DOI'),
-                    json_extract(r.csl_data, '$.URL')
-                )                       AS "doi",
-                e.test_type             AS "Test Type",
-                e.location              AS "Location",
-                c.name                  AS "Component Type",
-                e.comp_detail           AS "Component Detail",
-                e.design_objective      AS "Design Objective",
-                e.comp_description      AS "Component Description",
-                e.ds_description        AS "Damage Description",
-                e.edp_metric            AS "EDP Metric",
-                e.edp_unit              AS "EDP Unit",
-                e.edp_value             AS "EDP Value",
-                e.ds_rank               AS "DS Rank",
-                e.ds_class              AS "DS Class",
-                e.notes                 AS "Notes",
-                e.reference_id          AS "Reference ID",
-                c.subelement            AS "NISTIR Subelement"
-            FROM ned_app_observation_flat e
-            JOIN ned_app_component c ON c.component_id = e.component_id
-            JOIN ned_app_reference r ON r.reference_id = e.reference_id
-            WHERE e.component_id IN (
-                SELECT b.component_id
-                FROM ned_app_componentfragilitymodelbridge b
-                WHERE b.fragility_model_id = ?
-            )
-            AND e.observation_id NOT IN (
-                SELECT efmb.observation_id
-                FROM ned_app_observationfragilitymodelbridge efmb
-                WHERE efmb.fragility_model_id = ?
-            )
-            ORDER BY e.reference_id, e.specimen, e.ds_rank, e.observation_id
-            """,
-            conn,
-            params=(fragility_model_id, fragility_model_id),
+    """The observations of the same component(s) as a fragility model that are
+    *not* linked to it: the available-but-unused counterpart to
+    ``get_fragility_model_experiments()``, for comparing a fragility's basis
+    against experimentation that could have informed it but didn't."""
+    return _read_observations(
+        """
+        e.component_id IN (
+            SELECT b.component_id
+            FROM ned_app_componentfragilitymodelbridge b
+            WHERE b.fragility_model_id = :id
         )
-    finally:
-        conn.close()
-
-
-@st.cache_data
-def get_fragility_model_available_experiments_export(
-    fragility_model_id: str,
-) -> pd.DataFrame:
-    """All experiments on the same component(s) as a fragility model but not
-    linked to it (see ``get_fragility_model_available_experiments()``), with
-    the full set of fields shown on the Experiment view page, plus the
-    reference columns needed to build the citation ('author', 'year',
-    'title', 'csl_data')."""
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            """
-            SELECT
-                e.observation_id            AS "Experiment ID",
-                e.specimen                  AS "Specimen",
-                e.specimen_inspection_sequence AS "Inspection Sequence",
-                e.contributor               AS "Contributor",
-                e.test_type                 AS "Test Type",
-                e.loading_protocol          AS "Loading Protocol",
-                e.peak_test_amplitude       AS "Peak Test Amplitude",
-                e.location                  AS "Location",
-                e.governing_design_standard AS "Governing Design Standard",
-                e.design_objective          AS "Design Objective",
-                e.comp_detail               AS "Component Detail",
-                e.material                  AS "Material",
-                e.size_class                AS "Size Class",
-                e.comp_description          AS "Component Description",
-                e.ds_description            AS "Damage Description",
-                e.ds_rank                   AS "DS Rank",
-                e.ds_class                  AS "DS Class",
-                e.edp_metric                AS "EDP Metric",
-                e.edp_unit                  AS "EDP Unit",
-                e.edp_value                 AS "EDP Value",
-                e.alt_edp_metric            AS "Alt EDP Metric",
-                e.alt_edp_unit              AS "Alt EDP Unit",
-                e.alt_edp_value             AS "Alt EDP Value",
-                e.prior_damage              AS "Prior Damage",
-                e.prior_damage_repaired     AS "Prior Damage Repaired",
-                e.notes                     AS "Notes",
-                r.author                    AS "author",
-                r.year                      AS "year",
-                r.title                     AS "title",
-                r.csl_data                  AS "csl_data",
-                r.study_type                AS "Study Type"
-            FROM ned_app_observation_flat e
-            JOIN ned_app_reference r ON r.reference_id = e.reference_id
-            WHERE e.component_id IN (
-                SELECT b.component_id
-                FROM ned_app_componentfragilitymodelbridge b
-                WHERE b.fragility_model_id = ?
-            )
-            AND e.observation_id NOT IN (
-                SELECT efmb.observation_id
-                FROM ned_app_observationfragilitymodelbridge efmb
-                WHERE efmb.fragility_model_id = ?
-            )
-            ORDER BY e.reference_id, e.specimen, e.ds_rank, e.observation_id
-            """,
-            conn,
-            params=(fragility_model_id, fragility_model_id),
+        AND e.observation_id NOT IN (
+            SELECT efmb.observation_id
+            FROM ned_app_observationfragilitymodelbridge efmb
+            WHERE efmb.fragility_model_id = :id
         )
-    finally:
-        conn.close()
+        """,
+        fragility_model_id,
+    )
 
 
 @st.cache_data
 def get_experiment_fragility_models(experiment_id: str) -> pd.DataFrame:
-    """Fragility models informed by an experiment, via the experiment–fragility
-    model bridge — the reverse of ``get_fragility_model_experiments()``. Returns
-    the same summary fields (and "# Specimens" semantics — every distinct
-    specimen linked to the model, not just this one) as the component
-    fragility-models table so the row rendering can be reused."""
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            """
-            SELECT
-                fm.fragility_model_id   AS "Fragility Model ID",
-                fm.comp_detail          AS "Component Detail",
-                fm.material             AS "Material",
-                fm.size_class           AS "Size Class",
-                fm.comp_description     AS "Component Description",
-                (
-                    SELECT COUNT(DISTINCT fc.ds_rank)
-                    FROM ned_app_fragilitycurve fc
-                    WHERE fc.fragility_model_id = fm.fragility_model_id
-                )                       AS "# Damage States",
-                (
-                    SELECT COUNT(DISTINCT e.specimen_id)
-                    FROM ned_app_observationfragilitymodelbridge efmb
-                    JOIN ned_app_observation_flat e
-                      ON e.observation_id = efmb.observation_id
-                    WHERE efmb.fragility_model_id = fm.fragility_model_id
-                )                       AS "# Specimens"
+    """The fragility models an experiment informed: the reverse of
+    ``get_fragility_model_experiments()``. Their "# Specimens" counts every
+    specimen linked to the model, not just this one."""
+    return _read_fragility_models(
+        """
+        fm.fragility_model_id IN (
+            SELECT b.fragility_model_id
             FROM ned_app_observationfragilitymodelbridge b
-            JOIN ned_app_fragilitymodel fm ON fm.fragility_model_id = b.fragility_model_id
-            WHERE b.observation_id = ?
-            ORDER BY fm.fragility_model_id
-            """,
-            conn,
-            params=(experiment_id,),
+            WHERE b.observation_id = :id
         )
-    finally:
-        conn.close()
+        """,
+        experiment_id,
+    )
 
 
 @st.cache_data
 def get_component_specimens(component_id: str) -> pd.DataFrame:
-    """A component's specimens, one row each, for the specimens table."""
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            """
-            SELECT
-                r.author || ', ' || r.year AS "Reference",
-                e.specimen              AS "Specimen",
-                e.location              AS "Location",
-                e.comp_detail           AS "Component Detail",
-                e.material              AS "Material",
-                e.size_class            AS "Size Class",
-                e.comp_description      AS "Component Description",
-                COUNT(*)                AS "# Observations"
-            FROM ned_app_observation_flat e
-            JOIN ned_app_component c ON c.component_id = e.component_id
-            JOIN ned_app_reference r ON r.reference_id = e.reference_id
-            WHERE c.id = ?
-            GROUP BY e.specimen_id
-            ORDER BY e.reference_id, e.specimen, e.specimen_id
-            """,
-            conn,
-            params=(component_id,),
-        )
-    finally:
-        conn.close()
-
-
-@st.cache_data
-def get_component_specimens_export(component_id: str) -> pd.DataFrame:
-    """A component's specimens with every field recorded for them, plus the
-    reference columns needed to build the citation ('author', 'year',
+    """A component's specimens, one row each, with every field recorded for them
+    plus the reference columns needed to build the citation ('author', 'year',
     'title', 'csl_data')."""
     conn = _connect()
     try:
@@ -674,6 +524,7 @@ def get_component_specimens_export(component_id: str) -> pd.DataFrame:
             """
             SELECT
                 e.specimen_id               AS "Specimen ID",
+                e.reference_id              AS "Reference ID",
                 e.specimen                  AS "Specimen",
                 e.contributor               AS "Contributor",
                 e.location                  AS "Location",
@@ -707,99 +558,15 @@ def get_component_specimens_export(component_id: str) -> pd.DataFrame:
 
 @st.cache_data
 def get_component_experiments(component_id: str) -> pd.DataFrame:
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            """
-            SELECT
-                e.observation_id        AS "experiment_id",
-                e.specimen_id           AS "specimen_id",
-                e.specimen              AS "Specimen",
-                r.author || ', ' || r.year AS "Source",
-                COALESCE(
-                    json_extract(r.csl_data, '$.DOI'),
-                    json_extract(r.csl_data, '$.URL')
-                )                       AS "doi",
-                e.test_type             AS "Test Type",
-                e.location              AS "Location",
-                c.name                  AS "Component Type",
-                e.comp_detail           AS "Component Detail",
-                e.design_objective      AS "Design Objective",
-                e.comp_description      AS "Component Description",
-                e.ds_description        AS "Damage Description",
-                e.edp_metric            AS "EDP Metric",
-                e.edp_unit              AS "EDP Unit",
-                e.edp_value             AS "EDP Value",
-                e.ds_rank               AS "DS Rank",
-                e.ds_class              AS "DS Class",
-                e.notes                 AS "Notes",
-                e.reference_id          AS "Reference ID",
-                c.subelement            AS "NISTIR Subelement"
-            FROM ned_app_observation_flat e
-            JOIN ned_app_component c ON c.component_id = e.component_id
-            JOIN ned_app_reference r ON r.reference_id = e.reference_id
-            WHERE c.id = ?
-            ORDER BY e.reference_id, e.specimen, e.ds_rank, e.observation_id
-            """,
-            conn,
-            params=(component_id,),
+    """A component's observations, one row each."""
+    return _read_observations(
+        """
+        e.component_id IN (
+            SELECT c.component_id FROM ned_app_component c WHERE c.id = :id
         )
-    finally:
-        conn.close()
-
-
-@st.cache_data
-def get_component_experiments_export(component_id: str) -> pd.DataFrame:
-    """All experiments for a component with the full set of fields shown on
-    the Experiment view page, plus the reference columns needed to build the
-    citation ('author', 'year', 'title', 'csl_data')."""
-    conn = _connect()
-    try:
-        return pd.read_sql(
-            """
-            SELECT
-                e.observation_id            AS "Experiment ID",
-                e.specimen                  AS "Specimen",
-                e.specimen_inspection_sequence AS "Inspection Sequence",
-                e.contributor               AS "Contributor",
-                e.test_type                 AS "Test Type",
-                e.loading_protocol          AS "Loading Protocol",
-                e.peak_test_amplitude       AS "Peak Test Amplitude",
-                e.location                  AS "Location",
-                e.governing_design_standard AS "Governing Design Standard",
-                e.design_objective          AS "Design Objective",
-                e.comp_detail               AS "Component Detail",
-                e.material                  AS "Material",
-                e.size_class                AS "Size Class",
-                e.comp_description          AS "Component Description",
-                e.ds_description            AS "Damage Description",
-                e.ds_rank                   AS "DS Rank",
-                e.ds_class                  AS "DS Class",
-                e.edp_metric                AS "EDP Metric",
-                e.edp_unit                  AS "EDP Unit",
-                e.edp_value                 AS "EDP Value",
-                e.alt_edp_metric            AS "Alt EDP Metric",
-                e.alt_edp_unit              AS "Alt EDP Unit",
-                e.alt_edp_value             AS "Alt EDP Value",
-                e.prior_damage              AS "Prior Damage",
-                e.prior_damage_repaired     AS "Prior Damage Repaired",
-                e.notes                     AS "Notes",
-                r.author                    AS "author",
-                r.year                      AS "year",
-                r.title                     AS "title",
-                r.csl_data                  AS "csl_data",
-                r.study_type                AS "Study Type"
-            FROM ned_app_observation_flat e
-            JOIN ned_app_component c ON c.component_id = e.component_id
-            JOIN ned_app_reference r ON r.reference_id = e.reference_id
-            WHERE c.id = ?
-            ORDER BY e.reference_id, e.specimen, e.ds_rank, e.observation_id
-            """,
-            conn,
-            params=(component_id,),
-        )
-    finally:
-        conn.close()
+        """,
+        component_id,
+    )
 
 
 @st.cache_data

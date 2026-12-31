@@ -253,7 +253,7 @@ def _render_selected(component_id: str, pages: dict, listed: bool) -> None:
         st.caption('The current filters leave this component out of the list above.')
 
     shown = _view_for(row)
-    with st.container(horizontal=True, key='record-buttons'):
+    with st.container(horizontal=True):
         for name, view in _RECORD_VIEWS.items():
             st.button(
                 view.label,

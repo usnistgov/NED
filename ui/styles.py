@@ -179,9 +179,8 @@ div[data-testid="stSelectbox"] > div {
 
 /* ── Clickable table rows ── */
 /* Each data row is wrapped in a container keyed "row-*" (components.py,
-   experiments_table.py, fragility_models_table.py) so the whole row acts as
-   a single click target for its detail page, replacing a separate "View"
-   button. `st.columns()` renders as one flex box per row, so shading the
+   record_table.py) so the whole row acts as a single click target for its
+   detail page, replacing a separate "View" button. `st.columns()` renders as one flex box per row, so shading the
    row container's own background on hover paints continuously behind the
    inter-column gaps too, with no seam at the column boundaries. The row's
    actual navigation is still a real st.page_link anchor (a st.button in the
@@ -218,6 +217,63 @@ div[data-testid="stSelectbox"] > div {
     border: 0;
 }
 
+/* ── Record tables (record_table.py) ── */
+/* The header labels are buttons that sort, and look like the headers of the
+   component list until the pointer is on them. */
+[class*="_table-header"] {
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 0.4rem;
+}
+[class*="_table-header"] button {
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    text-align: inherit;
+    vertical-align: top;
+}
+[class*="_table-header"] button p {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: inherit;
+    white-space: normal;
+}
+/* The info icon, which upper case would turn into another character, and the
+   arrow of the column that the table is sorted by. */
+[class*="_table-header"] button p span {
+    font-size: 0.75rem;
+    font-weight: 400;
+    text-transform: none;
+}
+[class*="_table-header"] button:hover p {
+    color: rgb(28, 98, 185);
+}
+.ned-cell {
+    display: block;
+    font-size: 0.88rem;
+    line-height: 1.45;
+}
+/* With many columns in a narrow window, a long word gets a hyphen where it has
+   to break. */
+.ned-cell,
+[class*="_table-header"] button p {
+    hyphens: auto;
+}
+/* The active filters. */
+[class*="_filter-chips"] button[kind="secondary"] {
+    min-height: 0;
+    padding: 0.1rem 0.7rem;
+    border-radius: 1rem;
+    border-color: rgba(28, 98, 185, 0.35);
+    background-color: rgba(28, 98, 185, 0.08);
+}
+[class*="_filter-chips"] button[kind="secondary"] :is(p, span) {
+    font-size: 0.85rem;
+    color: rgb(28, 98, 185);
+}
+
 /* ── Component list ── */
 /* The list scrolls in a box of fixed height (components.py), so its header row
    is pinned to the top of the box and the rows sit closer together than in the
@@ -245,14 +301,6 @@ div[data-testid="stSelectbox"] > div {
 .st-key-component-list .st-key-row-comp-selected:hover {
     background-color: rgba(28, 98, 185, 0.12);
     box-shadow: inset 3px 0 0 rgb(28, 98, 185);
-}
-
-/* The button of the records being shown, in the blue of the picked row above
-   it rather than Streamlit's red. */
-.st-key-record-buttons button[kind="primary"],
-.st-key-record-buttons button[kind="primary"]:hover {
-    background-color: rgb(28, 98, 185);
-    border-color: rgb(28, 98, 185);
 }
 
 /* Has a script but nothing to show; see follow_browser_url in utils.py. */

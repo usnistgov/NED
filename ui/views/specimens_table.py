@@ -1,77 +1,45 @@
 import pandas as pd
-import streamlit as st
 
-from utils import (
-    FIELD_HELP,
-    clamp_cell,
-    column_alignment,
-    csv_safe,
-    esc,
-    has_values,
-    header_span,
+from utils import FIELD_HELP
+from views.record_table import Field, RecordType, render_record_table
+
+_SPECIMENS = RecordType(
+    'specimen',
+    'specimens',
+    (
+        Field('Specimen ID', 2.2, header='Reference | Specimen ID'),
+        Field('Reference', 2.2, filter_by='Reference ID'),
+        Field('Location', 1.6),
+        Field('Component Detail', 1.6, FIELD_HELP['comp_detail'], default=True),
+        Field('Material', 1.5, FIELD_HELP['material'], default=True),
+        Field('Size Class', 1.35, FIELD_HELP['size_class'], default=True),
+        Field('Component Description', 2.2, default=True),
+        Field(
+            'Governing Design Standard', 1.6, FIELD_HELP['governing_design_standard']
+        ),
+        Field('Design Objective', 1.9, FIELD_HELP['design_objective']),
+        Field('Notes', 1.9),
+        Field('Contributor', 1.7),
+        Field('Study Type', 1.4),
+        Field(
+            '# Observations',
+            1.6,
+            FIELD_HELP['specimen_observations'],
+            default=True,
+            number=True,
+        ),
+    ),
+    first_filter='Component Detail',
 )
-from views.pagination import current_page, page_controls
-
-_WIDTHS = {
-    'Reference': 1.5,
-    'Specimen': 1.8,
-    'Location': 1.35,
-    'Component Detail': 1.6,
-    'Material': 1.5,
-    'Size Class': 1.2,
-    'Component Description': 2.1,
-    '# Observations': 1.6,
-}
-_HEADER_HELP = {
-    'Component Detail': FIELD_HELP['comp_detail'],
-    'Material': FIELD_HELP['material'],
-    'Size Class': FIELD_HELP['size_class'],
-    '# Observations': FIELD_HELP['specimen_observations'],
-}
-# Often blank, so shown only when a specimen in the table has a value.
-_OPTIONAL = ('Material', 'Size Class')
 
 
-def render_specimens_table(
-    df: pd.DataFrame, df_export: pd.DataFrame, file_name: str, page_id: str
-) -> None:
-    """Render one row per specimen, and a CSV download of ``df_export``.
-
-    Rows are not links: a specimen has no page of its own. Their containers
-    are therefore not keyed "row-*", which would make them look and act
-    clickable. ``page_id`` (the component id) keeps the page number from
-    leaking to the next component."""
-    n = len(df)
-    st.markdown(f'**{n:,} specimen{"" if n == 1 else "s"}**')
-
-    headers = [h for h in _WIDTHS if h not in _OPTIONAL or has_values(df[h])]
-    widths = [_WIDTHS[h] for h in headers]
-    for col, label in zip(st.columns(widths), headers):
-        col.markdown(
-            header_span(label, _HEADER_HELP.get(label)),
-            unsafe_allow_html=True,
-            text_alignment=column_alignment(label),
-        )
-    st.markdown(
-        "<hr style='margin:0.25rem 0 0.1rem;border:none;border-top:2px solid #e0e0e0;'>",
-        unsafe_allow_html=True,
-    )
-
-    page_key = f'{page_id}_spec_page'
-    for _, row in current_page(df, page_key).iterrows():
-        for col, label in zip(st.columns(widths), headers):
-            show = clamp_cell if label == 'Component Description' else esc
-            col.markdown(
-                f"<span style='font-size:0.88rem;'>{show(row[label])}</span>",
-                unsafe_allow_html=True,
-                text_alignment=column_alignment(label),
-            )
-    page_controls(n, page_key, 'specimens')
-
-    st.download_button(
-        'Download Specimens as CSV',
-        csv_safe(df_export).to_csv(index=False).encode('utf-8-sig'),
+def render_specimens_table(df: pd.DataFrame, table_id: str, file_name: str) -> None:
+    """Render one row per specimen. Rows are not links: a specimen has no page
+    of its own."""
+    render_record_table(
+        _SPECIMENS,
+        df,
+        table_id,
+        export=lambda listed: listed.drop(columns='Reference ID'),
         file_name=file_name,
-        mime='text/csv',
-        key='spec_csv',
     )

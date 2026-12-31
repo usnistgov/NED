@@ -146,11 +146,11 @@ _CLICK_JS = """
     }
 
     // Forward a click anywhere in a keyed "row-*" table-row container
-    // (components.py, experiments_table.py, fragility_models_table.py) to
-    // that row's own control -- a st.page_link anchor, or a st.button in the
-    // component list -- which styles.py visually hides
-    // (not `display:none`, so it stays reachable via Tab+Enter) so the row
-    // reads as one clickable unit instead of a separate "View" button.
+    // (components.py, record_table.py) to that row's own control -- a
+    // st.page_link anchor, or a st.button in the component list -- which
+    // styles.py visually hides (not `display:none`, so it stays reachable
+    // via Tab+Enter) so the row reads as one clickable unit instead of a
+    // separate "View" button.
     // Dispatching a real .click() on the real control -- rather than
     // navigating directly -- means Streamlit's SPA-navigation interception
     // and the scroll-position save above both fire exactly as they do for a
@@ -289,13 +289,6 @@ def fmt(val) -> str:
         return '—'
     s = str(val).strip()
     return s or '—'
-
-
-def has_values(series: pd.Series) -> bool:
-    """Whether at least one entry in ``series`` has a real (non-blank) value,
-    using the same notion of "blank" as the rest of the tables (``fmt()``
-    turns ``None``/``NaN``/empty strings into '—')."""
-    return series.apply(fmt).ne('—').any()
 
 
 def esc(val) -> str:
@@ -514,7 +507,7 @@ _DOI_RE = re.compile(r'^10\.\d{4,9}/\S+$')
 _MD_ESCAPE_RE = re.compile(r'([\\\[\]*_`])')
 
 
-def _md_escape(text: str) -> str:
+def md_escape(text: str) -> str:
     """Escape characters that would otherwise be interpreted as markdown."""
     return _MD_ESCAPE_RE.sub(r'\\\1', text)
 
@@ -525,7 +518,7 @@ def _md_link(url: str, text: str | None = None) -> str:
     if text is None:
         text = url
     target = url.replace('(', '%28').replace(')', '%29').replace(' ', '%20')
-    return f'[{_md_escape(text)}]({target})'
+    return f'[{md_escape(text)}]({target})'
 
 
 def doi_url(doi) -> str | None:
@@ -606,9 +599,9 @@ def build_citation(csl: dict, markdown: bool = True) -> str:
     if head:
         pieces.append(head + '.')
     if title:
-        pieces.append((_md_escape(title) if markdown else title) + '.')
+        pieces.append((md_escape(title) if markdown else title) + '.')
     if venue:
-        pieces.append(f'*{_md_escape(venue)}*.' if markdown else f'{venue}.')
+        pieces.append(f'*{md_escape(venue)}*.' if markdown else f'{venue}.')
 
     raw_doi = csl.get('DOI') or csl.get('URL') or ''
     doi = doi_link(raw_doi) if markdown else doi_url(raw_doi)

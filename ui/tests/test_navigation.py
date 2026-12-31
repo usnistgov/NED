@@ -34,10 +34,12 @@ ids, so growing the seed data doesn't rot these tests.
 """
 
 import html
+import io
 import re
 import sqlite3
 from pathlib import Path
 
+import pandas as pd
 import pytest
 import streamlit as st
 from streamlit.testing.v1 import AppTest
@@ -169,6 +171,57 @@ def _downloads(at: AppTest) -> list[str]:
     return [d.label for d in at.get('download_button')]
 
 
+def _columns(at: AppTest) -> list[str]:
+    """The column headers of the record tables on the page."""
+    return [
+        re.sub(r'\s*:\w+\[.\]', '', b.label).replace('\xa0', ' ')
+        for b in at.button
+        if b.key and '_sort_' in b.key
+    ]
+
+
+def _cells(at: AppTest, header: str) -> list[str]:
+    """The cells of one column, for a page with one record table."""
+    cells = [
+        re.fullmatch(r"<span class='ned-cell'>(.*)</span>", m.value, re.DOTALL)
+        for m in at.markdown
+    ]
+    columns = _columns(at)
+    values = [html.unescape(c.group(1)) for c in cells if c]
+    return values[columns.index(header) :: len(columns)]
+
+
+def _first_cells(at: AppTest) -> list[str]:
+    return _cells(at, _columns(at)[0])
+
+
+def _filter(at: AppTest, field: str, setting: list[str] | str | tuple) -> None:
+    """Set a filter of the observations table on the page."""
+    table = next(
+        b.key.partition('_sort_')[0]
+        for b in at.button
+        if b.key and b.key.startswith('observations_') and '_sort_' in b.key
+    )
+    at.selectbox(key=f'{table}_filter_field').set_value(field)
+    at.run(timeout=_RUN_TIMEOUT)
+    key = f'{table}_filter_{field}'
+    if isinstance(setting, str):
+        at.text_input(key=key).set_value(setting)
+    elif isinstance(setting, tuple):
+        for end, value in zip(('from', 'to'), setting):
+            at.number_input(key=f'{key}_{end}').set_value(value)
+    else:
+        at.button_group(key=key).set_value(setting)
+    at.run(timeout=_RUN_TIMEOUT)
+    assert not at.exception
+
+
+def _pick_columns(at: AppTest, table: str, add: str = '', remove: str = '') -> None:
+    pills = at.button_group(key=f'{table}_columns')
+    picked = [c for c in pills.value if c != remove]
+    pills.set_value([*picked, *([add] if add else [])]).run(timeout=_RUN_TIMEOUT)
+
+
 def test_default_page_is_the_component_database(app_db):
     """The top nav bar is Streamlit's own chrome rather than widgets, so
     AppTest can neither click it nor enumerate it (``AppTest.switch_page``
@@ -195,15 +248,19 @@ def test_picking_a_component_shows_its_specimens_on_the_same_page(app_db):
         '<h1>Nonstructural Element Database</h1>' in m.value for m in at.markdown
     )
     assert any(m.value.startswith('### B2012') for m in at.markdown)
-    assert _downloads(at) == ['Download Specimens as CSV']
+    assert _downloads(at) == ['Download 1 Specimen as CSV']
 
 
 @pytest.mark.parametrize(
     ('show', 'label', 'download'),
     [
-        ('specimens', 'Specimens', 'Download Specimens as CSV'),
-        ('observations', 'Observations', 'Download Experiments as CSV'),
-        ('fragility-models', 'Fragility Models', 'Download Fragilities as CSV'),
+        ('specimens', 'Specimens', 'Download 2 Specimens as CSV'),
+        ('observations', 'Observations', 'Download 3 Observations as CSV'),
+        (
+            'fragility-models',
+            'Fragility Models',
+            'Download 2 Fragility Models as CSV',
+        ),
     ],
 )
 def test_buttons_choose_which_table_is_shown(app_db, show, label, download):
@@ -225,15 +282,18 @@ def test_buttons_choose_which_table_is_shown(app_db, show, label, download):
     ('show', 'expected', 'first_cell'),
     [
         (
+            'specimens',
+            ['Reference | Specimen ID', 'Component Description', '# Observations'],
+            'Lee-2022|<wbr>S1',
+        ),
+        (
             'observations',
             [
                 'Reference | Specimen ID',
-                'Component Detail',
                 'Component Description',
                 'EDP Metric',
                 'EDP Value',
                 'DS Class',
-                'Notes',
             ],
             'Lee-2022|<wbr>S1',
         ),
@@ -241,25 +301,20 @@ def test_buttons_choose_which_table_is_shown(app_db, show, label, download):
             'fragility-models',
             [
                 'Fragility Model ID',
-                'Component Detail',
                 'Component Description',
-                '#\xa0Damage States',
-                '#\xa0Specimens',
+                '# Damage States',
+                '# Specimens',
             ],
-            'Lee-2022|M1',
+            'Lee-2022|<wbr>M1',
         ),
     ],
 )
 def test_table_columns(app_db, show, expected, first_cell):
+    """The default columns, less those that are blank for the whole component,
+    such as the material."""
     at = _run(component='D4011', show=show)
-    headers = [
-        html.unescape(re.sub(r'<[^>]+>', '', m.value)).rstrip('ⓘ')
-        for m in at.markdown
-        if 'text-transform:uppercase' in m.value
-    ]
-    # The component list's own headers come first.
-    assert headers[7:] == expected
-    assert any(f'>{first_cell}</span>' in m.value for m in at.markdown)
+    assert _columns(at) == expected
+    assert _first_cells(at)[0] == first_cell
 
 
 def test_chosen_records_stay_for_the_next_component(app_db):
@@ -325,16 +380,155 @@ def test_unknown_component_is_reported(app_db):
     assert [w.value for w in at.warning] == ["Component 'nope' not found."]
 
 
-def test_table_filters_survive_a_look_at_another_table(app_db):
+def test_what_the_user_chose_survives_a_look_at_another_table(app_db):
     at = _run(component='B2012', show='observations')
-    at.selectbox(key='B2012_ds_filter').set_value('Consequential')
-    at.run(timeout=_RUN_TIMEOUT)
+    _filter(at, 'DS Class', ['Consequential', 'No damage'])
+    at.button(key='observations_B2012_sort_EDP Value').click().run(
+        timeout=_RUN_TIMEOUT
+    )
+    at.button(key='observations_B2012_sort_EDP Value').click().run(
+        timeout=_RUN_TIMEOUT
+    )
     at.button(key='components_show_specimens').click().run(timeout=_RUN_TIMEOUT)
     at.button(key='components_show_observations').click().run(timeout=_RUN_TIMEOUT)
 
     assert not at.exception
-    assert at.selectbox(key='B2012_ds_filter').value == 'Consequential'
-    assert '**1 observation from 1 specimen**' in [m.value for m in at.markdown]
+    assert '**2 of 3 observations from 1 specimen**' in [
+        m.value for m in at.markdown
+    ]
+    assert _cells(at, 'EDP Value') == ['1.4', '0.5']
+
+
+def test_filters_combine_and_can_be_removed(app_db, monkeypatch):
+    from views import record_table
+
+    # Long enough text gets a search rather than a list to pick from.
+    monkeypatch.setattr(record_table, '_LONG_VALUE', len('Lee-2022|S2'))
+    at = _run(component='D4011', show='observations')
+    _filter(at, 'Damage Description', 'pipe FRACTURED')
+    assert _cells(at, 'EDP Value') == ['1.5']
+
+    at.button(key='observations_D4011_remove_Damage Description').click()
+    at.run(timeout=_RUN_TIMEOUT)
+    _filter(at, 'EDP Value', (1, None))
+    assert _cells(at, 'EDP Value') == ['1.5', '1.2']
+    assert _downloads(at) == ['Download 2 Observations as CSV']
+
+    _filter(at, 'Specimen ID', ['Lee-2022|S2'])
+    assert _cells(at, 'EDP Value') == ['1.2']
+
+    at.button(key='observations_D4011_clear').click().run(timeout=_RUN_TIMEOUT)
+    assert not at.exception
+    assert len(_cells(at, 'EDP Value')) == 3
+
+
+def test_filters_that_leave_nothing_can_still_be_removed(app_db):
+    at = _run(component='B2012', show='observations')
+    _filter(at, 'DS Class', ['No damage'])
+    _filter(at, 'Inspection Sequence', ['2'])
+    assert [i.value for i in at.info] == ['No observations match these filters.']
+    assert _downloads(at) == []
+
+    at.button(key='observations_B2012_remove_DS Class').click()
+    at.run(timeout=_RUN_TIMEOUT)
+    assert not at.exception
+    assert len(_first_cells(at)) == 2
+
+
+def test_filter_menu_offers_only_fields_that_differ(app_db):
+    """B2012's observations are all of one specimen, and measure one metric."""
+    at = _run(component='B2012', show='observations')
+    assert at.selectbox(key='observations_B2012_filter_field').options == [
+        'Inspection Sequence',
+        'EDP Value',
+        'DS Rank',
+        'DS Class',
+        'Damage Description',
+    ]
+
+
+def test_columns_apply_to_every_table_of_the_type(app_db):
+    at = _run(component='D4011', show='observations')
+    _pick_columns(at, 'observations_D4011', add='Damage Description')
+    _pick_columns(at, 'observations_D4011', remove='EDP Metric')
+    assert _columns(at) == [
+        'Reference | Specimen ID',
+        'Component Description',
+        'EDP Value',
+        'DS Class',
+        'Damage Description',
+    ]
+
+    # B2011 has notes, which D4011 had no column for but nobody took away.
+    at.button(key='components_open_B2011').click().run(timeout=_RUN_TIMEOUT)
+    assert _columns(at)[-2:] == ['Damage Description', 'Notes']
+
+    at.button(key='observations_B2011_columns_reset').click()
+    at.run(timeout=_RUN_TIMEOUT)
+    assert not at.exception
+    assert 'EDP Metric' in _columns(at)
+    assert 'Damage Description' not in _columns(at)
+
+
+def test_columns_are_limited(app_db, monkeypatch):
+    from views import record_table
+
+    monkeypatch.setattr(record_table, 'MAX_COLUMNS', 5)
+    at = _run(component='D4011', show='observations')
+    before = _columns(at)
+    assert len(before) == 5
+    _pick_columns(at, 'observations_D4011', add='Location')
+
+    assert not at.exception
+    assert _columns(at) == before
+    assert any('Remove one to add another' in c.value for c in at.caption)
+
+
+def test_csv_has_every_field_of_the_rows_listed(app_db, monkeypatch):
+    """The rows that the filters leave, in the order shown."""
+    from views import record_table
+
+    csv = {}
+
+    def download_button(label, data, **_):
+        csv[label] = pd.read_csv(io.BytesIO(data))
+
+    monkeypatch.setattr(record_table.st, 'download_button', download_button)
+    at = _run(component='D4011', show='observations')
+    every_row = csv['Download 3 Observations as CSV']
+
+    _filter(at, 'EDP Value', (1, None))
+    at.button(key='observations_D4011_sort_EDP Value').click()
+    at.run(timeout=_RUN_TIMEOUT)
+    listed = csv['Download 2 Observations as CSV']
+    assert listed['EDP Value'].tolist() == [1.2, 1.5]
+    assert listed.columns.tolist() == every_row.columns.tolist()
+    # Neither is a column of the table.
+    assert {'Reference', 'Damage Description'} <= set(listed.columns)
+
+
+def test_fragility_csv_has_the_curves_of_the_models_listed(app_db, monkeypatch):
+    """It has a row for each curve, unlike the table."""
+    from views import component_records
+
+    tables = []
+    monkeypatch.setattr(
+        component_records,
+        'render_fragility_models_table',
+        lambda df, pages, **kwargs: tables.append((df, kwargs['export'])),
+    )
+    _run(component='D4011', show='fragility-models')
+    [(models, curves)] = tables
+    models = models.sort_values('Fragility Model ID', ascending=False)
+
+    columns = ['Fragility Model ID', 'DS Rank']
+    assert curves(models)[columns].fillna(0).values.tolist() == [
+        ['Lee-2022|M2', 0],
+        ['Lee-2022|M1', 1],
+        ['Lee-2022|M1', 2],
+    ]
+    only_m2 = curves(models[models['# Damage States'] == 0])
+    assert only_m2['Fragility Model ID'].tolist() == ['Lee-2022|M2']
 
 
 def test_page_number_belongs_to_one_component(app_db, monkeypatch):
@@ -344,13 +538,30 @@ def test_page_number_belongs_to_one_component(app_db, monkeypatch):
 
     monkeypatch.setattr(pagination, 'PAGE_SIZE', 1)
     at = _run(component='B2012', show='observations')
-    at.number_input(key='B2012_exp_page').set_value(3).run(timeout=_RUN_TIMEOUT)
+    at.number_input(key='observations_B2012_page').set_value(3)
+    at.run(timeout=_RUN_TIMEOUT)
     assert any('Showing observations 3–3 of 3' in c.value for c in at.caption)
 
     at.button(key='components_open_D4011').click().run(timeout=_RUN_TIMEOUT)
 
     assert not at.exception
-    assert at.number_input(key='D4011_exp_page').value == 1
+    assert at.number_input(key='observations_D4011_page').value == 1
+
+
+def test_sorting_goes_back_to_the_first_page(app_db, monkeypatch):
+    from views import pagination
+
+    monkeypatch.setattr(pagination, 'PAGE_SIZE', 1)
+    at = _run(component='B2012', show='observations')
+    at.number_input(key='observations_B2012_page').set_value(3)
+    at.run(timeout=_RUN_TIMEOUT)
+    for expected, arrow in (('0.5', '↑'), ('1.4', '↓'), ('0.9', '')):
+        at.button(key='observations_B2012_sort_EDP Value').click()
+        at.run(timeout=_RUN_TIMEOUT)
+        assert not at.exception
+        header = at.button(key='observations_B2012_sort_EDP Value').label
+        assert (arrow in header) if arrow else not re.search('[↑↓]', header)
+        assert _cells(at, 'EDP Value') == [expected]
 
 
 @pytest.mark.parametrize(
@@ -419,8 +630,8 @@ def test_component_deep_link_opens_it_on_the_default_page(app_db):
 @pytest.mark.parametrize(
     ('ds_class', 'expected'),
     [
-        ('All DS Classes', '**3 observations from 1 specimen**'),
-        ('Consequential', '**1 observation from 1 specimen**'),
+        ([], '**3 observations from 1 specimen**'),
+        (['Consequential'], '**1 of 3 observations from 1 specimen**'),
     ],
 )
 def test_component_page_says_how_many_specimens_were_tested(
@@ -429,7 +640,7 @@ def test_component_page_says_how_many_specimens_were_tested(
     """B2012's three observations are of one specimen, tested twice. The count
     is of the rows the filters leave, not of every row."""
     at = _run(component='B2012', show='observations')
-    at.selectbox(key='B2012_ds_filter').set_value(ds_class).run(timeout=_RUN_TIMEOUT)
+    _filter(at, 'DS Class', ds_class)
 
     assert not at.exception
     assert expected in [m.value for m in at.markdown]

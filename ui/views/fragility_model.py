@@ -12,10 +12,8 @@ from db import (
     get_components,
     get_fragility_curves,
     get_fragility_model_available_experiments,
-    get_fragility_model_available_experiments_export,
     get_fragility_model_detail,
     get_fragility_model_experiments,
-    get_fragility_model_experiments_export,
     get_fragility_models,
     get_reference,
 )
@@ -387,15 +385,12 @@ def render(pages: dict) -> None:
         st.info('No experiments are have been linked with this fragility model.')
     else:
         render_experiments_table(
-            df_exp,
-            with_reference(
-                get_fragility_model_experiments_export(fragility_model_id)
-            ),
+            with_reference(df_exp),
+            pages,
+            table_id=f'src_{fragility_model_id}',
             file_name=f'{fragility_model_id}_experiments.csv',
-            pages=pages,
             component_id=component_id,
-            key_prefix='src_',
-            page_id=fragility_model_id,
+            paired=True,
         )
 
     # ── Available Experiments Not Used ──
@@ -410,13 +405,10 @@ def render(pages: dict) -> None:
         )
     else:
         render_experiments_table(
-            df_avail,
-            with_reference(
-                get_fragility_model_available_experiments_export(fragility_model_id)
-            ),
+            with_reference(df_avail),
+            pages,
+            table_id=f'avail_{fragility_model_id}',
             file_name=f'{fragility_model_id}_available_experiments.csv',
-            pages=pages,
             component_id=component_id,
-            key_prefix='avail_',
-            page_id=fragility_model_id,
+            paired=True,
         )

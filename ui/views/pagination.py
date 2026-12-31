@@ -36,5 +36,5 @@ def page_controls(n: int, key: str, noun: str) -> None:
     start = (page - 1) * PAGE_SIZE
     c_info.caption(
         f'Showing {noun} {start + 1}–{min(start + PAGE_SIZE, n)} of {n} '
-        f'(page {page} of {n_pages}). The CSV download includes all {noun}.'
+        f'(page {page} of {n_pages}). The CSV download includes every page.'
     )

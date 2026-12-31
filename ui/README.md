@@ -51,7 +51,17 @@ Always override the defaults before deploying to a shared environment. See [DEPL
 
 ### Component database
 
-The page the app opens on. Pick a component in the list at the top, and its records appear below on the same page. Three buttons choose which records to show: **Specimens**, **Observations** or **Fragility Models**. Each table can be downloaded as CSV. A button is greyed out when the component has no records of that kind.
+The page the app opens on. Pick a component in the list at the top, and its records appear below on the same page. Three buttons choose which records to show: **Specimens**, **Observations** or **Fragility Models**. A button is greyed out when the component has no records of that kind.
+
+A record has more fields than fit across the page, so each table shows a few of them to start with:
+
+- **Sort** by clicking a column's header. Click again for the opposite order, and once more for the original order.
+- **Filter** by any field, whether or not it has a column. The active filters are listed above the table, and clicking one removes it. The menu leaves out fields that are the same for every record in the table.
+- **Columns** chooses which fields are shown, up to nine at a time. The choice applies to every table of that kind, so it stays when you pick another component. The menu leaves out fields that are blank for every record in the table.
+
+The CSV download has every field of the rows that the filters leave. For fragility models, it has one row per damage state.
+
+The tables on the Fragility Model Detail and Experiment Detail pages can be sorted, filtered and given other columns in the same way.
 
 Components follow a four-level NISTIR taxonomy:
 
